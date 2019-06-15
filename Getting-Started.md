@@ -1,0 +1,75 @@
+:warning: In this page, we will explain how to start using GriefDefender in your Bukkit/Sponge server step by step. :warning: 
+
+## Getting Started
+
+### Requirements
+
+* [LuckPerms](https://luckperms.github.io/) permission plugin.
+
+##### Sponge
+* An up-to-date [Sponge].
+
+##### Bukkit
+* An up-to-date [Paper] or [Spigot].
+
+### Installation
+
+Grab the latest GriefDefender jar from  [Ore](https://ore.spongepowered.org/blood/GriefDefender/versions). Be sure to choose your correct Minecraft version, and keep it always updated! After the download drop it into your sever's mods/plugins folder.
+
+Now start your server once to generate all configuration files, to check if GriefDefender was loaded sucessfully you can type `/sponge plugins`. Next shut down your server and start configuring your server.
+
+### Configuration
+
+> **NOTE: There are also a few options that have to be set using your permission system, you can read more about those on the [Options wiki page](https://github.com/bloodmc/GriefDefender/wiki/Advanced-Options).**
+
+All configuration files can be found in a folder called `GriefDefender` in your servers config or plugins directory.
+
+```
+config/
+└── GriefDefender/
+    ├── GlobalPlayerData/
+    ├── Logs/
+    ├── worlds/
+    │   ├── minecraft/
+    │   │   ├── overworld/
+    │   │   │   ├── world/
+    │   │   │   │   ├── ClaimData/
+    │   │   │   │   └── world.conf
+    │   │   │   └── dimension.conf
+    │   │   └── other...
+    │   └── 
+    ├── global.conf
+    └── messages.conf
+```
+
+You can change a number of settings in the [config file](https://github.com/bloodmc/GriefDefender/wiki/Global-Config). The file has detailed annotations that should make it clear what each option does. There are three types of configs:
+
+* Global
+* Dimension
+* World
+
+Global configuration files can affect all of a server’s worlds and dimensions. This is the default level for configs. Dimension configuration files are used to affect a certain dimension or group of worlds. These types of configs will override the global config files. World configuration files are used to modify individual worlds only. World configs override dimension and global configs. To enable the dimension or world configs you have to set `config-enabled=true` inside the config you want to be active.
+
+Claim data can be found inside the folder of the dimension the claim is in, e.g. all overworld world claims are saved inside `config/GriefDefender/worlds/minecraft/overworld/world/ClaimData`.
+
+By default player data for all worlds combined is found inside the ´GlobalPlayerData´ folder at the root of the GriefGrevention configuration folder. If you set `use-global-storage=false` inside your `global.conf` each dimension will save its player data separately, this will for example change that accrued blocks are per dimension and related to the time spend in that specific dimension.
+
+
+ 
+### Permissions
+
+After install GriefDefender correctly, you need to give your players permission to claim land, they aren't given by default. The only permission needed for basic GP setup is `GriefDefender.user`. For basic admin setup, use the permission `GriefDefender.admin`. 
+
+If you want more fine tuned permissions you can find all permissions [here](https://github.com/bloodmc/GriefDefender/wiki/Permissions) and for a list of all command permissions & their usage check [here](https://github.com/bloodmc/GriefDefender/wiki/Commands-Usage-&-Permissions). 
+
+To apply the above permissions in LuckPerms, run the following command
+
+```
+/lp group <defaultgroup> permission set GriefDefender.user
+```
+
+For ´defaultgroup´ use your default group, use "default" if you don't have one.
+
+[Paper]: https://github.com/PaperMC/Paper.git
+[Spigot]: https://www.spigotmc.org/wiki/buildtools/
+[Sponge]: https://www.spongepowered.org/downloads
