@@ -1,0 +1,22 @@
+### Basics
+* [**Getting Started**](https://github.com/bloodmc/GriefDefender/wiki/Getting-Started)
+* [**Claim Management**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Management)
+* [**Claim Types**](https://github.com/bloodmc/GriefDefender/wiki/Claim-Types)
+* [**Commands**](https://github.com/bloodmc/GriefDefender/wiki/Commands)
+* [**Permissions**](https://github.com/bloodmc/GriefDefender/wiki/Permissions)
+
+### Advanced Usage
+* [**Global Config**](https://github.com/bloodmc/GriefDefender/wiki/Global-Config)
+* [**Debugging**](https://github.com/bloodmc/GriefDefender/wiki/Debugging)
+* [**Flags**](https://github.com/bloodmc/GriefDefender/wiki/Flags)
+* [**Advanced Options**](https://github.com/bloodmc/GriefDefender/wiki/Advanced-Options)
+* [**Claiminfo**](https://github.com/bloodmc/GriefDefender/wiki/Claiminfo)
+* [**Trust System**](https://github.com/bloodmc/GriefDefender/wiki/Trust-System)
+* [**WECUI Visuals**](https://github.com/bloodmc/GriefDefender/wiki/WECUI-(Improved-Visuals))
+
+### Modspecifics
+* [**Pixelmon**](https://github.com/bloodmc/GriefDefender/wiki/Pixelmon)
+* [**Gravestone mod**](https://github.com/bloodmc/GriefDefender/wiki/Gravestone-mod)
+
+### Developers
+* [**Using the API**](https://github.com/bloodmc/GriefDefender/wiki/API)
