@@ -109,7 +109,7 @@ Sets the farewell message of your claim
 
 To unset, `/gd claim farewell ""`
 ___
-#### `/gd claimgreeting <"message">`
+#### `/gd claim greeting <"message">`
 Sets the greeting message of your claim
 
 To unset, `/gd claim greeting ""`
