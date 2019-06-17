@@ -22,8 +22,8 @@ Arguments Key: \<required\> [optional]
 * [/gd claim spawn](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-spawn)
 * [/gd claim transfer [player]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-transfer)
 * [/gd claim name ["name"]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-name)
+* [/gd cuboid](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-cuboid)
 * [/gd mode basic](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-basic)
-* [/gd mode cuboid](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-cuboid)
 * [/gd mode subdivide](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-subdivide)
 * [/gd mode town](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-town)
 * [/gd player info \<player\> \<world\>|\<player\>|[\<world\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-info)
@@ -136,8 +136,8 @@ ___
 Sell your claim blocks for server money. Doesn't work on servers without any economy plugin.
 
 ___
-#### `/gd mode cuboid`
-**Aliases**: `modecuboid`
+#### `/gd cuboid`
+**Aliases**: `cuboid`
 
 Toggles 3D cuboid claims mode.
 
