@@ -2,11 +2,11 @@ If you want to have a quickstart, there are 2 basic permissions you can give ```
 Obviously these permissions are rather rough and if you want a more fine control read all permissions below and assign accordingly.
 
 ### IMPORTANT
-- **DO NOT give yourself ```*``` or ```griefdefender.*``` or it will break GP functionality.**
+- **DO NOT give yourself ```*``` or ```griefdefender.*``` or it will break GD functionality.**
 
 Admins should only have ```griefdefender.admin.*``` and ```griefdefender.user.*```
 
-If you alter any admin permissions while in-game, make sure you run /gpreload as GP caches various permissions for performance gains.
+If you alter any admin permissions while in-game, make sure you run /gdreload as GD caches various permissions for performance gains.
 
 # Claims
 | Permission Node | Description |
