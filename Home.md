@@ -19,6 +19,7 @@ It works out of the box and fully integrates with [LuckPerms](https://ci.lucko.m
 * Inherit system that allows parent claims to enforce protection to children.
 * Interactive chat UI for managing claims and flags.
 * Redstone protection.
+* Restore claims back to world gen state.
 * Schematics for admins to backup/restore claims. (Useful for events)
 * Tracking system for improved protection.  
 * WorldGuard support.
