@@ -48,7 +48,7 @@ You can change a number of settings in the [config file](https://github.com/bloo
 * Dimension
 * World
 
-Global configuration files can affect all of a server’s worlds and dimensions. This is the default level for configs. Dimension configuration files are used to affect a certain dimension or group of worlds. These types of configs will override the global config files. World configuration files are used to modify individual worlds only. World configs override dimension and global configs. To enable the dimension or world configs you have to set `config-enabled=true` inside the config you want to be active.
+Global configuration files can affect all of a server’s worlds and dimensions. This is the default level for configs. Dimension configuration files are used to affect a certain dimension or group of worlds. These types of configs will override the global config files. World configuration files are used to modify individual worlds only. World configs override dimension and global configs.
 
 Claim data can be found inside the folder of the dimension the claim is in, e.g. all overworld world claims are saved inside `config/GriefDefender/worlds/minecraft/overworld/world/ClaimData`.
 
