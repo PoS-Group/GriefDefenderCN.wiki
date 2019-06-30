@@ -58,14 +58,14 @@ By default player data for all worlds combined is found inside the ´GlobalPlaye
  
 ### Permissions
 
-After install GriefDefender correctly, you need to give your players permission to claim land, they aren't given by default. The only permission needed for basic GP setup is `GriefDefender.user`. For basic admin setup, use the permission `GriefDefender.admin`. 
+After install GriefDefender correctly, you need to give your players permission to claim land, they aren't given by default. The only permission needed for basic GP setup is `griefdefender.user.*`. For basic admin setup, use the permission `griefdefender.admin.*`. 
 
 If you want more fine tuned permissions you can find all permissions [here](https://github.com/bloodmc/GriefDefender/wiki/Permissions) and for a list of all command permissions & their usage check [here](https://github.com/bloodmc/GriefDefender/wiki/Commands-Usage-&-Permissions). 
 
 To apply the above permissions in LuckPerms, run the following command
 
 ```
-/lp group <defaultgroup> permission set GriefDefender.user
+/lp group <defaultgroup> permission set griefdefender.user.*
 ```
 
 For ´defaultgroup´ use your default group, use "default" if you don't have one.
