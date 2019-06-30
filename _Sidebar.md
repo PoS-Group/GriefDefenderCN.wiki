@@ -14,9 +14,8 @@
 * [**Trust System**](https://github.com/bloodmc/GriefDefender/wiki/Trust-System)
 * [**WECUI Visuals**](https://github.com/bloodmc/GriefDefender/wiki/WECUI-(Improved-Visuals))
 
-### Modspecifics
-* [**Pixelmon**](https://github.com/bloodmc/GriefDefender/wiki/Pixelmon)
-* [**Gravestone mod**](https://github.com/bloodmc/GriefDefender/wiki/Gravestone-mod)
+### Migration
+* [**GriefPrevention**](https://github.com/bloodmc/GriefDefender/wiki/GriefPrevention)
 
 ### Developers
 * [**Using the API**](https://github.com/bloodmc/GriefDefender/wiki/API)
