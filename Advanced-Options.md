@@ -4,10 +4,10 @@ Options are a way to configure plugins using player/group contexts through your 
 
 `/lp user/group <user|group> meta set <option> <value> [contexts]`
 
-Ex1. Set create basic claim limit of 10 for a group called `vip`
+Ex1. Set create basic claim limit of 10 for a group called `vip`  
 `/lp group vip meta set griefdefender.create-limit gd_claim_type=basic`
 
-Ex1. Set create basic claim limit of 10 for a group called `vip` on server mc01
+Ex1. Set create basic claim limit of 10 for a group called `vip` on server mc01  
 `/lp group vip meta set griefdefender.create-limit gd_claim_type=basic server=mc01`
 
 ## Options Overview
