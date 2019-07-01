@@ -14,9 +14,9 @@
 
 ### Installation
 
-Grab the latest GriefDefender jar from  [Ore](https://ore.spongepowered.org/blood/GriefDefender/versions). Be sure to choose your correct Minecraft version, and keep it always updated! After the download drop it into your sever's mods/plugins folder.
+Download the latest GriefDefender jar from spigot's plugin website. Be sure to choose your correct Minecraft version, and keep it always updated! After the download drop it into your server's plugins folder.
 
-Now start your server once to generate all configuration files, to check if GriefDefender was loaded sucessfully you can type `/sponge plugins`. Next shut down your server and start configuring your server.
+Now start your server once to generate all configuration files, to check if GriefDefender was loaded sucessfully you can check console for `[GriefDefender] Loaded successfully`. Next shut down your server and start configuring your server.
 
 ### Configuration
 
@@ -31,7 +31,7 @@ config/
     ├── Logs/
     ├── worlds/
     │   ├── minecraft/
-    │   │   ├── overworld/
+    │   │   ├── normal/
     │   │   │   ├── world/
     │   │   │   │   ├── ClaimData/
     │   │   │   │   └── world.conf
