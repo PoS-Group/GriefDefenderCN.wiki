@@ -117,7 +117,7 @@ Disable animal damage in all basic claim's for group `starters`
 
 GP:  `/cfg starters entity-damage animal false context[type=basic]`
 
-LP: `/lp group starters set griefdefender.flag.entity-damage.minecraft.animal.* false gd_claim_type=basic`  
+LP: `/lp group starters set griefdefender.flag.entity-damage.minecraft.animal.* false gd_claim_type=basic`
 
 
 ## Available Flags
