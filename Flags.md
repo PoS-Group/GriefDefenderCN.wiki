@@ -6,11 +6,13 @@ Using `/cf` Provides you a UI to edit the default flags for the claim you are in
 
 Flags do not apply to the owner of a claim, this includes Admins in Wilderness or Admin claims.  
 Use overrides if you want to force flags on all users in a claim type. Setting an override in the wilderness affects all claim types.
+
 ## Index
 * [Commands](https://github.com/bloodmc/GriefDefender/wiki/Flags#commands)
   * [Arguments](https://github.com/bloodmc/GriefDefender/wiki/Flags#arguments)
   * [Commandlist](https://github.com/bloodmc/GriefDefender/wiki/Flags#commandlist)
 * [Usage Examples](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-examples)
+* [Usage with LuckPerms](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-with-luckperms)
 * [Available Flags](https://github.com/bloodmc/GriefDefender/wiki/Flags#available-flags)
 
 ## Commands
@@ -107,6 +109,16 @@ To prevent a specific item to be right-clicked on a block.
 `/cf interact-block-secondary item_id block_id false`
 
 Note: Use `interact-block-primary` for left-click
+
+## Usage with LuckPerms
+
+### Example 1
+Disable animal damage in all basic claim's for group `starters`
+
+GP:  `/cfg starters entity-damage animal false context[type=basic]`
+
+LP: `/lp group starters set griefdefender.flag.entity-damage.minecraft.animal.* false gd_claim_type=basic`  
+
 
 ## Available Flags
 All Info provided inside () will be one of the examples.
