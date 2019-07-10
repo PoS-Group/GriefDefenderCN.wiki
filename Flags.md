@@ -7,7 +7,7 @@ Using `/cf` Provides you a UI to edit the default flags for the claim you are in
 Flags do not apply to the owner of a claim, this includes Admins in Wilderness or Admin claims.  
 Use overrides if you want to force flags on all users in a claim type. Setting an override in the wilderness affects all claim types.
 
-Note: Flag commands are just wrappers around LuckPerm's API to set them. Everything set via GD flags, can be set directly using LP. See [Usage with LuckPerms](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-with-luckperms)
+Note: Flag commands are just wrappers around LuckPerm's API. Everything set via GD flags, can be set directly using LP. See [Usage with LuckPerms](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-with-luckperms)
 
 ## Index
 * [Commands](https://github.com/bloodmc/GriefDefender/wiki/Flags#commands)
@@ -117,7 +117,7 @@ Note: Use `interact-block-primary` for left-click
 ### Example 1
 Disable animal damage in all basic claim's for group `starters`
 
-GP:  `/cfg starters entity-damage animal false context[type=basic]`
+GD:  `/cfg starters entity-damage animal false context[type=basic]`
 
 LP: `/lp group starters set griefdefender.flag.entity-damage.minecraft.animal.* false gd_claim_type=basic`
 
