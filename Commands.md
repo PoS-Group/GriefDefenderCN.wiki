@@ -45,10 +45,14 @@ Arguments Key: \<required\> [optional]
 
 Note: Use `public` if you want to trust all users.
 
-* [/gd trust player \<player\>|public <none|accessor|container|builder|manager> ](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-trust-player)
-* [/gd trust group \<group\>|public <none|accessor|container|builder|manager> ](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-trust-group)
-* [/gd trustall \<player\>|public](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-trustall-player)
+* [/gd trust player \<player\>|public <accessor|container|builder|manager> ](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-trust-player)
+* [/gd trust group \<group\>|public <accessor|container|builder|manager> ](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-trust-group)
+* [/gd trustall player \<player\>|public](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-trustall-player)
 * [/gd trustall group \<group\>|public](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-trustall-group)
+* [/gd untrust player \<player\>|public ](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-untrust-player)
+* [/gd untrust group \<group\>|public ](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-untrust-group)
+* [/gd untrustall player \<player\>|public](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-untrustall-player)
+* [/gd untrustall group \<group\>|public](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-untrustall-group)
 * [/gd trust list](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-trust-list)
 
 ### Admin
@@ -248,19 +252,17 @@ Gets/Sets options for a player in claim you are standing in.
 ### Trust
 Note: `public` is for all users.
 ___
-#### `/trust player <player>|public <trusttype>`
-*None*: `Revokes a player's access to your claim`  
+#### `/gd trust player <player>|public <trusttype>`
 *Accessor*: `Grants a player entry to your claim(s) and use of your bed`  
 *Container*: `Grants a player access to your claim's containers, crops, animals, bed, buttons, and levers`  
 *Builder*: `Grants a player edit access to your claim(s)`  
 *Manager*: `Grants a player access to all of the above including claim settings`  
 **Aliases**: `trust`
 
-Grants a player access to your claim(s)
+Grants a player access to your claim(s).
 
 ___
-#### `/trust group <group>|public <trusttype>`
-*None*: `Revokes a group's access to your claim`  
+#### `/gd trust group <group>|public <trusttype>`
 *Accessor*: `Grants a group entry to your claim(s) and use of your bed`  
 *Container*: `Grants a group access to your claim's containers, crops, animals, bed, buttons, and levers`  
 *Builder*: `Grants a group edit access to your claim(s)`  
@@ -270,27 +272,48 @@ ___
 Grants a group access to your claim(s)
 
 ___
-#### `/trustall player <player>|public <trusttype>`
-*None*: `Revokes a player's access to ALL your claim`  
+#### `/gd trustall player <player>|public <trusttype>`
 *Accessor*: `Grants a player entry to ALL your claim(s) and use of your bed`  
 *Container*: `Grants a player access to ALL your claim's containers, crops, animals, bed, buttons, and levers`  
 *Builder*: `Grants a player edit access to ALL your claim(s)`  
 *Manager*: `Grants a player access to all of the above including claim settings`
 **Aliases**: `trust`
 
-Grants a player access to ***ALL*** your claim(s)
+Grants a player access to ***ALL*** your claim(s).
 
 ___
-#### `/trustall group <group>|public <trusttype>`
-*None*: `Revokes a group's access to ALL your claim`  
+#### `/gd trustall group <group>|public <trusttype>`
 *Accessor*: `Grants a group entry to ALL your claim(s) and use of your bed`  
 *Container*: `Grants a group access to ALL your claim's containers, crops, animals, bed, buttons, and levers`  
 *Builder*: `Grants a group edit access to ALL your claim(s)`  
 *Manager*: `Grants a group access to all of the above including claim settings`
-**Aliases**: `trustgroup`
+**Aliases**: `trustallgroup`
 
-Grants a group access to ***ALL*** your claim(s)
+Grants a group access to ***ALL*** your claim(s).
 
+___
+#### `/gd untrust player <player>|public`
+**Aliases**: `untrust`
+
+Revokes a player's access to your claim.
+
+___
+#### `/gd untrust group <group>|public`
+**Aliases**: `untrustgroup`
+
+Revokes a group's access to your claim.
+
+___
+#### `/gd untrustall player <player>|public`
+**Aliases**: `untrustall`
+
+Revokes a player's access to ***ALL*** your claim(s).
+
+___
+#### `/untrustall group <group>|public`
+**Aliases**: `untrustallgroup`
+
+Revokes a group's access to ***ALL*** your claim(s).
 ___
 #### `/gd trust list`
 Lists permissions for the claim you're standing in
