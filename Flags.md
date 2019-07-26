@@ -125,7 +125,7 @@ LP: `/lp group starters set griefdefender.flag.entity-damage.minecraft.animal.* 
 ## Available Flags
 All Info provided inside () will be one of the examples.
 
-**_The most current list will always be available [here](https://github.com/bloodmc/GriefDefender/blob/master/src/main/java/me/ryanhamshire/griefprevention/GPFlags.java)._**
+**_The most current list will always be available [here](https://github.com/bloodmc/GriefDefenderAPI/blob/master/src/main/java/com/griefdefender/api/permission/flag/Flags.java)._**
 - **block-break** - Use to manage block breaking (Allowing to break a Dirt Block)
 - **block-grow** - Use to manage block growth
 - **block-place** - Use to manage block placing (Allowing to place a Dirt Block)
