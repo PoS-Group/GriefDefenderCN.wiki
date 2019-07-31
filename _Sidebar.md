@@ -16,6 +16,7 @@
 
 ### Migration
 * [**GriefPrevention**](https://github.com/bloodmc/GriefDefender/wiki/GriefPrevention)
+* [**WorldGuard**](https://github.com/bloodmc/GriefDefender/wiki/WorldGuard)
 
 ### Developers
 * [**Using the API**](https://github.com/bloodmc/GriefDefender/wiki/API)
