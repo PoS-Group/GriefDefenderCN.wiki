@@ -20,7 +20,7 @@ If you alter any admin permissions while in-game, make sure you run /gdreload as
 | .user.claim.command.basic-mode  | Allows to use basic claim shovel mode |
 | .user.claim.command.give.book | Allows players to get a manual about claiming (Not currently implemented) |
 | .user.claim.command.give.pet  | Allows a player to give away a pet they tamed |
-| .user.claim.command.bank | ??? |
+| .user.claim.command.bank |  |
 | .user.claim.command.buy | Allows to buy a claim (Requires economy plugin) |
 | .user.claim.command.info.others | Allows to get information about others claims |
 | .user.claim.command.info.base | Allows to get information about claims |
@@ -29,21 +29,21 @@ If you alter any admin permissions while in-game, make sure you run /gdreload as
 | .user.claim.command.sell | Allows to sell a claim (Requires economy plugin) |
 | .user.claim.command.spawn | Allows to use claim spawn |
 | .user.claim.command.set-spawn | Allows to set claim spawn |
-| .user.claim.command.claim.tax | ??? |
-| .user.claim.command.worldedit-claim | ??? |
+| .user.claim.command.claim.tax |  |
+| .user.claim.command.worldedit-claim |  |
 | .user.claim.command.name | Allows to set a claimname |
 | .user.claim.command.farewell | Allows to set a claim farewell |
 | .user.claim.command.greeting | Allows to set a claim greeting |
 | .user.claim.command.subdivide-mode | Allows to use subdivide shovel mode |
-| .user.town.command.bank | ??? |
-| .user.town.command.chat | ??? |
+| .user.town.command.bank |  |
+| .user.town.command.chat |  |
 | .user.town.command.info.base | Allows to get information about town claims |
 | .user.town.command.info.others | Allows to get information about others town claims |
 | .user.town.command.info.teleport.others | Allows a user to use the teleport feature in town claiminfo on other claims |
 | .user.town.command.info.teleport.base | Allows a user to use the teleport feature in town claiminfo |
 | .user.town.command.name | Allows to set a town claimname |
-| .user.town.command.tag | ??? |
-| .user.town.command.tax | ??? |
+| .user.town.command.tag |  |
+| .user.town.command.tax |  |
 | .user.claim.command.town-mode | Allows to use town shovel mode |
 | .user.claim.command.transfer  | Allows to transfer own claims |
 | .user.claim.command.buy-blocks | Allows to buy claim blocks (Requires economy plugin) |
@@ -51,7 +51,7 @@ If you alter any admin permissions while in-game, make sure you run /gdreload as
 | .user.claim.command.list-flags | Allows to list claim flags |
 | .user.claim.command.ban-item | Allows to ban items in claims |
 | .user.claim.command.unban-item | Allows to unban items in claims |
-| .user.claim.command.siege | ??? |
+| .user.claim.command.siege |  |
 | .user.claim.command.inherit | Allows to toggle inheritance from parent claim |
 | .user.claim.create.base  | Allows to create a basic claim |
 | .user.claim.create.basic | Allows to create/resize basic claims |
@@ -63,7 +63,7 @@ If you alter any admin permissions while in-game, make sure you run /gdreload as
 | .user.claim.resize | Allows to resize claims |
 | .user.claim.show-tutorial | Allows to see claim tutorial text when creating/resizing claims |
 | .user.claim.list.other | Allows to list other player claims |
-| .user.claim.siege.immune | ??? |
+| .user.claim.siege.immune |  |
 | .user.claim.visualize.base | Allows player to visualize their claims |
 | .user.claim.visualize.nearby | Allows player to visualize nearby claims |
 | .user.command.info.base | Allows to get information about self |
@@ -82,7 +82,7 @@ If you alter any admin permissions while in-game, make sure you run /gdreload as
 
 _*If you want your users to edit their claim flags, please make sure you've read the Global Config's section on [user claim flags](https://github.com/bloodmc/| /wiki/Global-Config#user-claim-flags)._
 
-#Options
+# Options
 | Permission Node | Description |
 | --------- | ----------- |
 | .user.claim.command.option.base | Allows to use the claimoption command |
