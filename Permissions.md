@@ -80,7 +80,7 @@ If you alter any admin permissions while in-game, make sure you run /gdreload as
 | .user.claim.command.flag.group | Allows to use the claimflag for groups command |
 | .user.claim.command.flag.reset | Allows to use the claimreset command |
 
-_*If you want your users to edit their claim flags, please make sure you've read the Global Config's section on [user claim flags](https://github.com/bloodmc/| /wiki/Global-Config#user-claim-flags)._
+_*If you want your users to edit their claim flags, please make sure you've read the Global Config's section on [user claim flags](https://github.com/bloodmc/GriefDefender/wiki/Global-Config#user-claim-flags)._
 
 # Options
 | Permission Node | Description |
