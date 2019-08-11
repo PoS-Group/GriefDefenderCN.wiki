@@ -1,8 +1,11 @@
 ### GriefDefender supports a complete migration from GriefPrevention Bukkit. To migrate to GriefDefender, perform the following steps 
 
-1. Start the server at least once to generate GriefDefender configs.
-2. Edit global.conf under ./plugins/GriefDefender/
-3. Locate section
+1. Add GriefDefender jar to plugins
+2. Remove GriefPrevention jar from plugins
+3. Start the server to generate GriefDefender configs.
+4. Stop server
+5. Edit global.conf under ./plugins/GriefDefender/
+6. Locate section
 ```
 # List of migrators that convert old or other protection data into the current GD claim data format.
 # Note: It is recommended to backup data before using.
@@ -13,8 +16,8 @@ migrator {
     classic=false
 }
 ```
-4. Set classic to `true`
-5. Start server
+7. Set classic to `true`
+8. Start server
 
 If done properly, GriefDefender will migrate all data from `plugins/GriefPreventionData` to `plugins/GriefDefender`.
 Migration output should appear in console as it is migrating.
