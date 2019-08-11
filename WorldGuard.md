@@ -69,17 +69,20 @@ notify-exit
 ```
 
 ## Migration Steps
-1. Start the server at least once to generate GriefDefender configs.
-2. Edit global.conf under ./plugins/GriefDefender/
-3. Locate section
+1. Add GriefDefender jar to plugins
+2. Remove WorldGuard jar from plugins
+3. Start the server at least once to generate GriefDefender configs.
+4. Stop server
+5. Edit global.conf under ./plugins/GriefDefender/
+6. Locate section
 ```
 # Set to true to enable WorldGuard data migrator.
 # Note: Only cuboid regions are supported.
 # Note: It is recommended to backup data before using.
 worldguard=false
 ```
-4. Set worldguard to `true`
-5. Start server
+7. Set worldguard to `true`
+8. Start server
 
 If done properly, GriefDefender will migrate each world's data as it loads from `plugins/WorldGuard/data/<worldname>` to `plugins/GriefDefender`.
 Migration output should appear in console as it is migrating.
