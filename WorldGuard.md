@@ -2,7 +2,7 @@
 
 ### Current Limitations
 * Only supports cuboid regions.
-* Does not support overlapping regions. (Regions crossing bounds)
+* Does not support regions that cross eachother's boundaries.
 * Does not support custom flags currently. (Will support in future release)
 
 The following WG flags are currently supported for migration:
