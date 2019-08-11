@@ -10,7 +10,7 @@ In order to use WECUI, the following is required to be installed
 * WECUI (Fabric Version) - [Download](https://github.com/mikroskeem/WorldEditCUI#installation) 
 
 ***1.12 and under***  
-* Liteloader Forge - [Download](http://jenkins.liteloader.com/job/LiteLoader%201.12.2/lastSuccessfulBuild/artifact/build/libs/liteloader-1.12.2-SNAPSHOT-release.jar)   OR  Liteloader Vanilla - [Download](http://www.liteloader.com/download)  
+* Liteloader Vanilla - [Download](http://www.liteloader.com/download)    OR    Liteloader Forge - [Download](http://jenkins.liteloader.com/job/LiteLoader%201.12.2/lastSuccessfulBuild/artifact/build/libs/liteloader-1.12.2-SNAPSHOT-release.jar)
 * WECUI (LiteLoader version) - [Download](https://minecraft.curseforge.com/projects/worldeditcui)
 
 **Server**
