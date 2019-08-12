@@ -1,5 +1,6 @@
-:warning: Before using GriefPrevention migrator, backup your data (including LuckPerms).  
-It is recommended to test migration on a test server before applying to production to ensure everything works as expected. :warning: 
+:warning:  
+Before using GriefPrevention migrator, backup your data (including LuckPerms).  
+It is recommended to test migration on a test server before applying to production to ensure everything works as expected.   :warning: 
 
 ### GriefDefender supports a complete migration from GriefPrevention Bukkit. To migrate to GriefDefender, perform the following steps 
 
