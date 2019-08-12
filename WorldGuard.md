@@ -1,4 +1,4 @@
-:warning: Before using WorldGuard migrator, backup your data (including LuckPerms) :warning: 
+:warning: Before using WorldGuard migrator, backup your data (including LuckPerms).  It is recommended to test migration on a test server before applying to production to ensure everything works as expected.
 
 ### GriefDefender supports a migration of cuboid regions from WorldGuard. To migrate to GriefDefender, perform the following steps 
 
