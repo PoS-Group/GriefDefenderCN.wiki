@@ -36,7 +36,6 @@ If you alter any admin permissions while in-game, make sure you run /gdreload as
 | griefdefender.user.claim.command.greeting | Allows to set a claim greeting |
 | griefdefender.user.claim.command.subdivide-mode | Allows to use subdivide shovel mode |
 | griefdefender.user.town.command.bank |  |
-| griefdefender.user.town.command.chat |  |
 | griefdefender.user.town.command.info.base | Allows to get information about town claims |
 | griefdefender.user.town.command.info.others | Allows to get information about others town claims |
 | griefdefender.user.town.command.info.teleport.others | Allows a user to use the teleport feature in town claiminfo on other claims |
@@ -51,7 +50,6 @@ If you alter any admin permissions while in-game, make sure you run /gdreload as
 | griefdefender.user.claim.command.list-flags | Allows to list claim flags |
 | griefdefender.user.claim.command.ban-item | Allows to ban items in claims |
 | griefdefender.user.claim.command.unban-item | Allows to unban items in claims |
-| griefdefender.user.claim.command.siege |  |
 | griefdefender.user.claim.command.inherit | Allows to toggle inheritance from parent claim |
 | griefdefender.user.claim.create.base  | Allows to create a basic claim |
 | griefdefender.user.claim.create.basic | Allows to create/resize basic claims |
@@ -63,7 +61,6 @@ If you alter any admin permissions while in-game, make sure you run /gdreload as
 | griefdefender.user.claim.resize | Allows to resize claims |
 | griefdefender.user.claim.show-tutorial | Allows to see claim tutorial text when creating/resizing claims |
 | griefdefender.user.claim.list.other | Allows to list other player claims |
-| griefdefender.user.claim.siege.immune |  |
 | griefdefender.user.claim.visualize.base | Allows player to visualize their claims |
 | griefdefender.user.claim.visualize.nearby | Allows player to visualize nearby claims |
 | griefdefender.user.command.info.base | Allows to get information about self |
@@ -141,22 +138,7 @@ _*If you want your users to edit their claim flags, please make sure you've read
 | griefdefender.admin.claim.override.resize |  |
 | griefdefender.admin.claim.override.limit | Allows to ignore claim block limit |
 | griefdefender.admin.eavesdrop.signs |  |
-| griefdefender.admin.command.unlock-drops |  |
-| griefdefender.admin.no-pvp-immunity |  |
 
-# Chat
-| Permission Node | Description |
-| --------- | ----------- |
-| griefdefender.user.chat.command.ignore | Allows to ignore players |
-| griefdefender.user.chat.command.unignore | Allows to unignore players |
-| griefdefender.admin.chat.command.list | Allows to list ignored players |
-| griefdefender.admin.chat.command.separate | Allows to seperate players |
-| griefdefender.admin.chat.command.unseparate | Allows to unseperate players |
-| griefdefender.admin.chat.command.softmute | Allows to softmute players |
-| griefdefender.admin.chat.not-ignorable | Player can't be ignored |
-| griefdefender.admin.chat.spam-override | Player isn't affected by spam filter |
-| griefdefender.admin.chat.profanity-override | Player isn't affected by profanity filter |
-| griefdefender.admin.chat.eavesdrop | Player can see softmuted messages |
 
 # Misc
 | Permission Node | Description |
