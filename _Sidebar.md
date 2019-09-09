@@ -9,6 +9,7 @@
 * [**Global Config**](https://github.com/bloodmc/GriefDefender/wiki/Global-Config)
 * [**Debugging**](https://github.com/bloodmc/GriefDefender/wiki/Debugging)
 * [**Flags**](https://github.com/bloodmc/GriefDefender/wiki/Flags)
+* [**Flags GUI**](https://github.com/bloodmc/GriefDefender/wiki/Flags-GUI)
 * [**Advanced Options**](https://github.com/bloodmc/GriefDefender/wiki/Advanced-Options)
 * [**Claiminfo**](https://github.com/bloodmc/GriefDefender/wiki/Claiminfo)
 * [**Trust System**](https://github.com/bloodmc/GriefDefender/wiki/Trust-System)
