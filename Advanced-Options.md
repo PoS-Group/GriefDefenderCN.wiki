@@ -16,12 +16,12 @@ Option                                           | Default Value | Description |
 -------------------------------------------------|---------------|--------------|
 ```griefdefender.abandon-delay```  | 0 | The number of days to delay before allowing a player to abandon a newly created claim.
 ```griefdefender.abandon-return-ratio```       |   1.0         | The portion of basic claim blocks returned to a player when a basic claim is abandoned.
-```griefdefender.blocks-accrued-per-hour```    |   120         | Blocks earned per hour. By default, each 'active' player should receive 6 blocks every 5 min. Note: The player must have moved at least 3 blocks since last delivery. If using 'wilderness-cuboids', this value is 30720 by default with 1536 blocks every 5 min to players. Minimum setting is 12 due to 5 minute check interval, setting it lower will result in no blocks accruing.
+```griefdefender.blocks-accrued-per-hour```    |   120         | Blocks earned per hour. By default, each 'active' player should receive 6 blocks every 5 min.  Note: The player must have moved at least 3 blocks since last delivery. If using 'wilderness-cuboids', this value is 30720 by default with 1536 blocks every 5 min to players. Minimum setting is 12 due to 5 minute check interval, setting it lower will result in no blocks accruing.
 ```griefdefender.chest-expiration```     |   7           | Number of days of inactivity before an automatic chest claim will be deleted.
 ```griefdefender.create-mode```    | 0 | The default claiming mode set for players on login. (0 = 2D, 1 = 3D)
 ```griefdefender.create-limit```         |   20           | Maximum number of basic claims per player. (0 = unlimited)
-```griefdefender.economy-block-cost``` | 0.0 | The economy amount to charge per block of a claim.\nNote: If set to 0 or less, the buy block feature will be disabled.
-```griefdefender.economy-sell-return``` | 0.0 | The return ratio for selling claim blocks.\nNote: If set to 0 or less, the sell block feature will be disabled.
+```griefdefender.economy-block-cost``` | 0.0 | The economy amount to charge per block of a claim.  Note: If set to 0 or less, the buy block feature will be disabled.
+```griefdefender.economy-sell-return``` | 0.0 | The return ratio for selling claim blocks. Note: If set to 0 or less, the sell block feature will be disabled.
 ```griefdefender.expiration```    |   14          | Number of days of inactivity before a basic claim will be deleted.
 ```griefdefender.initial-blocks```       |   100         | The number of claim blocks a player has initially, by default. Note: If using 'wilderness-cuboids', this value is 25600 by default.
 ```griefdefender.max-accrued-blocks```   |   80000       | The limit on accrued blocks (over time). doesn't limit purchased or admin-gifted blocks. Note: If using 'wilderness-cuboids', this value is 20480000 by default.
@@ -29,15 +29,15 @@ Option                                           | Default Value | Description |
 ```griefdefender.min-size-x```<br>```griefdefender.max-size-x```    |   10/5000          | The min/max size in blocks that the x-axis can be.
 ```griefdefender.min-size-y```<br>```griefdefender.max-size-y```    |   5/256          | The min/max size in blocks that the y-axis can be.
 ```griefdefender.min-size-z```<br>```griefdefender.max-size-z```    |   10/5000          | The min/max size in blocks that the z-axis can be.
-```griefdefender.player-deny-flight``` | false | Used to determine if a player is unable to fly in a claim.\nNote: This does not give players the ability to fly, it merely removes the ability if set. This provides the greatest compatibility with plugins.
-```griefdefender.player-deny-godmode``` | false | Used to determine if a player can be in godmode within a claim.\nNote: This does not give players the ability to be in godmode, it merely removes the ability if set. This provides the greatest compatibility with plugins.
+```griefdefender.player-deny-flight``` | false | Used to determine if a player is unable to fly in a claim.  Note: This does not give players the ability to fly, it merely removes the ability if set. This provides the greatest compatibility with plugins.
+```griefdefender.player-deny-godmode``` | false | Used to determine if a player can be in godmode within a claim.  Note: This does not give players the ability to be in godmode, it merely removes the ability if set. This provides the greatest compatibility with plugins.
 ```griefdefender.player-deny-hunger``` | false | Used to if a player's hunger is denied in a claim.
 ```griefdefender.player-gamemode``` | undefined | Used to determine the gamemode of a player in a claim.
-```griefdefender.player-health-regen``` | 0.0 | Used to set the health regen amount for a player in a claim.\nNote: If the player is at max health, this will have no effect.
+```griefdefender.player-health-regen``` | 0.0 | Used to set the health regen amount for a player in a claim.  Note: If the player is at max health, this will have no effect.
 ```griefdefender.player-keep-inventory``` | undefined | Used to determine if a player can keep inventory after death in a claim.
 ```griefdefender.player-keep-level``` | undefined | Used to determine if a player can keep their level after death in a claim.
 ```griefdefender.player-teleport-delay``` | undefined | Used to determine the delay before teleporting a player to a new location.
-```griefdefender.player-walk-speed``` | -1.0 | Used to set a player's walk speed in a claim.\nNote: (-1 = undefined)
+```griefdefender.player-walk-speed``` | -1.0 | Used to set a player's walk speed in a claim.  Note: (-1 = undefined)
 ```griefdefender.player-weather``` | undefined | Used to a player's weather in a claim. Supported types are clear and rain.
 ```griefdefender.spawn-limit``` | 0 | The limit of entity spawns a claim can have.
 ```griefdefender.tax-expiration``` | 7		| Number of days after not paying taxes before an automatic chest claim will be frozen.
