@@ -109,13 +109,13 @@ Note: This command will not work unless the server has WorldEdit.
 
 ___
 #### `/gd claim farewell`
-**Arguments**: `<message>`
+**Arguments**: `<message>`  
 Sets the farewell message of your claim
 
 To unset, `/gd claim farewell clear`
 ___
 #### `/gd claim greeting`
-**Arguments**: `<message>`
+**Arguments**: `<message>`  
 Sets the greeting message of your claim
 
 To unset, `/gd claim greeting clear`
@@ -126,82 +126,82 @@ View a list of claims for sale. Click [Buy] to purchase.
 
 ___
 #### `/gd sell claim`
-**Arguments**: `<price>`
+**Arguments**: `<price>`  
 Puts your claim up for sale at the set price. To disable sale, set the price to -1 or set ForSale setting in /claiminfo to false.
 
 ___
 #### `/gd buy blocks`
-**Aliases**: `buyblocks`
-**Arguments**: `<numberOfBlocks>`
+**Aliases**: `buyblocks`  
+**Arguments**: `<numberOfBlocks>`  
 
 Purchases additional claim blocks with server money. Doesn't work on servers without any economy plugin.
 
 ___
 #### `/gd sell blocks`
-**Aliases**: `sellblocks`
-**Arguments**: `<numberOfBlocks>`
+**Aliases**: `sellblocks`  
+**Arguments**: `<numberOfBlocks>`  
 
 Sell your claim blocks for server money. Doesn't work on servers without any economy plugin.
 
 ___
 #### `/gd cuboid`
-**Aliases**: `cuboid`
+**Aliases**: `cuboid`  
 
 Toggles 3D cuboid claims mode.
 
 ___
 #### `/gd claim inherit`
-**Aliases**: `inherit`
+**Aliases**: `inherit`  
 
 Toggles parent claim inherit mode
 
 ___
 #### `/gd claim list`
-**Aliases**: `claimlist`
-**Arguments**: `[<player> [world]]`
+**Aliases**: `claimlist`  
+**Arguments**: `[<player> [world]]`  
 
 List information about a player's claims.
 
 ___
 #### `/gd claim info`
-**Aliases**: `claiminfo`
-**Arguments**: `[id]`
+**Aliases**: `claiminfo`  
+**Arguments**: `[id]`  
 
 Gets information about a claim you are standing in or by claim id.
 
 ___
 #### `/gd claim setspawn`
-**Aliases**: `claimsetspawn`
+**Aliases**: `claimsetspawn`  
 
 Sets the spawn of your claim to the location you are standing in.
 
 ___
 #### `/gd claim spawn`
-**Aliases**: `claimspawn`
+**Aliases**: `claimspawn`  
 
 Teleports you to claim spawn, if available.
 
 ___
 #### `/gd mode subdivide`
-**Aliases**: `modesubdivide`
+**Aliases**: `modesubdivide`  
 
 Switches the shovel tool to subdivision mode, used to subdivide your claims
 
 ___
 #### `/gd claim transfer`
-**Aliases**: `transferclaim`
-**Arguments**: `<player>`
+**Aliases**: `transferclaim`  
+**Arguments**: `<player>`  
 
 Transfer the claim you're standing in to a player.
 
 ___
 #### `/gd claim name`
-**Arguments**: `<name>`
+**Arguments**: `<name>`  
 Sets the name of your claim
 
 ___
 #### `/gd player info`
-**Arguments**: `<player> <world>|<player>|[<world>]`
+**Arguments**: `<player> <world>|<player>|[<world>]`  
 Gets information about a player and their claimblocks
 
 
@@ -215,22 +215,22 @@ Toggles claim flag debug mode
 
 ___
 #### `/gd flag claim`
-**Aliases**: `cf`
-**Arguments**: `[<flag> <target> <value> context[key=value]]`
+**Aliases**: `cf`  
+**Arguments**: `[<flag> <target> <value> context[key=value]]`  
 
 Gets/Sets claim flags in the claim you are standing in.
 
 ___
 #### `/gd flag group`
-**Aliases**: `cfg`
-**Arguments**: `<group> <flag> <target> <value> context[key=value]]`
+**Aliases**: `cfg`  
+**Arguments**: `<group> <flag> <target> <value> context[key=value]]`  
 
 Gets/Sets flag permission for a group in claim you are standing in.
 
 ___
 #### `/gd flag player`
-**Aliases**: `cfp`
-**Arguments**: `<player> <flag> <target> <value> context[key=value]]`
+**Aliases**: `cfp`  
+**Arguments**: `<player> <flag> <target> <value> context[key=value]]`  
 
 Adds flag permission to player.
 
@@ -244,22 +244,22 @@ Resets a claim to flag defaults.
 ### Options
 ___
 #### `/gd option claim `
-**Aliases**: `co`
-**Arguments**: `[<option> <value>]`
+**Aliases**: `co`  
+**Arguments**: `[<option> <value>]`  
 
 Gets/Sets options in the claim you are standing in.
 
 ___
 #### `/gd option group`
-**Aliases**: `cog`
-**Arguments**: `<group> [<option> <value>]`
+**Aliases**: `cog`  
+**Arguments**: `<group> [<option> <value>]`  
 
 Gets/Sets options for a group in claim you are standing in.
 
 ___
 #### `/gd option player`
-**Aliases**: `cop`
-**Arguments**: `<player> [<option> <value>]`
+**Aliases**: `cop`  
+**Arguments**: `<player> [<option> <value>]`  
 
 Gets/Sets options for a player in claim you are standing in.
 
@@ -272,8 +272,8 @@ ___
 *Container*: `Grants a player access to your claim's containers, crops, animals, bed, buttons, and levers`  
 *Builder*: `Grants a player edit access to your claim(s)`  
 *Manager*: `Grants a player access to all of the above including claim settings`  
-**Aliases**: `trust`
-**Arguments**: `<player>|public <trusttype>`
+**Aliases**: `trust`  
+**Arguments**: `<player>|public <trusttype>`  
 
 Grants a player access to your claim(s).
 
@@ -283,8 +283,8 @@ ___
 *Container*: `Grants a group access to your claim's containers, crops, animals, bed, buttons, and levers`  
 *Builder*: `Grants a group edit access to your claim(s)`  
 *Manager*: `Grants a group access to all of the above including claim settings`  
-**Aliases**: `trustgroup`
-**Arguments**: `<group>|public <trusttype>`
+**Aliases**: `trustgroup`  
+**Arguments**: `<group>|public <trusttype>`  
 
 Grants a group access to your claim(s)
 
@@ -294,8 +294,8 @@ ___
 *Container*: `Grants a player access to ALL your claim's containers, crops, animals, bed, buttons, and levers`  
 *Builder*: `Grants a player edit access to ALL your claim(s)`  
 *Manager*: `Grants a player access to all of the above including claim settings`
-**Aliases**: `trust`
-**Arguments**: `<player>|public <trusttype>`
+**Aliases**: `trust`  
+**Arguments**: `<player>|public <trusttype>`  
 
 Grants a player access to ***ALL*** your claim(s).
 
@@ -305,36 +305,36 @@ ___
 *Container*: `Grants a group access to ALL your claim's containers, crops, animals, bed, buttons, and levers`  
 *Builder*: `Grants a group edit access to ALL your claim(s)`  
 *Manager*: `Grants a group access to all of the above including claim settings`
-**Aliases**: `trustallgroup`
-**Arguments**: `<group>|public <trusttype>`
+**Aliases**: `trustallgroup`  
+**Arguments**: `<group>|public <trusttype>`  
 
 Grants a group access to ***ALL*** your claim(s).
 
 ___
 #### `/gd untrust player`
-**Aliases**: `untrust`
-**Arguments**: `<player>|public`
+**Aliases**: `untrust`  
+**Arguments**: `<player>|public`  
 
 Revokes a player's access to your claim.
 
 ___
 #### `/gd untrust group`
-**Aliases**: `untrustgroup`
-**Arguments**: `<group>|public`
+**Aliases**: `untrustgroup`  
+**Arguments**: `<group>|public`  
 
 Revokes a group's access to your claim.
 
 ___
 #### `/gd untrustall player`
-**Aliases**: `untrustall`
-**Arguments**: `<player>|public`
+**Aliases**: `untrustall`  
+**Arguments**: `<player>|public`  
 
 Revokes a player's access to ***ALL*** your claim(s).
 
 ___
 #### `/untrustall group`
-**Aliases**: `untrustallgroup`
-**Arguments**: `<group>|public`
+**Aliases**: `untrustallgroup`  
+**Arguments**: `<group>|public`  
 
 Revokes a group's access to ***ALL*** your claim(s).
 ___
@@ -346,34 +346,34 @@ Lists permissions for the claim you're standing in
 
 ___
 #### `/gd player adjustbonusblocks`
-**Aliases**: `adjustbonusblocks`
-**Arguments**: `<player> <amount> [world]`
+**Aliases**: `adjustbonusblocks`  
+**Arguments**: `<player> <amount> [world]`  
 
 Adds or subtracts bonus claim blocks for a player
 
 ___
 #### `/gd player setaccruedblocks`
-**Aliases**: `setaccruedblocks`
-**Arguments**: `<player> <amount> [<world>]`
+**Aliases**: `setaccruedblocks`  
+**Arguments**: `<player> <amount> [<world>]`  
 
 Updates a player's accrued claim block total.
 
 ___
 #### `/gd mode admin`
-**Aliases**: `modeadmin`
+**Aliases**: `modeadmin`  
 
 Switches the shovel tool to administrative claims mode
 
 ___
 #### `/gd delete claim`
-**Aliases**: `deleteclaim`
+**Aliases**: `deleteclaim`  
 
 Deletes the claim you're standing in, even if it's not your claim
 
 ___
 #### `/gd delete all`
-**Aliases**: `deleteall`
-**Arguments**: `[player]`
+**Aliases**: `deleteall`  
+**Arguments**: `[player]`  
 
 Delete all of another player's claims
 
@@ -383,38 +383,38 @@ Deletes all administrative claims
 
 ___
 #### `/gd claim ignore`
-**Aliases**: `ignoreclaims`
+**Aliases**: `ignoreclaims`  
 
 Toggles ignore claims mode
 
 ___
 #### `/gd claim clear`
-**Arguments**: `<target> [<claim> [<world>]]`
+**Arguments**: `<target> [<claim> [<world>]]`  
 Allows clearing of entities within one or more claims.
 
 ___
 #### `/gd permission group`
-**Aliases**: `cpg`
-**Arguments**: `<group> [<permission> <value>]`
+**Aliases**: `cpg`  
+**Arguments**: `<group> [<permission> <value>]`  
 
 Sets a permission on a group with a claim context
 
 ___
 #### `/gd permission player`
-**Aliases**: `cpp`
-**Arguments**: `<player> [<permission> <value>]`
+**Aliases**: `cpp`  
+**Arguments**: `<player> [<permission> <value>]`  
 
 Sets a permission on a player with a claim context
 
 ___
 #### `/gd mode nature`
-**Aliases**: `rn`
+**Aliases**: `rn`  
 
 Switches the shovel tool to restoration mode
 
 ___
 #### `/gd debug`
-**Arguments**: `<on>|<off>|<record>|<paste> [<player>]`
+**Arguments**: `<on>|<off>|<record>|<paste> [<player>]`  
 Toggles debug
 
 ___
