@@ -9,24 +9,24 @@ Arguments Key: \<required\> [optional]
 * [/gd abandon all](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-all)
 * [/gd abandon top](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-top)
 * [/gd claim we](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-we)
-* [/gd claim farewell \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-farewell-message)
-* [/gd claim greeting \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-greeting-message)
+* [/gd claim farewell \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-farewell)
+* [/gd claim greeting \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-greeting)
 * [/gd buy blocks [numberOfBlocks]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-buy-blocks)
 * [/gd buy claim](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-buy-claim)
 * [/gd sell blocks [numberOfBlocks]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-sell-blocks)
-* [/gd sell claim \<price\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-sell-claim)
+* [/gd sell claim \<price\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-sell-claim-price)
 * [/gd claim inherit](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-inherit)
 * [/gd claim list [\<player\> [world]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-list)
 * [/gd claim info [id]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-info)
 * [/gd claim setspawn](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-setspawn)
 * [/gd claim spawn](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-spawn)
 * [/gd claim transfer [player]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-transfer)
-* [/gd claim name ["name"]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-name)
+* [/gd claim name [name]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-name)
 * [/gd cuboid](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-cuboid)
 * [/gd mode basic](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-basic)
 * [/gd mode subdivide](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-subdivide)
 * [/gd mode town](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-town)
-* [/gd player info \<player\> \<world\>|\<player\>|[\<world\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-info)
+* [/gd player info \<player\> \<world\>|\<player\>|[\<world\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-info-player-worldplayerworld)
 
 ### Flags
 
@@ -37,7 +37,7 @@ Arguments Key: \<required\> [optional]
 * [/gd flag reset](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-reset)
 
 ### Options
-* [/gd option [\<option\> \<value\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-claim-option-value)
+* [/gd option [\<option\> \<value\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-claim)
 * [/gd option group \<group\> [\<option\> \<value\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-group)
 * [/gd option player \<player\> [\<option\> \<value\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-player)
 
@@ -108,34 +108,38 @@ Claims a selection made in WorldEdit.
 Note: This command will not work unless the server has WorldEdit.
 
 ___
-#### `/gd claim farewell <message>`
+#### `/gd claim farewell`
+**Arguments**: `<message>`
 Sets the farewell message of your claim
 
-To unset, `/gd claim farewell ""`
+To unset, `/gd claim farewell clear`
 ___
-#### `/gd claim greeting <message>`
+#### `/gd claim greeting`
+**Arguments**: `<message>`
 Sets the greeting message of your claim
 
-To unset, `/gd claim greeting ""`
+To unset, `/gd claim greeting clear`
 ___
 #### `/gd buy claim`
 
 View a list of claims for sale. Click [Buy] to purchase.
 
 ___
-#### `/gd sell claim [price]`
-
+#### `/gd sell claim`
+**Arguments**: `<price>`
 Puts your claim up for sale at the set price. To disable sale, set the price to -1 or set ForSale setting in /claiminfo to false.
 
 ___
-#### `/gd buy blocks [numberOfBlocks]`
+#### `/gd buy blocks`
 **Aliases**: `buyblocks`
+**Arguments**: `<numberOfBlocks>`
 
 Purchases additional claim blocks with server money. Doesn't work on servers without any economy plugin.
 
 ___
-#### `/gd sell blocks [numberOfBlocks]`
+#### `/gd sell blocks`
 **Aliases**: `sellblocks`
+**Arguments**: `<numberOfBlocks>`
 
 Sell your claim blocks for server money. Doesn't work on servers without any economy plugin.
 
@@ -152,14 +156,16 @@ ___
 Toggles parent claim inherit mode
 
 ___
-#### `/gd claim list [<player> [world]]`
+#### `/gd claim list`
 **Aliases**: `claimlist`
+**Arguments**: `[<player> [world]]`
 
 List information about a player's claims.
 
 ___
-#### `/gd claim info [id]`
+#### `/gd claim info`
 **Aliases**: `claiminfo`
+**Arguments**: `[id]`
 
 Gets information about a claim you are standing in or by claim id.
 
@@ -182,17 +188,20 @@ ___
 Switches the shovel tool to subdivision mode, used to subdivide your claims
 
 ___
-#### `/gd claim transfer [player]`
+#### `/gd claim transfer`
 **Aliases**: `transferclaim`
+**Arguments**: `<player>`
 
 Transfer the claim you're standing in to a player.
 
 ___
-#### `/gd claim name ["name"]`
+#### `/gd claim name`
+**Arguments**: `<name>`
 Sets the name of your claim
 
 ___
-#### `/gd player info <player> <world>|<player>|[<world>]`
+#### `/gd player info`
+**Arguments**: `<player> <world>|<player>|[<world>]`
 Gets information about a player and their claimblocks
 
 
@@ -205,20 +214,23 @@ ___
 Toggles claim flag debug mode
 
 ___
-#### `/gd flag [<flag> <target> <value> context[key=value]]`
+#### `/gd flag claim`
 **Aliases**: `cf`
+**Arguments**: `[<flag> <target> <value> context[key=value]]`
 
 Gets/Sets claim flags in the claim you are standing in.
 
 ___
-#### `/gd flag group <group> <flag> <target> <value> context[key=value]]`
+#### `/gd flag group`
 **Aliases**: `cfg`
+**Arguments**: `<group> <flag> <target> <value> context[key=value]]`
 
 Gets/Sets flag permission for a group in claim you are standing in.
 
 ___
-#### `/gd flag player <player> <flag> <target> <value> context[key=value]]`
+#### `/gd flag player`
 **Aliases**: `cfp`
+**Arguments**: `<player> <flag> <target> <value> context[key=value]]`
 
 Adds flag permission to player.
 
@@ -231,20 +243,23 @@ Resets a claim to flag defaults.
 
 ### Options
 ___
-#### `/gd option claim [<option> <value>]`
+#### `/gd option claim `
 **Aliases**: `co`
+**Arguments**: `[<option> <value>]`
 
 Gets/Sets options in the claim you are standing in.
 
 ___
-#### `/gd option group <group> [<option> <value>]`
+#### `/gd option group`
 **Aliases**: `cog`
+**Arguments**: `<group> [<option> <value>]`
 
 Gets/Sets options for a group in claim you are standing in.
 
 ___
-#### `/gd option player <player> [<option> <value>]`
+#### `/gd option player`
 **Aliases**: `cop`
+**Arguments**: `<player> [<option> <value>]`
 
 Gets/Sets options for a player in claim you are standing in.
 
@@ -252,66 +267,74 @@ Gets/Sets options for a player in claim you are standing in.
 ### Trust
 Note: `public` is for all users.
 ___
-#### `/gd trust player <player>|public <trusttype>`
+#### `/gd trust player`
 *Accessor*: `Grants a player entry to your claim(s) and use of your bed`  
 *Container*: `Grants a player access to your claim's containers, crops, animals, bed, buttons, and levers`  
 *Builder*: `Grants a player edit access to your claim(s)`  
 *Manager*: `Grants a player access to all of the above including claim settings`  
 **Aliases**: `trust`
+**Arguments**: `<player>|public <trusttype>`
 
 Grants a player access to your claim(s).
 
 ___
-#### `/gd trust group <group>|public <trusttype>`
+#### `/gd trust group`
 *Accessor*: `Grants a group entry to your claim(s) and use of your bed`  
 *Container*: `Grants a group access to your claim's containers, crops, animals, bed, buttons, and levers`  
 *Builder*: `Grants a group edit access to your claim(s)`  
 *Manager*: `Grants a group access to all of the above including claim settings`  
 **Aliases**: `trustgroup`
+**Arguments**: `<group>|public <trusttype>`
 
 Grants a group access to your claim(s)
 
 ___
-#### `/gd trustall player <player>|public <trusttype>`
+#### `/gd trustall player`
 *Accessor*: `Grants a player entry to ALL your claim(s) and use of your bed`  
 *Container*: `Grants a player access to ALL your claim's containers, crops, animals, bed, buttons, and levers`  
 *Builder*: `Grants a player edit access to ALL your claim(s)`  
 *Manager*: `Grants a player access to all of the above including claim settings`
 **Aliases**: `trust`
+**Arguments**: `<player>|public <trusttype>`
 
 Grants a player access to ***ALL*** your claim(s).
 
 ___
-#### `/gd trustall group <group>|public <trusttype>`
+#### `/gd trustall group`
 *Accessor*: `Grants a group entry to ALL your claim(s) and use of your bed`  
 *Container*: `Grants a group access to ALL your claim's containers, crops, animals, bed, buttons, and levers`  
 *Builder*: `Grants a group edit access to ALL your claim(s)`  
 *Manager*: `Grants a group access to all of the above including claim settings`
 **Aliases**: `trustallgroup`
+**Arguments**: `<group>|public <trusttype>`
 
 Grants a group access to ***ALL*** your claim(s).
 
 ___
-#### `/gd untrust player <player>|public`
+#### `/gd untrust player`
 **Aliases**: `untrust`
+**Arguments**: `<player>|public`
 
 Revokes a player's access to your claim.
 
 ___
-#### `/gd untrust group <group>|public`
+#### `/gd untrust group`
 **Aliases**: `untrustgroup`
+**Arguments**: `<group>|public`
 
 Revokes a group's access to your claim.
 
 ___
-#### `/gd untrustall player <player>|public`
+#### `/gd untrustall player`
 **Aliases**: `untrustall`
+**Arguments**: `<player>|public`
 
 Revokes a player's access to ***ALL*** your claim(s).
 
 ___
-#### `/untrustall group <group>|public`
+#### `/untrustall group`
 **Aliases**: `untrustallgroup`
+**Arguments**: `<group>|public`
 
 Revokes a group's access to ***ALL*** your claim(s).
 ___
@@ -322,14 +345,16 @@ Lists permissions for the claim you're standing in
 ### Admin
 
 ___
-#### `/gd player adjustbonusblocks <player> <amount> [world]`
+#### `/gd player adjustbonusblocks`
 **Aliases**: `adjustbonusblocks`
+**Arguments**: `<player> <amount> [world]`
 
 Adds or subtracts bonus claim blocks for a player
 
 ___
-#### `/gd player setaccruedblocks <player> <amount> [<world>]`
+#### `/gd player setaccruedblocks`
 **Aliases**: `setaccruedblocks`
+**Arguments**: `<player> <amount> [<world>]`
 
 Updates a player's accrued claim block total.
 
@@ -346,8 +371,9 @@ ___
 Deletes the claim you're standing in, even if it's not your claim
 
 ___
-#### `/gd delete all [player]`
+#### `/gd delete all`
 **Aliases**: `deleteall`
+**Arguments**: `[player]`
 
 Delete all of another player's claims
 
@@ -362,18 +388,21 @@ ___
 Toggles ignore claims mode
 
 ___
-#### `/gd claim clear <target> [<claim> [<world>]]`
+#### `/gd claim clear`
+**Arguments**: `<target> [<claim> [<world>]]`
 Allows clearing of entities within one or more claims.
 
 ___
-#### `/gd permission group <group> [<permission> <value>]`
+#### `/gd permission group`
 **Aliases**: `cpg`
+**Arguments**: `<group> [<permission> <value>]`
 
 Sets a permission on a group with a claim context
 
 ___
-#### `/gd permission player <player> [<permission> <value>]`
+#### `/gd permission player`
 **Aliases**: `cpp`
+**Arguments**: `<player> [<permission> <value>]`
 
 Sets a permission on a player with a claim context
 
@@ -384,7 +413,8 @@ ___
 Switches the shovel tool to restoration mode
 
 ___
-#### `/gd debug <on>|<off>|<record>|<paste> [<player>]`
+#### `/gd debug`
+**Arguments**: `<on>|<off>|<record>|<paste> [<player>]`
 Toggles debug
 
 ___
