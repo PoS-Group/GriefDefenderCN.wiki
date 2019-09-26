@@ -9,8 +9,8 @@ Arguments Key: \<required\> [optional]
 * [/gd abandon all](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-all)
 * [/gd abandon top](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-top)
 * [/gd claim we](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-we)
-* [/gd claim farewell \<"message"\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-farewell)
-* [/gd claim greeting \<"message"\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-greeting)
+* [/gd claim farewell \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-farewell-<message>)
+* [/gd claim greeting \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-greeting-<message>)
 * [/gd buy blocks [numberOfBlocks]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-buy-blocks)
 * [/gd buy claim](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-buy-claim)
 * [/gd sell blocks [numberOfBlocks]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-sell-blocks)
@@ -108,12 +108,12 @@ Claims a selection made in WorldEdit.
 Note: This command will not work unless the server has WorldEdit.
 
 ___
-#### `/gd claim farewell <"message">`
+#### `/gd claim farewell <message>`
 Sets the farewell message of your claim
 
 To unset, `/gd claim farewell ""`
 ___
-#### `/gd claim greeting <"message">`
+#### `/gd claim greeting <message>`
 Sets the greeting message of your claim
 
 To unset, `/gd claim greeting ""`
