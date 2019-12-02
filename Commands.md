@@ -10,16 +10,18 @@ Arguments Key: \<required\> [optional]
 * [/gd abandon top](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-top)
 * [/gd buy blocks [numberOfBlocks]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-buy-blocks)
 * [/gd buy claim](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-buy-claim)
-* [/gd claim we](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-we)
+* [/gd claim contract \<amount\> [direction]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-contract)
+* [/gd claim expand \<amount\> [direction]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-expand)
 * [/gd claim farewell \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-farewell)
 * [/gd claim greeting \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-greeting)
+* [/gd claim info [id]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-info)
 * [/gd claim inherit](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-inherit)
 * [/gd claim list [\<player\> [world]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-list)
-* [/gd claim info [id]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-info)
+* [/gd claim name [name]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-name)
 * [/gd claim setspawn](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-setspawn)
 * [/gd claim spawn](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-spawn)
 * [/gd claim transfer [player]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-transfer)
-* [/gd claim name [name]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-name)
+* [/gd claim we](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-we)
 * [/gd cuboid](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-cuboid)
 * [/gd mode basic](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-basic)
 * [/gd mode subdivide](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-mode-subdivide)
@@ -111,9 +113,16 @@ ___
 Switches the shovel tool back to basic claims mode.
 
 ___
-#### `/gd claim we`
-Claims a selection made in WorldEdit.  
-Note: This command will not work unless the server has WorldEdit.
+#### `/gd claim contract`
+**Aliases**: `claimcontract`, `contractclaim`  
+**Arguments**: `<amount> [direction]`  
+Contracts/Shrinks the claim from the direction you are facing.   
+
+___
+#### `/gd claim expand`
+**Aliases**: `claimexpand`, `expandclaim`  
+**Arguments**: `<amount> [direction]`  
+Expands the claim in the direction you are facing.   
 
 ___
 #### `/gd claim farewell`
@@ -152,12 +161,6 @@ ___
 Sell your claim blocks for server money. Doesn't work on servers without any economy plugin.
 
 ___
-#### `/gd cuboid`
-**Aliases**: `cuboid`  
-
-Toggles 3D cuboid claims mode.
-
-___
 #### `/gd claim inherit`
 **Aliases**: `inherit`  
 
@@ -176,6 +179,11 @@ ___
 **Arguments**: `[id]`  
 
 Gets information about a claim you are standing in or by claim id.
+
+___
+#### `/gd claim name`
+**Arguments**: `<name>`  
+Sets the name of your claim
 
 ___
 #### `/gd claim setspawn`
@@ -203,9 +211,15 @@ ___
 Transfer the claim you're standing in to a player.
 
 ___
-#### `/gd claim name`
-**Arguments**: `<name>`  
-Sets the name of your claim
+#### `/gd claim we`
+Claims a selection made in WorldEdit.  
+Note: This command will not work unless the server has WorldEdit.
+
+___
+#### `/gd cuboid`
+**Aliases**: `cuboid`  
+
+Toggles 3D cuboid claims mode.
 
 ___
 #### `/gd player info`
