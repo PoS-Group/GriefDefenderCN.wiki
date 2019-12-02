@@ -64,6 +64,7 @@ Note: Use `public` if you want to trust all users.
 * [/gd claim clear \<target\> [\<claim\> [\<world\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-clear)
 * [/gd claim ignore](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-ignore)
 * [/gd claim restore](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-restore)
+* [/gd claim schematic \<create|delete\> <name>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-schematic)
 * [/gd delete claim](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-claim)
 * [/gd delete all [player]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-all)
 * [/gd delete alladmin](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-delete-alladmin)
@@ -452,6 +453,11 @@ ___
 #### `/gd reload`
 Reloads Grief Prevention's configuration settings
 
+___
+#### `/gd schematic`  
+**Aliases**: `claimschematic`  
+**Arguments**: `<create|delete> <name>`  
+Manages claim schematics. Use '/claimschematic create <name>' to create a live backup of claim. 
 
 ### Misc
 
