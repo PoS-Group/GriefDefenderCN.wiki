@@ -76,6 +76,7 @@ Note: Use `public` if you want to trust all users.
 * [/gd player setaccruedblocks \<player\> \<amount\> [\<world\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-player-setaccruedblocks)
 * [/gd debug \<on\>\<off\>\<record\>\<paste\> [\<player\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gp-debug)
 * [/gd reload](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-reload)
+* [/gd unban [hand | \<type\> \<target\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-unban)
 
 ### Main Command
 
@@ -458,6 +459,14 @@ ___
 **Aliases**: `claimschematic`  
 **Arguments**: `<create|delete> <name>`  
 Manages claim schematics. Use '/claimschematic create <name>' to create a live backup of claim. 
+
+___
+#### `/gd unban`  
+**Aliases**: `claimunban`  
+**Arguments**: `hand | <type> <target> [<message>]`  
+Note: Valid types are `entity`, `item`, `block`  
+Unbans target id allowing it to be used again. 
+
 
 ### Misc
 
