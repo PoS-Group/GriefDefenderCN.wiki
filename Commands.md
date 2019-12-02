@@ -11,6 +11,7 @@ Arguments Key: \<required\> [optional]
 * [/gd buy blocks [numberOfBlocks]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-buy-blocks)
 * [/gd buy claim](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-buy-claim)
 * [/gd claim contract \<amount\> [direction]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-contract)
+* [/gd claim create \<radius\> [type] [player]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-create)
 * [/gd claim expand \<amount\> [direction]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-expand)
 * [/gd claim farewell \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-farewell)
 * [/gd claim greeting \<message\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-greeting)
@@ -100,23 +101,28 @@ ___
 Abandons a claim and all its subdivisions
 
 ___
-#### `/gd ban`  
-**Aliases**: `claimban`  
-**Arguments**: `hand | <type> <target> [<message>]`  
-Note: Valid types are `entity`, `item`, `block`  
-Bans target or item in hand from all usage.  
+#### `/gd buy blocks`
+**Aliases**: `buyblocks`  
+**Arguments**: `<numberOfBlocks>`  
+
+Purchases additional claim blocks with server money. Doesn't work on servers without any economy plugin.
 
 ___
-#### `/gd mode basic`
-**Aliases**: `modebasic`
+#### `/gd buy claim`
 
-Switches the shovel tool back to basic claims mode.
+View a list of claims for sale. Click [Buy] to purchase.
 
 ___
 #### `/gd claim contract`
 **Aliases**: `claimcontract`, `contractclaim`  
 **Arguments**: `<amount> [direction]`  
 Contracts/Shrinks the claim from the direction you are facing.   
+
+___
+#### `/gd claim create`
+**Aliases**: `claimcreate`  
+**Arguments**: `<radius> [type] [player]`  
+Creates a claim around the player..   
 
 ___
 #### `/gd claim expand`
@@ -130,35 +136,20 @@ ___
 Sets the farewell message of your claim
 
 To unset, `/gd claim farewell clear`
+
 ___
 #### `/gd claim greeting`
 **Arguments**: `<message>`  
 Sets the greeting message of your claim
 
 To unset, `/gd claim greeting clear`
-___
-#### `/gd buy claim`
-
-View a list of claims for sale. Click [Buy] to purchase.
 
 ___
-#### `/gd sell claim`
-**Arguments**: `<price>`  
-Puts your claim up for sale at the set price. To disable sale, set the price to -1 or set ForSale setting in /claiminfo to false.
+#### `/gd claim info`
+**Aliases**: `claiminfo`  
+**Arguments**: `[id]`  
 
-___
-#### `/gd buy blocks`
-**Aliases**: `buyblocks`  
-**Arguments**: `<numberOfBlocks>`  
-
-Purchases additional claim blocks with server money. Doesn't work on servers without any economy plugin.
-
-___
-#### `/gd sell blocks`
-**Aliases**: `sellblocks`  
-**Arguments**: `<numberOfBlocks>`  
-
-Sell your claim blocks for server money. Doesn't work on servers without any economy plugin.
+Gets information about a claim you are standing in or by claim id.
 
 ___
 #### `/gd claim inherit`
@@ -172,13 +163,6 @@ ___
 **Arguments**: `[<player> [world]]`  
 
 List information about a player's claims.
-
-___
-#### `/gd claim info`
-**Aliases**: `claiminfo`  
-**Arguments**: `[id]`  
-
-Gets information about a claim you are standing in or by claim id.
 
 ___
 #### `/gd claim name`
@@ -196,12 +180,6 @@ ___
 **Aliases**: `claimspawn`  
 
 Teleports you to claim spawn, if available.
-
-___
-#### `/gd mode subdivide`
-**Aliases**: `modesubdivide`  
-
-Switches the shovel tool to subdivision mode, used to subdivide your claims
 
 ___
 #### `/gd claim transfer`
@@ -222,9 +200,33 @@ ___
 Toggles 3D cuboid claims mode.
 
 ___
+#### `/gd mode basic`
+**Aliases**: `modebasic`
+
+Switches the shovel tool back to basic claims mode.
+
+___
+#### `/gd mode subdivide`
+**Aliases**: `modesubdivide`  
+
+Switches the shovel tool to subdivision mode, used to subdivide your claims
+
+___
 #### `/gd player info`
 **Arguments**: `<player> <world>|<player>|[<world>]`  
 Gets information about a player and their claimblocks
+
+___
+#### `/gd sell blocks`
+**Aliases**: `sellblocks`  
+**Arguments**: `<numberOfBlocks>`  
+
+Sell your claim blocks for server money. Doesn't work on servers without any economy plugin.
+
+___
+#### `/gd sell claim`
+**Arguments**: `<price>`  
+Puts your claim up for sale at the set price. To disable sale, set the price to -1 or set ForSale setting in /claiminfo to false.
 
 
 ### Flags
@@ -365,6 +367,13 @@ Lists permissions for the claim you're standing in
 
 
 ### Admin
+
+___
+#### `/gd ban`  
+**Aliases**: `claimban`  
+**Arguments**: `hand | <type> <target> [<message>]`  
+Note: Valid types are `entity`, `item`, `block`  
+Bans target or item in hand from all usage.  
 
 ___
 #### `/gd player adjustbonusblocks`
