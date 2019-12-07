@@ -13,11 +13,11 @@
 * [**Flags GUI**](https://github.com/bloodmc/GriefDefender/wiki/Flags-GUI)
 * [**Global Config**](https://github.com/bloodmc/GriefDefender/wiki/Global-Config)
 * [**Trust System**](https://github.com/bloodmc/GriefDefender/wiki/Trust-System)
-* [**WECUI Visuals**](https://github.com/bloodmc/GriefDefender/wiki/WECUI-(Improved-Visuals))
 
 ### Plugin hooks
 * [**Dynmap**](https://github.com/bloodmc/GriefDefender/wiki/Dynmap)
 * [**PlaceholderAPI**](https://github.com/bloodmc/GriefDefender/wiki/PlaceholderAPI)
+* [**WECUI**](https://github.com/bloodmc/GriefDefender/wiki/WECUI-(Improved-Visuals))
 
 ### Migration
 * [**GriefPrevention**](https://github.com/bloodmc/GriefDefender/wiki/GriefPrevention)
