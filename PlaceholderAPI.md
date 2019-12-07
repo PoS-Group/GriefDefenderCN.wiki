@@ -14,4 +14,5 @@ Placeholder                                           | Description |
 ```%griefdefender_claim_owner%```    |    Returns the claim owner name.
 ```%griefdefender_claim_trust%```    |    Returns whether you are trusted in the claim you are standing in.
 ```%griefdefender_claim_type%```    |    Returns the claim type of claim you are standing in.
+```%griefdefender_claim_for_sale%```    |    Returns whether claim is for sale.
 ```%griefdefender_pvp%```    |    Returns whether you can pvp in the claim you are standing in.
