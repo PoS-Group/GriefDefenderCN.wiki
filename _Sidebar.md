@@ -12,6 +12,7 @@
 * [**Flags GUI**](https://github.com/bloodmc/GriefDefender/wiki/Flags-GUI)
 * [**Advanced Options**](https://github.com/bloodmc/GriefDefender/wiki/Advanced-Options)
 * [**Claiminfo**](https://github.com/bloodmc/GriefDefender/wiki/Claiminfo)
+* [**PlaceholderAPI**](https://github.com/bloodmc/GriefDefender/wiki/PlaceholderAPI)
 * [**Trust System**](https://github.com/bloodmc/GriefDefender/wiki/Trust-System)
 * [**WECUI Visuals**](https://github.com/bloodmc/GriefDefender/wiki/WECUI-(Improved-Visuals))
 
