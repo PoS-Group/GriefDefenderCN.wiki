@@ -6,15 +6,18 @@
 * [**Permissions**](https://github.com/bloodmc/GriefDefender/wiki/Permissions)
 
 ### Advanced Usage
-* [**Global Config**](https://github.com/bloodmc/GriefDefender/wiki/Global-Config)
+* [**Advanced Options**](https://github.com/bloodmc/GriefDefender/wiki/Advanced-Options)
+* [**Claiminfo**](https://github.com/bloodmc/GriefDefender/wiki/Claiminfo)
 * [**Debugging**](https://github.com/bloodmc/GriefDefender/wiki/Debugging)
 * [**Flags**](https://github.com/bloodmc/GriefDefender/wiki/Flags)
 * [**Flags GUI**](https://github.com/bloodmc/GriefDefender/wiki/Flags-GUI)
-* [**Advanced Options**](https://github.com/bloodmc/GriefDefender/wiki/Advanced-Options)
-* [**Claiminfo**](https://github.com/bloodmc/GriefDefender/wiki/Claiminfo)
-* [**PlaceholderAPI**](https://github.com/bloodmc/GriefDefender/wiki/PlaceholderAPI)
+* [**Global Config**](https://github.com/bloodmc/GriefDefender/wiki/Global-Config)
 * [**Trust System**](https://github.com/bloodmc/GriefDefender/wiki/Trust-System)
 * [**WECUI Visuals**](https://github.com/bloodmc/GriefDefender/wiki/WECUI-(Improved-Visuals))
+
+### Plugin hooks
+* [**Dynmap**](https://github.com/bloodmc/GriefDefender/wiki/Dynmap)
+* [**PlaceholderAPI**](https://github.com/bloodmc/GriefDefender/wiki/PlaceholderAPI)
 
 ### Migration
 * [**GriefPrevention**](https://github.com/bloodmc/GriefDefender/wiki/GriefPrevention)
