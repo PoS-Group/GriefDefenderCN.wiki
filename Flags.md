@@ -129,6 +129,7 @@ All Info provided inside () will be one of the examples.
 - **block-break** - Use to manage block breaking (Allowing to break a Dirt Block)
 - **block-grow** - Use to manage block growth
 - **block-place** - Use to manage block placing (Allowing to place a Dirt Block)
+- **block-spread** - Use to manage things spreading from one block to another(Fire spread, vine growth etc)
 - **command-execute** - Use to manage execution of commands (Doing /msg inside claim)
 - **enter-claim** - Use to manage entering claims (Not Allowing a Random Player to walk into the Claim)
 - **collide-block** - Use to manage collisions with blocks (Colliding with Bricks)
@@ -141,7 +142,6 @@ All Info provided inside () will be one of the examples.
 - **exit-claim** - Use to manage exiting claims (Not allowing Random Player to walk out of claim)
 - **explosion-block** - Use to manage explosions affecting blocks
 - **explosion-entity** - Use to manage explosions affecting entities
-- **fire-spread** - Use to manage fire spreading (Fire spreading through wood)
 - **interact-block-primary** - Use to manage left-click interaction with blocks (Hitting a Dragon Egg)
 - **interact-block-secondary** - Use to manage right-click interaction with blocks (Opening a Pixelmon PC)
 - **interact-entity-primary**[<sup>1</sup>](#note1) - Use to manage left-click interaction with entities (Hitting a Chicken to deal damage)
