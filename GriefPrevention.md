@@ -29,8 +29,8 @@ Migration output should appear in console as it is migrating.
 
 ## Sponge
 
-1. Add GriefDefender jar to plugins
-2. Remove GriefPrevention jar from plugins
+1. Add GriefDefender jar to mods or plugins folder
+2. Remove GriefPrevention jar from mods/plugins folder
 3. Start the server to generate GriefDefender configs.
 4. Stop server
 5. Edit global.conf under ./plugins/GriefDefender/
