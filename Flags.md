@@ -174,8 +174,10 @@ Context Group Keys can be used to specify all of a type of something, for instan
 
 ### Example 1
 
-To prevent all monsters from entering admin claims by default.
-`/cf enter-claim #monster false context[default=admin]`
+To prevent all monsters from entering admin claims by default.  
+`/cf enter-claim #monster false context[default=admin]`  
+or  
+`/cf enter-claim false context[default=admin target=#monster]`
 
 ### Notes
 <a name="note1"><sup>1</sup></a> Entity type (`modid:monster|aquatic|ambient|animal`) may also be used to target all entities of that type from a specific mod.
