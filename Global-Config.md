@@ -72,6 +72,41 @@ An example of how to block items from being checked by GD is as shown
 | modification-tool | The item used to create/resize claims with a right click.<br />Note: Set to empty quotes if you want to assign no item and use '/claim' mode exclusively. | "minecraft:golden_shovel" |
 | tax-apply-hour | The specific hour in day to apply tax to all claims. | 12 |
 
+# Custom Flags
+| Variable | Description | Default Value |
+| --------- | ----------- | ----------- |
+| custom-flags | See below | See https://github.com/bloodmc/GriefDefender/wiki/Flags-GUI |
+
+
+```
+# Used to define a group of custom flags for players/admins.
+# Each group defined will be displayed in the flag GUI for users.
+# Groups can have the following settings : 
+#    enabled=<true|false>: Whether the group is enabled.
+#    admin-group=<true|false>: Whether this group is considered for admin use only.
+#    hover=<text>: The hover text to be displayed when hovering over group name in GUI.
+#    title=<text>: The title text to be used for TAB display.
+#    value=<true|false>: This is used to set a default value for the flag definition. It is only used in conjunction with 'override=<type>, default=<type> settings.
+#    contexts=["key=value"]: A list of optional definition contexts that will be applied to all permissions.
+# Note: This is primary used with 'default' and 'override' contexts. Ex. contexts=["default=global"]
+# Each group will have an associated permission in order to be viewable.
+# The 'user' group will use the permission : 'griefdefender.custom.flag.group.user'
+# The 'admin' group will use the permission : 'griefdefender.custom.flag.group.admin'
+# Within each group, you can define flag definitions.
+# Each flag definition must be defined in the following format:
+# enabled: Controls whether the definition is enabled. Accepts a value of 'true' or 'false'
+# description: The flag description to display on hover. Uses the legacy text format.
+# permissions: The list of permissions to link to definition. Each permission accepts the following contexts :
+#    flag=<linked-flag>: This context is used to link the permission to a GD specific flag. Ex. 'flag=block-break' would link permission to GD's block-break flag
+#    source=<id>: This context is used to specify a source id such as 'minecraft:creeper'.
+#    target=<id>: This context is used to specify a target id such as 'minecraft:chest'.
+#    state=<properties>: This context is used to specify a blockstate property such as 'state=lit:true'.
+# Note: Required if no source or target context is specified, the permission will default to ALL.
+# Note: Available contexts are : flag, source, target, state, used_item, item_name
+# These contexts may change, See https://github.com/bloodmc/GriefDefender/wiki for latest information.
+```
+
+
 # Default Permissions
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
