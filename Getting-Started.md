@@ -4,7 +4,8 @@
 
 ### Requirements
 
-* [LuckPerms](https://luckperms.github.io/) permission plugin.
+* [LuckPerms](https://luckperms.github.io/) permission plugin.  
+> **NOTE: If using v5, you must install LP's legacy extension as stated here [Extensions page](https://github.com/lucko/LuckPerms/wiki/Extensions).**
 
 ##### Sponge
 * An up-to-date [Sponge].
