@@ -29,6 +29,8 @@ Migration output should appear in console as it is migrating.
 
 ## Sponge
 
+:warning: The migrator will not copy the `global.conf` as there have been many changes to it in GriefDefender. You will have to manually copy the settings you want from GP's `global.conf` to GD.
+
 1. Add GriefDefender jar to mods or plugins folder
 2. Remove GriefPrevention jar from mods/plugins folder
 3. Start the server to generate GriefDefender configs.
