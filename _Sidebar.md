@@ -11,6 +11,7 @@
 * [**Debugging**](https://github.com/bloodmc/GriefDefender/wiki/Debugging)
 * [**Flags**](https://github.com/bloodmc/GriefDefender/wiki/Flags)
 * [**Flags GUI**](https://github.com/bloodmc/GriefDefender/wiki/Flags-GUI)
+* [**Flag Presets**(https://github.com/bloodmc/GriefDefender/wiki/Flag-Presets)
 * [**Global Config**](https://github.com/bloodmc/GriefDefender/wiki/Global-Config)
 * [**Trust System**](https://github.com/bloodmc/GriefDefender/wiki/Trust-System)
 
