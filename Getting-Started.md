@@ -13,6 +13,8 @@
 ##### Bukkit
 * An up-to-date [Paper] or [Spigot].
 
+:warning: If using `spark`, up date to latest version at https://ci.lucko.me/job/spark/ :warning: 
+
 ### Installation
 
 Download the latest GriefDefender jar from spigot's plugin website. Be sure to choose your correct Minecraft version, and keep it always updated! After the download drop it into your server's plugins folder.
