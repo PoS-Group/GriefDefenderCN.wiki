@@ -169,3 +169,4 @@ _*If you want your users to edit their claim flags, please make sure you've read
 | Permission Node | Description |
 | --------- | ----------- |
 | griefdefender.user.command.help | Allows to you the view the help |
+| griefdefender.user.chat.capture | Allows to record chat in command GUI's |
