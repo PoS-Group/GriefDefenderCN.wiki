@@ -67,6 +67,7 @@ Obviously these permissions are rather rough and if you want a more fine control
 | griefdefender.user.command.info.base | Allows to get information about self |
 | griefdefender.user.command.info.others | Allows to get information about another player |
 | griefdefender.user.command.version | Allows to get information about GD, server and LP versions |
+| griefdefender.admin.claim.use-reserved-names | a
 
 ## Flags
 | Permission Node | Description |
@@ -132,6 +133,7 @@ _*If you want your users to edit their claim flags, please make sure you've read
 | griefdefender.admin.claim.command.delete-claims | Allows to delete all of another player's claims |
 | griefdefender.admin.command.delete-admin-claims | Allows to delete all admin claims |
 | griefdefender.admin.command.set-accrued-claim-blocks | Allows to edit amount of accrued claim blocks |
+| griefdefender.admin.claim.command.reserve-name | Allows to reserve claim names |
 | griefdefender.admin.command.restore-claim.base |  |
 | griefdefender.admin.command.restore-nature.base |  |
 | griefdefender.admin.command.restore-nature.aggressive |  |
@@ -156,8 +158,8 @@ _*If you want your users to edit their claim flags, please make sure you've read
 | griefdefender.admin.claim.resize.basic | Allows to resize basic claims |
 | griefdefender.admin.claim.resize.basic.subdivision | Allows to resize basic claim subdivisions |
 | griefdefender.admin.claim.resize.town | Allows to resize town claims |
+| griefdefender.admin.claim.use-reserved-names | Allows to use reserved claim names |
 | griefdefender.admin.custom.flag | Allows to use advanced claim flags in GUI |
-| griefdefender.admin.eavesdrop.signs |  |
 
 ## Options
 | Permission Node | Description |
