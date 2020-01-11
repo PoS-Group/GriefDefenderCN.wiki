@@ -1,5 +1,15 @@
 Options are a way to configure plugins using player/group contexts through your permission system, this gives you the benefit of being able to set different settings for different players, groups, worlds etc.
 
+## GriefDefender
+
+Options support the same format as flags
+
+Claim - `/claimoption <option> <value> [context[key=value]]`
+Player - `/cop <player> <option> <value> [context[key=value]]`
+Group - `/cog <group> <option> <value> [context[key=value]]`
+
+Using `/claimoption` with no arguments opens up the GUI and displays all claim options for claim you are standing in including default options that affect all claims.
+
 ### LuckPerms
 
 `/lp user/group <user|group> meta set <option> <value> [contexts]`
@@ -29,16 +39,23 @@ Option                                           | Default Value | Description |
 ```griefdefender.min-size-x```<br>```griefdefender.max-size-x```    |   10/5000          | The min/max size in blocks that the x-axis can be.
 ```griefdefender.min-size-y```<br>```griefdefender.max-size-y```    |   5/256          | The min/max size in blocks that the y-axis can be.
 ```griefdefender.min-size-z```<br>```griefdefender.max-size-z```    |   10/5000          | The min/max size in blocks that the z-axis can be.
+```griefdefender.player-command-enter``` | undefined | Used for executing a command on claim enter with specific {@link Context}'s. Accepts the following placeholders : %player%, %owner%, %uuid%, %world%, %server%, %location%
+```griefdefender.player-command-exit``` | undefined | Used for executing a command on claim exit with specific {@link Context}'s. Accepts the following placeholders : %player%, %owner%, %uuid%, %world%, %server%, %location%
 ```griefdefender.player-deny-flight``` | false | Used to determine if a player is unable to fly in a claim.  Note: This does not give players the ability to fly, it merely removes the ability if set. This provides the greatest compatibility with plugins.
 ```griefdefender.player-deny-godmode``` | false | Used to determine if a player can be in godmode within a claim.  Note: This does not give players the ability to be in godmode, it merely removes the ability if set. This provides the greatest compatibility with plugins.
 ```griefdefender.player-deny-hunger``` | false | Used to if a player's hunger is denied in a claim.
-```griefdefender.player-gamemode``` | undefined | Used to determine the gamemode of a player in a claim.
+```griefdefender.player-gamemode``` | undefined | Used to determine the gamemode of a player in a claim. Accepts the following values : ADVENTURE, CREATIVE, SURVIVAL, SPECTATOR, UNDEFINED.
 ```griefdefender.player-health-regen``` | 0.0 | Used to set the health regen amount for a player in a claim.  Note: If the player is at max health, this will have no effect.
 ```griefdefender.player-keep-inventory``` | undefined | Used to determine if a player can keep inventory after death in a claim.
 ```griefdefender.player-keep-level``` | undefined | Used to determine if a player can keep their level after death in a claim.
 ```griefdefender.player-teleport-delay``` | undefined | Used to determine the delay before teleporting a player to a new location.
 ```griefdefender.player-walk-speed``` | -1.0 | Used to set a player's walk speed in a claim.  Note: (-1 = undefined)
 ```griefdefender.player-weather``` | undefined | Used to a player's weather in a claim. Supported types are clear and rain.
+```griefdefender.pvp``` | undefined | Used to determine if players can combat each other.
+```griefdefender.pvp-combat-command``` | false | Used to determine if a player can use commands during PvP combat.
+```griefdefender.pvp-combat-teleport``` | false | Used to determine if a player can teleport during PvP combat.
+```griefdefender.pvp-combat-timeout``` | 15 | Used to determine how many seconds PvP combat is considered to continue after the most recent damage.
+```griefdefender.radius-inspect``` | 100 | The radius in blocks used to search for nearby claims while inspecting.
 ```griefdefender.spawn-limit``` | 0 | The limit of entity spawns a claim can have.
 ```griefdefender.tax-expiration``` | 7		| Number of days after not paying taxes before an automatic chest claim will be frozen.
 ```griefdefender.tax-expiration-days-keep``` | 7 		| Number of days to keep a basic claim after frozen and before being deleted 
