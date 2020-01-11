@@ -39,8 +39,8 @@ Option                                           | Default Value | Description |
 ```griefdefender.min-size-x```<br>```griefdefender.max-size-x```    |   10/5000          | The min/max size in blocks that the x-axis can be.
 ```griefdefender.min-size-y```<br>```griefdefender.max-size-y```    |   5/256          | The min/max size in blocks that the y-axis can be.
 ```griefdefender.min-size-z```<br>```griefdefender.max-size-z```    |   10/5000          | The min/max size in blocks that the z-axis can be.
-```griefdefender.player-command-enter``` | undefined | Used for executing a command on claim enter with specific {@link Context}'s. Accepts the following placeholders : %player%, %owner%, %uuid%, %world%, %server%, %location%
-```griefdefender.player-command-exit``` | undefined | Used for executing a command on claim exit with specific {@link Context}'s. Accepts the following placeholders : %player%, %owner%, %uuid%, %world%, %server%, %location%
+```griefdefender.player-command-enter``` | undefined | Used for executing a command on claim enter with specific contexts. Accepts the following placeholders : %player%, %owner%, %uuid%, %world%, %server%, %location%
+```griefdefender.player-command-exit``` | undefined | Used for executing a command on claim exit with specific contexts. Accepts the following placeholders : %player%, %owner%, %uuid%, %world%, %server%, %location%
 ```griefdefender.player-deny-flight``` | false | Used to determine if a player is unable to fly in a claim.  Note: This does not give players the ability to fly, it merely removes the ability if set. This provides the greatest compatibility with plugins.
 ```griefdefender.player-deny-godmode``` | false | Used to determine if a player can be in godmode within a claim.  Note: This does not give players the ability to be in godmode, it merely removes the ability if set. This provides the greatest compatibility with plugins.
 ```griefdefender.player-deny-hunger``` | false | Used to if a player's hunger is denied in a claim.
