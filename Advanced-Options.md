@@ -2,13 +2,13 @@ Options are a way to configure plugins using player/group contexts through your 
 
 ## GriefDefender
 
-Options support the same format as flags
+Options support the same format as flags  
 
-Claim - `/claimoption <option> <value> [context[key=value]]`
-Player - `/cop <player> <option> <value> [context[key=value]]`
-Group - `/cog <group> <option> <value> [context[key=value]]`
+Claim - `/claimoption <option> <value> [context[key=value]]`  
+Player - `/cop <player> <option> <value> [context[key=value]]`  
+Group - `/cog <group> <option> <value> [context[key=value]]`  
 
-Using `/claimoption` with no arguments opens up the GUI and displays all claim options for claim you are standing in including default options that affect all claims.
+Using `/claimoption` with no arguments opens up the GUI and displays all claim options for claim you are standing in including default options that affect all claims.  
 
 ### LuckPerms
 
