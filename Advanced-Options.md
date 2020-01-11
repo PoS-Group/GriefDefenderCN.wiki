@@ -8,9 +8,19 @@ Claim - `/claimoption <option> <value> [context[key=value]]`
 Player - `/cop <player> <option> <value> [context[key=value]]`  
 Group - `/cog <group> <option> <value> [context[key=value]]`  
 
+### Examples  
+
+* Send a welcome message to players entering a claim as console.  
+`/claimoption player-command-enter "/tellraw %player% [\"\",{\"text\":\"Welcome %player%!\",\"color\":\"gold\"},{\"text\":\"\\nYou are visiting %owner%s claim.\\nEnjoy your stay!\\n\\n-\"}]" context[run_for=member, run_as=console]`  
+* Set group vip's `create-limit` to 100 default for basic claims.  
+`/cog vip create-limit 100 context[default=basic]`  
+* Set player JoeSmith's `expiration` to 30 days default for basic claims.  
+`/cop JoeSmith expiration 30 context[default=basic]`  
+
+
 Using `/claimoption` with no arguments opens up the GUI and displays all claim options for claim you are standing in including default options that affect all claims.  
 
-### LuckPerms
+## LuckPerms
 
 `/lp user/group <user|group> meta set <option> <value> [contexts]`
 
