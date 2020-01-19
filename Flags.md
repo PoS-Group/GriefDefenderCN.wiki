@@ -132,7 +132,7 @@ All Info provided inside () will be one of the examples.
 - **block-spread** - Use to manage things spreading from one block to another(Fire spread, vine growth etc)
 - **command-execute** - Use to manage execution of commands (Doing /msg inside claim)
 - **enter-claim** - Use to manage entering claims (Not Allowing a Random Player to walk into the Claim)
-- **collide-block** - Use to manage collisions with blocks (Colliding with Bricks)
+- **collide-block** - Use to manage collisions with blocks (Colliding with pressure plates)
 - **collide-entity** - Use to manage collisions with entities (Colliding with a Pixelmon)
 - **entity-damage**[<sup>1</sup>](#note1) - Use to manage damage taken by entities (A Zombie hurting Random Player)
 - **entity-riding**[<sup>1</sup>](#note1) - Use to manage riding of entities (Riding Horses,Pixelmon,Boats,etc)
