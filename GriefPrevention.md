@@ -96,7 +96,7 @@ playerdata {
     ...
 }
 ```
-10. 'context-storage-type' needs to be set to 'global', 'server', or 'world'. Read comment for more information.
+10. `context-storage-type` needs to be set to `global`, `server`, or `world`. Read comment for more information.
 11. Start server  
 If done properly, GriefDefender will migrate all data from `plugins/GriefPreventionData` to `plugins/GriefDefender` including permission data.  
 Migration output should appear in console as it is migrating.  
