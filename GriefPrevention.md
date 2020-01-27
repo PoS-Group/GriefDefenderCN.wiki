@@ -35,9 +35,10 @@ migrator {
 }
 ```
 7. Set classic to `true`
-8. Start Server
+8. Start Server  
 If done properly, GriefDefender will migrate all data from `plugins/GriefPreventionData` to `plugins/GriefDefender`.  
 Migration output should appear in console as it is migrating.  
+9. Disable the migrator in `global.conf` 
 
 ## Sponge
 
@@ -96,7 +97,7 @@ playerdata {
 }
 ```
 10. 'context-storage-type' needs to be set to 'global', 'server', or 'world'. Read comment for more information.
-11. Start server
-
+11. Start server  
 If done properly, GriefDefender will migrate all data from `plugins/GriefPreventionData` to `plugins/GriefDefender` including permission data.  
-Migration output should appear in console as it is migrating.
+Migration output should appear in console as it is migrating.  
+12. Disable the migrator in `global.conf` 
