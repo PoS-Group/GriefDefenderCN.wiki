@@ -26,7 +26,7 @@ Note: Flag commands are just wrappers around LuckPerm's API. Everything set via 
 | Arguments | Description |
 | --------- | ----------- |
 | `<flag>` | The action or event to manage [`flag`](#available-flags) |
-| `<target>` | What is to be affected by the action ie. `minecraft:dirt`. Use `any` or `modid:any` as wildcard. Note: If you specify a source you cannot use `any` and a modid MUST be specified. |
+| `<target>` | What is to be affected by the action ie. `minecraft:dirt`. Use `any` or `modid:any` as wildcard.|
 | `<value>` | Whether to allow, deny or remove the flag `false\|undefined\|true` , instead of `undefined` you can use `0` |
 | `context[key=value]`| Optional current contexts:<br>`override=type` will apply it to all claims of that type<br>Note: Using override in wilderness will apply to ALL claim types.<br>`default` will set as default for type you're standing in so all newly created claims will get that flag<br>`source` what triggers the flag ie. `minecraft:player`<br>`used_item` The used item of player<br>Ex. `/cf entity-damage pig false context[used_item=diamond_sword, override=basic]` This would deny damage to a pig only when a diamond sword is used in a basic claim|
 
