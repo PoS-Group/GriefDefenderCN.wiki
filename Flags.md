@@ -40,7 +40,7 @@ Context                                          |     Value     | Description |
 ```source```   |   `<source_id>`  | Applies context to a specific specific source. <br />Example: `minecraft:creeper`
 ```state```   |   `<state>`  | Applies context to a specific specific block state. <br />Example: `powered:true` <br /> See https://minecraft.gamepedia.com/Block_states for a list of all vanilla block states.
 ```used_item``` |   `<item_id>`  | Applies context to a specific specific used item. <br />Example: `minecraft:diamond_sword`
-```server```   |   `<server_name>`  | Applies context to a specific server.<br />Note: This uses the server name specified in permissions plugin. If no server context is specified or server name is not set, it defaults to `<global>`.
+```server```   |   `<server_name>`  | Applies context to a specific server.<br />Note: This uses the server name specified in permissions plugin. If no server context is specified or server name is not set, it defaults to `global`.
 ```world```   |   `<world_name>`  | Applies context to a specific world.
 
 
