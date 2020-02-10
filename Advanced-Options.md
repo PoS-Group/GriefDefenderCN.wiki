@@ -36,16 +36,16 @@ Option                                           | Default Value | Description |
 -------------------------------------------------|---------------|--------------|
 ```griefdefender.abandon-delay```  | 0 | The number of days to delay before allowing a player to abandon a newly created claim.
 ```griefdefender.abandon-return-ratio```       |   1.0         | The portion of basic claim blocks returned to a player when a basic claim is abandoned.
-```griefdefender.accrued-blocks```       |   0        | The total number of claim blocks accrued by a player.  Note: This does not account for bonus blocks.
+```griefdefender.accrued-blocks```       |   0        | The total number of claim blocks accrued by a player.  Note: This does not account for bonus blocks, and has no use/effect being set on a group.
 ```griefdefender.blocks-accrued-per-hour```    |   120         | Blocks earned per hour. By default, each 'active' player should receive 6 blocks every 5 min.  Note: The player must have moved at least 3 blocks since last delivery. If using 'wilderness-cuboids', this value is 30720 by default with 1536 blocks every 5 min to players. Minimum setting is 12 due to 5 minute check interval, setting it lower will result in no blocks accruing.
-```griefdefender.bonus-blocks```       |   0        | The total number of bonus claim blocks given to a player.
+```griefdefender.bonus-blocks```       |   0        | The total number of bonus claim blocks given to a player, and has no use/effect being set on a group.
 ```griefdefender.chest-expiration```     |   7           | Number of days of inactivity before an automatic chest claim will be deleted.
 ```griefdefender.create-mode```    | area | The default claiming mode set for players on login. (area = 2D, volume = 3D)
 ```griefdefender.create-limit```         |   20           | Maximum number of basic claims per player. (0 = unlimited)
 ```griefdefender.economy-block-cost``` | 0.0 | The economy amount to charge per block of a claim.  Note: If set to 0 or less, the buy block feature will be disabled.
 ```griefdefender.economy-sell-return``` | 0.0 | The return ratio for selling claim blocks. Note: If set to 0 or less, the sell block feature will be disabled.
 ```griefdefender.expiration```    |   14          | Number of days of inactivity before a basic claim will be deleted.
-```griefdefender.initial-blocks```       |   100         | The number of claim blocks a player has initially, by default. Note: If using 'wilderness-cuboids', this value is 25600 by default.
+```griefdefender.initial-blocks```       |   100         | The number of claim blocks a player has initially, by default. Note: If using 'wilderness-cuboids', this value is 25600 by default. This number is not counted as part of accrued blocks. 
 ```griefdefender.max-accrued-blocks```   |   80000       | The limit on accrued blocks (over time). doesn't limit purchased or admin-gifted blocks. Note: If using 'wilderness-cuboids', this value is 20480000 by default.
 ```griefdefender.min-level```<br>```griefdefender.max-level```    |   0/255          | The minimum/maximum level that a claim can be created in.
 ```griefdefender.min-size-x```<br>```griefdefender.max-size-x```    |   10/5000          | The min/max size in blocks that the x-axis can be.
