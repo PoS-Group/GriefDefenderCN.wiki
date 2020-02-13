@@ -25,10 +25,10 @@ Using `/claimoption` with no arguments opens up the GUI and displays all claim o
 `/lp user/group <user|group> meta set <option> <value> [contexts]`
 
 Ex1. Set create basic claim limit of 50 for a group called `vip`  
-`/lp group vip meta set griefdefender.create-limit 50 gd_claim_type=basic server=global`
+`/lp group vip meta set griefdefender.create-limit 50 gd_claim_default=basic server=global`
 
 Ex1. Set create basic claim limit of 50 for a group called `vip` on server mc01  
-`/lp group vip meta set griefdefender.create-limit 50 gd_claim_type=basic server=mc01`
+`/lp group vip meta set griefdefender.create-limit 50 gd_claim_default=basic server=mc01`
 
 ## Options Overview
 
