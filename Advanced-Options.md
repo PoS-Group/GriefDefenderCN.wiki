@@ -41,7 +41,7 @@ Option                                           | Default Value | Description |
 ```griefdefender.bonus-blocks```       |   0        | The total number of bonus claim blocks given to a player, and has no use/effect being set on a group.
 ```griefdefender.chest-expiration```     |   7           | Number of days of inactivity before an automatic chest claim will be deleted.
 ```griefdefender.create-mode```    | area | The default claiming mode set for players on login. (area = 2D, volume = 3D)
-```griefdefender.create-limit```         |   20           | Maximum number of basic claims per player. (0 = unlimited)
+```griefdefender.create-limit```         |   -1           | Maximum number of basic claims per player. (-1 = unlimited)
 ```griefdefender.economy-block-cost``` | 0.0 | The economy amount to charge per block of a claim.  Note: If set to 0 or less, the buy block feature will be disabled.
 ```griefdefender.economy-sell-return``` | 0.0 | The return ratio for selling claim blocks. Note: If set to 0 or less, the sell block feature will be disabled.
 ```griefdefender.expiration```    |   14          | Number of days of inactivity before a basic claim will be deleted.
