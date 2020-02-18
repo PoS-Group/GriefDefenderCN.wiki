@@ -1,5 +1,5 @@
 ### Basics
-* [**Getting Started**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Getting-Started)
+* [**准备开始**](https://github.com/PoS-Group/GriefDefenderCN/wiki/准备开始)
 * [**Claim Management**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Claim-Management)
 * [**Claim Types**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Claim-Types)
 * [**Commands**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Commands)
