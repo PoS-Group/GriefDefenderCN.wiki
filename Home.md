@@ -1,4 +1,4 @@
-# GriefDefender Wiki
+# GriefDefender 百科
 *适用于Bukkit/Sponge服务端.*
 
 * [Discord 服务](https://discord.gg/jy4FQDz) - 用于提供支持，解答疑问，以及进行与GriefDefender相关的讨论.
