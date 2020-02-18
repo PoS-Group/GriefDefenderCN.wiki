@@ -1,33 +1,33 @@
-GriefDefender is a plugin that provides self-service region protection functionality, giving you additional options to fine tune aspects such as door, chest, and build permissions for users or groups of users! Below some basic instructions for claim management for more fine tuned control over your claims check out the [Flags page](https://github.com/bloodmc/GriefDefender/wiki/Flags).
+GriefDefender提供自助服务区域保护功能，给予你额外的选项以便精细地控制各个方面，例如门、箱子以及建筑权限都可根据特定用户或组别来进行设置！除了以下对于领地管理的一些基本介绍，你可以查阅[Flags 页面](https://github.com/bloodmc/GriefDefender/wiki/Flags)来对领地进行更精细的控制。 
 
-All the examples are with the defaults at the time of writing this in mind.
+以下所写的所有的例子都基于默认设定
 
-## Claim Creation
+## 创建领地
 
-There are three types of claims, admin, town and basic, with each having a 2D and 3D mode. To switch between types use `/adminclaims`, `/townclaims` and `/basicclaims`. Admin claims have no size limitations and different flags compared to basic claims which normal players can make. Towns can also be made by players, and supports the creation of basic claims within town claims. The two different modes, (3D and 2D) are defined in the way the claims are shaped. To switch between modes use `/cuboidclaims`: 2D claims will go from bedrock to max Y-level (Default 255). In 3D mode the Y-level is set depending on where exactly you clicked allowing for more control over your exact claim size.  
-For a player to claim chunks they need the permissions and enough claim-blocks for the size of their claim which can be configured with [Options](https://github.com/bloodmc/GriefDefender/wiki/Options).
+有三种领地可供选择，admin（管理员）、town（城镇）以及basic（基础），每一种都有2D和3D模式。要在这几种类型中切换，请使用`/adminclaims`， `/townclaims` 和 `/basicclaims`。管理员领地没有大小限制，相比基础类型，普通玩家在其中所能做的事也不同。城镇型领地可以由玩家创造，并且支持在城镇中创建基础类型领地。两种不同的模式（3D和2D），是基于领地塑造的方式来定义的。要切换模式，请使用`/cuboidclaims`：2D领地将会从基岩一直延伸到Y轴的最大值（默认 255）。而3D模式的Y坐标值取决于你实际点选的位置，更加精准的控制你的领地大小。  
+如果一个玩家想要圈地，他需要相应的权限并且拥有足够的领地方块来容纳他们所划定的领地的大小，该项可以在[选项](https://github.com/bloodmc/GriefDefender/wiki/Options)中设置。
 
-### Golden Shovel
-You create claims with a golden shovel (item can be changed in the configs), which can also change claim size and position. Remember there are commands to switch claim type and mode, `/adminclaims`, `/townclaims` and `/basicclaims`!
+### 金铲子
+你需要一把金铲子来创建领地 (该物品可以在配置中修改)，它也可以用来调整领地的大小和位置。 请记住使用指令来切换领地的类型和模式 `/adminclaims`， `/townclaims` 和 `/basicclaims`!
 
-* Creating a new claim: Right click at two points to mark the corners
-* Resizing a claim: Right click once in an existing claim to see the markers. Right click on a corner block and then again on a different position to move that corner.
-* Cancelling operations: Putting away a golden shovel without completing an operation cancels all actions
+* 创建一个新领地: 在两个点上右键以标记对角点
+* 调整领地大小: 右键一次一个已经存在的领地来查看领地标记点。在一个对角点方块上右键并在另一个不同的位置再次右键来移动该对角点。
+* 取消操作: 在操作完成前切换掉金铲子将取消所有操作。
 
-The shovel can also be used to subdivide a basic. To switch to that mode, use `/claimsubdivide`. All three main claim types support direct child claims (subdivisions) - Town, Admin and Basic.
+铲子也可以用来创造子领地。要切换到该模式，使用`/claimsubdivide`。三种主要领地形式都支持直接的子领地 - 城镇领地、管理员领地和基础领地。
 
-### Wooden stick
-Basic tool, you can use it to indicate the position of claims, and identify who the owners of the claims are.
+### 木棍
+基础工具，你可以使用它来找出领地的位置，以及识别领地的主人是谁。
 
-* Right clicking shows existing claim locations
-* Shift right clicking searches for all claims in a 100 block radius and shows their location
-* Left clicking hides the markers
+* 右击以显示已存在的领地的位置
+* 按住shift右击搜索半径100个方块内所有的领地并显示他们的位置
+* 左键隐藏领地标记点
 
-## Claim Settings
+## 领地设置
 
-To get general information about claims use `/claiminfo` while standing in them. Hover over things to find various details you can change directly without entering any commands.
-There are also commands to change the claim name, greeting, and farewell.
+站在领地中使用`/claiminfo`指令来获取领地的基础信息。将鼠标悬浮在信息上会展示更多细节，你可以直接修改它们而不必输入任何指令。  
+当然也可以通过指令来修改领地的名字，问候语（进入领地时）以及告别语（离开领地时）。
 
-## Allowing other players to access your claim
+## 允许其他玩家进入你的领地
 
-You can give other players access to your basic claim using the [trust commands](https://github.com/bloodmc/GriefDefender/wiki/Commands#trust), e.g. to give your friend "Applehead" building permissions to your claim just run `/trust Applehead`.
+你可以给予其他玩家进入你的基础类型领地的权限，只需使用[trust 指令](https://github.com/bloodmc/GriefDefender/wiki/Commands#trust)，例如，要给一个名为"Applehead"的朋友在你的领地进行建筑的权限，只需要执行指令`/trust Applehead`即可。
