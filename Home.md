@@ -1,7 +1,7 @@
-# GriefDefender Wiki
-*For Bukkit/Sponge servers.*
+# GriefDefender 中文维基
+*为了水桶/海绵服务器们*
 
-* [Discord Server](https://discord.gg/jy4FQDz) - for support, questions, or general GriefDefender related talk.
+* [混乱服务器](https://discord.gg/jy4FQDz) - 为了支持，提问，或者将军破坏防御者相关的说话
 
 A universal solution for protecting your servers against grief.  
 It works out of the box and fully integrates with [LuckPerms](https://ci.lucko.me/job/LuckPerms/).
