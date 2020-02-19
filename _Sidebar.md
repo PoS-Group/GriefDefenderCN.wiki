@@ -1,7 +1,7 @@
 ### Basics
 * [**准备开始**](https://github.com/PoS-Group/GriefDefenderCN/wiki/准备开始)
 * [**领地管理**](https://github.com/PoS-Group/GriefDefenderCN/wiki/领地管理)
-* [**Claim Types**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Claim-Types)
+* [**领地类型**](https://github.com/PoS-Group/GriefDefenderCN/wiki/领地类型)
 * [**Commands**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Commands)
 * [**Permissions**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Permissions)
 
