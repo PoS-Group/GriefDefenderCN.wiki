@@ -13,7 +13,7 @@
 * [**Flags GUI**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Flags-GUI)
 * [**Flag Presets**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Flag-Presets)
 * [**Global Config**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Global-Config)
-* [**Trust System**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Trust-System)
+* [**信任系统**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Trust-System)
 
 ### Plugin hooks
 * [**Dynmap**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Dynmap)
