@@ -1,81 +1,81 @@
-GriefDefender's default config offers extended customization for your server. Below is a breakdown of all default variables for your convenience. 
+GriefDefender 默认配置为服务器提供许多客制化能力。为方便起见，以下是所有的默认配置的变量值。
 
-> :warning: Some options can cause irreparable changes to your data. Please ensure that you have read the sub-text found next to the variables in your generated `global.conf` file. **All migration variables should ALWAYS be used AFTER a backup of your data is made.** :warning:
+> :warning: 部分选项会对你的数据造成不可逆的影响。请务必保证你阅读了生成的 `global.conf` 中选项上方的文字。**所有有关迁移的选项都应该在进行备份后使用。** :warning:
 
 ---
 
-## Plugin Dependency
-Do note, cost variables (such as Towns' `creation-cost`) **require** an Economy plugin. Similarly, MCClans is only needed if you plan on using it's integration across plugins. It is **not**, however, required to use GriefDefender's Town claims.
+## 插件依赖
+请注意，部分有关消费的选项（比如 Town 的 `creation-cost`）**需要**一个经济插件。相同的，MCClans 仅在你计划使用其插件之间的集成功能时才需要安装，但这个插件并**不**需要 GriefDefender 的城镇领地。
 
-## Default Claim Flags
-All default flags can be customized per claim type. Currently, GriefDefender supports default flags for Admin, Basic, Town and Wilderness. Please check your `global.conf` for a list of each default claim-flag setup.
+## 默认的领地标签
+每种领地类型都可以自定义不同的默认标签。目前来说，GriefDenfender 支持管理员领地、基础领地、城镇领地和野外的默认标签。`global.conf` 中包含所有默认标签。
 
-## User Claim Flags
-The `global.conf` is also the place where you can list the flags users with `griefdefender.user.claim.flag` will be able to edit. Note, the permission will be checked under the form of `griefdefender.user.flag.[flag]`. If you wish to add a new flag to the list, simply follow the format and add it in a new line, and then restart your server (or `/gdreload`).
+## 用户领地标签
+`global.conf` 也可以设置拥有 `griefdefender.user.claim.flag` 权限的用户可以编辑的标签列表。注意，该权限将以 `griefdefender.user.flag.[标签名]` 的形式进行权限检查。如果你想加上一个新的标签，按照格式填上一行就可以了，最后重启服务器或者使用 `/gdreload`。
 
-For example, adding block-break to the list will translate into `griefdefender.user.flag.block-break` being checked as true, therefore allowing the player to edit his claim's block-break flag with `/cf`, `/cfg`, and `/cfp`. 
+比如说，添加 block-break 到这个列表后，如果用户拥有 `griefdefender.user.flag.block-break` 权限，那么用户就被允许以 `/cf`, `/cfg`, 和 `/cfp` 对他的领地的 block-break 标签进行编辑。
 
-## Modular Configuration
-GriefDefender allows for modular enabling. As per default configuration files however, all modules are enabled. Disabling a module will render all flags unusable. Only do it if you do not plan on using GriefDefender's management of said flag. You can choose to disable the following: 
-* Block-Changes: block-break, block-grow, block-modify, block-place, block-pre, block-spread
-* Collisions: collide-block, collide-entity
-* Commands: command-execute
-* Movements: enter-claim, exit-claim
-* Entity: entity-damage, entity-riding, entity-spawn, entity-teleport-from, entity-teleport-to
-* Explosions: explosion-block, explosion-entity
-* Interacts: interact-block-primary, interact-block-secondary, interact-entity-primary, interact-entity-secondary, interact-inventory, interact-inventory-click, interact-item-primary, interact-item-secondary
-* Item: item-drop, item-pickup, item-spawn, item-use
-* Liquids: liquid-flow
-* Portals: portal-use
-* Projectiles: projectile-impact-block, projectile-impact-entity
+## 模块化配置
+GriefDefender 允许分模块启用。对于默认的配置文件，所有的模块都是默认启用的。关闭一个模块将会造成其中的所有标签不可用，因此如果你不计划使用 GriefDenfender 对对应标签的管理功能，你才需要关闭对应的模块。你可以选择关闭以下模块：
+* 方块更改: block-break（方块破坏）, block-grow（生长）, block-modify（更改）, block-place（放置）, block-pre, block-spread（传播）
+* 碰撞: collide-block（方块）, collide-entity（实体）
+* 命令: command-execute
+* 移动: enter-claim（进入领地）, exit-claim（离开领地）
+* 实体: entity-damage（伤害）, entity-riding（骑乘）, entity-spawn（生成）, entity-teleport-from（从领地传送离开）, entity-teleport-to（传送至领地）
+* 爆炸: explosion-block（方块爆炸）, explosion-entity（实体爆炸）
+* 交互: interact-block-primary（左键方块）, interact-block-secondary（右键方块）, interact-entity-primary（左键实体）, interact-entity-secondary（右键方块）, interact-inventory（背包）, interact-inventory-click（背包点击）, interact-item-primary（拿着物品左键）, interact-item-secondary（拿着物品右键）
+* 物品: item-drop（掉落）, item-pickup（捡起）, item-spawn（生成）, item-use（使用）
+* 液体: liquid-flow（流动）
+* 传送门: portal-use
+* 弹射物: projectile-impact-block（击中方块）, projectile-impact-entity（击中实体）
 
-# Ban
-| Variable | Description | Default Value |
+# 禁止
+| 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
-| blocks | A map of banned block id's and messages | [ ] |
-| entities | A map of banned entity id's and messages | [ ] |
-| items | A map of banned item id's and messages | [ ] |
+| blocks | 包括禁止的方块 id 和相应的提示信息 | [ ] |
+| entities | 包括禁止的实体 id  和相应的提示信息 | [ ] |
+| items | 包括禁止的物品 id 和相应的提示信息 | [ ] |
 
-Used to store a list of global banned blocks, entities, and items. Use the `/claimban` command to set.
+用于存储全局禁止的方块、实体和物品，使用 `/claimban` 命令设置该选项。
 
-# Blacklist
-| Variable | Description | Default Value |
+# 黑名单
+| 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
-| flag-id-blacklist | A list of id's ignored by flags. | [ ] |
-| global-source | A global list of source id's that are ignored by events. <br />Note: This only affects events where the id specified is the source. | [ ] |
-| global-target | A global list of target id's that are ignored by events. <br />Note: This only affects events where the id specified is the target. | [ ] |
+| flag-id-blacklist | 标签忽略的 id | [ ] |
+| global-source | 当事件的来源的 id 为其中的值时，忽略这个事件 | [ ] |
+| global-target | 当事件的目标的 id 为其中的值时，忽略这个事件 | [ ] |
 
-The blacklist controls events from interacting with items, blocks, or entities on either a per-flag or global basis.
+基于每个领地的设置或者全局设置，该黑名单控制与物品、方块和实体交互的所有事件。
 
-It supports wildcards `?` and `*` where `?` represents a single character and `*` represents zero or more characters.
-For more info you can go to [Apache's wildcard matcher.](https://commons.apache.org/proper/commons-io/javadocs/api-2.5/org/apache/commons/io/FilenameUtils.html#wildcardMatch(java.lang.String,%20java.lang.String))
+支持 `?` 和 `*` 通配符，其中 `?` 代表单个字符，`*` 代表零个或多个字符。
+更多关于通配符的用法可以去 [Apache 的通配符匹配器](https://commons.apache.org/proper/commons-io/javadocs/api-2.5/org/apache/commons/io/FilenameUtils.html#wildcardMatch(java.lang.String,%20java.lang.String)) 看看。
 
-To add an item into the blacklist simply add the ID between a set of quotation marks.
+添加物品的 id，简单的加上引号就可以了。
 
-An example of how to block items from being checked by GD is as shown
+以下是让 GriefDefender 忽略检查某个物品的简单样例：
 
 `block-break=["modID:itemID"]`
 
-# Claims
-| Variable | Description | Default Value |
+# 领地
+| 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
-| auto-chest-claim-block-radius | Radius used (in blocks) for auto-created claim when a chest is placed. Set to -1 to disable chest claim creation. | 4 |
-| auto-nature-restore | Whether survival claims will be automatically restored to nature when auto-deleted. | FALSE |
-| auto-schematic-restore | Whether survival claims will be automatically restored to its claim creation schematic on abandon/expiration. <br />Note: Enabling this feature will cause ALL newly created claims to automatically create a special schematic that will be used to restore claim on abandon/expiration.<br />Note: Enabling this feature will disable ability to resize claims.<br />Note: It is HIGHLY recommended to disable building in the wilderness before using this feature to avoid players exploiting.<br />Note: It is also recommended to ONLY use this feature in newly created worlds where there is no existing player data.<br />Note: This does NOT affect deletions. If admins want to restore back to original schematic, they can select '__restore__' by using /claimschematic command.| FALSE |
-| bank-tax-system | Whether to enable the bank/tax system for claims. | FALSE |
-| bank-transaction-log-limit | Limit of the bank backlog. | 60 |
-| border-block-radius | Set claim border of specified radius (in blocks), centered on claim. If set to 1, adds an additional 1 block protected radius around claim. <br />Note: It is not recommended to set this value too high as performance can degrade due to deeper claim searches. | 0 |
-| claims-enabled | Whether claiming is enabled or not. (0 = Disabled, 1 = Enabled). | 1 |
-| claim-list-max | Controls the max displayed claims when using the '/claimlist' command. | 200 |
-| expiration-cleanup-interval | The interval in minutes for cleaning up expired claims. Set to 0 to disable. | 0 |
-| investigation-tool | The item used to investigate claims with a right-click. <br />Note: Set to empty quotes if you want to assign no item and use '/claim' mode exclusively. | "minecraft:stick" |
-| modification-tool | The item used to create/resize claims with a right click.<br />Note: Set to empty quotes if you want to assign no item and use '/claim' mode exclusively. | "minecraft:golden_shovel" |
-| tax-apply-hour | The specific hour in day to apply tax to all claims. | 12 |
+| auto-chest-claim-block-radius | 当放下一个箱子时，半径（方块）内将会自动创建一个领地，设置为 -1 关闭自动创建箱子领地的功能。 | 4 |
+| auto-nature-restore | 生存模式下领地被自动删除时是否自动恢复至自然状态（世界默认生成） | FALSE |
+| auto-schematic-restore | 生存模式下领地到期或废弃后是否自动恢复至领地创建前的状态 <br />启用此特性将会让所有新创建的领地自动创建一个特殊的模板文件，用于到期或废弃后自动恢复<br />启用此特性将会关闭重新设置领地大小的功能<br />非常推荐在启用此特性前禁止玩家在野外建筑的能力，以免玩家利用此特性刷物品<br />同时建议此特性仅在刚刚建立的、还没有玩家数据的世界中启用<br />该选项并不影响删除，如果管理员想要恢复该领地至原始状态，选择 '__restore__' 使用 `/claimschematic` 命令即可。 | FALSE |
+| bank-tax-system | 启用领地的银行、税收系统 | FALSE |
+| bank-transaction-log-limit | 限制领地银行的交易日志数量 | 60 |
+| border-block-radius | 设置领地的边界，以领地为中心，方块为半径。如果设置为 1，则在领地周围增加额外的一格领地保护区域。<br />并不建议将此选项设置太高，因为更多的领地搜索会降低性能。 | 0 |
+| claims-enabled | 是否启用领地系统 (0 = 关闭, 1 = 启用). | 1 |
+| claim-list-max | 控制使用 `/claimlist` 指令显示的最大领地数量 | 200 |
+| expiration-cleanup-interval | 控制到期领地清理前的间隔事件，设置为 0 关闭此功能 | 0 |
+| investigation-tool | 右键以检查领地的工具物品 <br />如果你想关闭物品检测的功能而使用 `/claim` 命令，则设置为两个引号 | "minecraft:stick" |
+| modification-tool | 右键以创建领地、更改领地大小的工具物品 <br />如果你想关闭物品检测的功能而使用 `/claim` 命令，则设置为两个引号 | "minecraft:golden_shovel" |
+| tax-apply-hour | 一天中的几点向所有领地征税 | 12 |
 
-# Custom Flags
-| Variable | Description | Default Value |
+# 自定义标签
+| 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
-| custom-flags | See below | See https://github.com/bloodmc/GriefDefender/wiki/Flags-GUI |
+| custom-flags | 见下 | 见 https://github.com/PoS-Group/GriefDefenderCN/wiki/Flags-GUI |
 
 
 ```
