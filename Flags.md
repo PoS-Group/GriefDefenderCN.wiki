@@ -1,11 +1,11 @@
-# 属性设置
-属性设置 (Flags) 可以让您非常详细具体地控制玩家或小组对领地内外的各种行为。  
-你可以更改覆盖默认的属性设置，或者根据需求使用特定的属性。
+# 标签设置
+标签设置 (Flags) 可以让您非常详细具体地控制玩家或小组对领地内外的各种行为。  
+你可以更改覆盖默认的标签设置，或者根据需求使用特定的标签。
 
-使用 `/cf` 命令可以让您用 UI 界面更方便的编辑你所在领地的属性设置。
+使用 `/cf` 命令可以让您用 UI 界面更方便的编辑你所在领地的标签设置。
 
-属性设置不会对领地的主人生效，同时也不会对拥有权限的管理员生效。
-如果你想强制修改所有玩家的属性设置应使用 overrides 。在领地外使用 overrides 将会影响所有类型的领地。
+标签设置不会对领地的主人生效，同时也不会对拥有权限的管理员生效。    
+如果你想强制修改所有玩家的标签设置应使用 overrides 。在领地外使用 overrides 将会影响所有类型的领地。
 
 注意：Flag commands are just wrappers around LuckPerm's API. Everything set via GD flags, can be set directly using LP. See [Usage with LuckPerms](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-with-luckperms)
 
@@ -15,7 +15,7 @@
   * [命令列表](https://github.com/bloodmc/GriefDefender/wiki/Flags#commandlist)
 * [使用示例](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-examples)
 * [配合 LuckPerms 使用](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-with-luckperms)
-* [可用属性](https://github.com/bloodmc/GriefDefender/wiki/Flags#available-flags)
+* [可用标签](https://github.com/bloodmc/GriefDefender/wiki/Flags#available-flags)
 
 ## 命令
 
