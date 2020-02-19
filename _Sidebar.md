@@ -24,5 +24,5 @@
 * [**GriefPrevention**](https://github.com/PoS-Group/GriefDefenderCN/wiki/GriefPrevention)
 * [**WorldGuard**](https://github.com/PoS-Group/GriefDefenderCN/wiki/WorldGuard)
 
-### Developers
-* [**Using the API**](https://github.com/PoS-Group/GriefDefenderCN/wiki/API)
+### 开发者
+* [**使用 API**](https://github.com/PoS-Group/GriefDefenderCN/wiki/API)
