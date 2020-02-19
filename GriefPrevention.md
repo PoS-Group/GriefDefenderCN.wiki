@@ -1,5 +1,5 @@
-:warning: 在使用 GriefPrevention 迁移工具之前，请先备份您的数据（包括 Luckperms ）。
-以防万一，这里建议您在正式迁移数据之前先在测试用服务端上试验迁移功能。
+:warning: 在使用 GriefPrevention 迁移工具之前，请先备份您的数据（包括 Luckperms ）。    
+以防万一，这里建议您在正式迁移数据之前先在测试用服务端上试验迁移功能。    
 :warning: 当完成迁移后，所有用户的领地方块数量数据都会作为元数据储存在 Luckperms 权限插件里。
 免费获取的领地方块数据使用的元键值为 `griefdefender.accrued-blocks`  
 自行购买的领地方块数据使用的元键值为 `griefdefender.bonus-blocks`  
