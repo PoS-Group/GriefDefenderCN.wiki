@@ -86,71 +86,69 @@ GriefDefender 允许分模块启用。对于默认的配置文件，所有的模
 #    admin-group=<true|false>: 这个组是否仅用于管理
 #    hover=<text>: 在 GUI 上鼠标停留在组名上显示的悬浮文字
 #    title=<text>: TAB 显示的头衔文本
-#    value=<true|false>: This is used to set a default value for the flag definition. It is only used in conjunction with 'override=<type>, default=<type> settings. 爷看不懂了
-#    contexts=["key=value"]: A list of optional definition contexts that will be applied to all permissions.
-# Note: This is primary used with 'default' and 'override' contexts. Ex. contexts=["default=global"]
-# Each group will have an associated permission in order to be viewable.
-# The 'user' group will use the permission : 'griefdefender.custom.flag.group.user'
-# The 'admin' group will use the permission : 'griefdefender.custom.flag.group.admin'
-# Within each group, you can define flag definitions.
-# Each flag definition must be defined in the following format:
-# enabled: Controls whether the definition is enabled. Accepts a value of 'true' or 'false'
-# description: The flag description to display on hover. Uses the legacy text format.
-# permissions: The list of permissions to link to definition. Each permission accepts the following contexts :
-#    flag=<linked-flag>: This context is used to link the permission to a GD specific flag. Ex. 'flag=block-break' would link permission to GD's block-break flag
-#    source=<id>: This context is used to specify a source id such as 'minecraft:creeper'.
-#    target=<id>: This context is used to specify a target id such as 'minecraft:chest'.
-#    state=<properties>: This context is used to specify a blockstate property such as 'state=lit:true'.
-# Note: Required if no source or target context is specified, the permission will default to ALL.
-# Note: Available contexts are : flag, source, target, state, used_item, item_name
-# These contexts may change, See https://github.com/bloodmc/GriefDefender/wiki for latest information.
+#    value=<true|false>: 设置标签的默认值，这个设置项与 'override=<type>', 'default=<type>' 的设置组合使用
+#    contexts=["key=value"]: 应用于所有权限检查的可选 context 定义，详见 Flags 章节
+# 注意，这个设置主要使用 'default' 和 'override' 的 context，比如 contexts=["default=global"]
+# 每个组需要拥有对应权限才是可见的
+# 'user' 组使用 'griefdefender.custom.flag.group.user' 权限
+# 'admin' 组使用 'griefdefender.custom.flag.group.admin' 权限
+# 对于每个组，你都可以定义标签。每个标签需要按照以下格式定义：
+# enabled: 控制是否启用这个标签，可以使用 'true' 或者 'false'
+# description: 鼠标悬停时的标签描述信息，使用颜色代码的文本格式
+# permissions: 与这个标签相关的权限列表，每个权限接受以下 context：
+#    flag=<相关的标签>: 此 context 用于将权限连接到 GD 自身的标签，比如 'flag=block-break' 将会同时判断是否有 GD 的 block-break 标签权限
+#    source=<id>: 此 context 用于判断事件来源，比如 'minecraft:creeper'.
+#    target=<id>: 此 context 用于指定事件目标，比如 'minecraft:chest'.
+#    state=<properties>: 此 context 用于指定方块的 blockstate 属性，比如 'state=lit:true'
+# 如果来源和目标都没有指定，权限默认是 ALL
+# 可以用的 context 有 flag, source, target, state, used_item, item_name
 ```
 
 
 # 默认权限
 | 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
-| default-claim-flags | The default flag settings used by claims. The group name represents the claim type.<br />Ex: The group admin will ONLY affect admin claims.<br />Supported groups are : global, admin, basic, subdivision, town, and wilderness.<br />Note: Global represents all claim types.<br />Note: Specific types, such as wilderness, have higher priority than global.<br />Note: Defaults do not force flags onto user claims. A newly created claim will have no flags set and use these default settings until a claim owner sets flags. | [ ] |
-| default-user-options | The default user options for all players. <br />Note: Setting default claim type options will override this. | [ ] |
-| default-user-basic-options | The default options applied to users for basic claims. <br />Note: These options override default global options. | [ ] |
-| default-user-subdivision-options | The default options applied to users for subdivisions. <br />Note: These options override default global options. | [ ] |
-| default-user-town-options | The default options applied to users for towns. <br />Note: These options override default global options. | [ ] |
+| default-claim-flags | 默认的领地标签设置，组名代表领地类型<br />比如，admin 组的设置只会影响管理员领地<br />支持的组有 global, admin, basic, subdivision, town, 和 wilderness<br />global 代表所有的领地类型<br />特定的类型比如 wilderness 拥有比 global 更高的优先级<br />默认情况下，用户领地不会被强制设置标签，新创建的领地没有任何标签，使用默认的设置，直到领地拥有者手动设置一个 | [ ] |
+| default-user-options | 默认应用至所有玩家的用户选项 <br />设置特定领地类型的默认选项将会覆盖这里的设定 | [ ] |
+| default-user-basic-options | 基础领地中应用到玩家的默认选项<br />这些选项覆盖默认的全局选项 | [ ] |
+| default-user-subdivision-options | 子领地中应用到玩家的默认选项<br />这些选项覆盖默认的全局选项 | [ ] |
+| default-user-town-options | 城镇领地中应用到玩家的默认选项<br />这些选项覆盖默认的全局选项 | [ ] |
 
-# Economy
-| Variable | Description | Default Value |
+# 经济
+| 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
-| economy-mode | Uses economy instead of player claim blocks for claim creation. If true, disables the claim block system in favor of economy. <br />Note: Using this mode disables the '/buyblocks' command as claim creation will pull funds directly from a player's economy balance. <br />Note: If players have existing claimblocks from past configurations, they can use the '/sellblocks' command to convert remainder to currency. | FALSE |
-| use-claim-block-task | Claim blocks earned will be converted to economy based on 'claim-block-cost'. <br />Note: This setting can only be used if 'economy-mode' is true. | FALSE |
+| economy-mode | 使用经济插件而不是玩家可用的领地方块来创建领地。设置为 true 时，关闭领地方块数量系统<br />使用经济插件模式将会停用 '/buyblocks' 指令，因为领地创建直接从玩家的余额中扣钱<br />如果玩家因为之前的配置而拥有一定的领地方块，他们可以使用 '/sellblocks' 指令将领地方块转换为货币 | FALSE |
+| use-claim-block-task | 领地方块将会被转换为对应的货币，基于 'claim-block-cost' 中的设置 <br />只有启用了 `economy-mode` 才能使用这个选项 | FALSE |
 
-# General
-| Variable | Description | Default Value |
+# 通用
+| 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
-| max-claim-inspection-distance | The max claim inspection block distance. | 100 |
+| max-claim-inspection-distance | 最大的领地检查距离 | 100 |
 
-# Message
-| Variable | Description | Default Value |
+# 消息
+| 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
-| locale | Set the locale to use for GP messages. Available languages: de_DE, en_US, fr_FR, ru_RU. The data is stored under assets in jar. <br />Note: The language code must be lowercase and the country code must be uppercase. | "en_US" |
-| enter-exit-show-gd-prefix | Whether GD prefix should be shown in enter/exit claim messages. | true |
-| enter-exit-chat-type | The default chat type to use when sending enter/claim messages to a player. (0 = Chat, 1 = ActionBar, 2 = Title) | 0 |
+| locale | 设置语言，可用的语言有 de_DE, en_US, fr_FR, ru_RU，语言文本存储于 jar 文件的 assets 中<br />语言代码必须是小写的，国家必须是大写的 | "en_US" |
+| enter-exit-show-gd-prefix | 进出领地时是否显示 GD 的消息前缀 | true |
+| enter-exit-chat-type | 发送进出领地消息的聊天类型 (0 = 聊天栏, 1 = ActionBar, 2 = Title) | 0 |
 
-# Migrators
+# 迁移
 ## Bukkit
-| Variable | Description | Default Value |
+| 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
-| classic | Set to true to enable the classic migrator. <br />Note: Migrates GP bukkit classic claim data and GPFlags data, if available, to current format.<br />Note: It is recommended to backup data before using. | FALSE | 
-| worldguard | Set to true to enable WorldGuard data migrator. <br />Note: Only cuboid regions are supported. <br />Note: It is recommended to backup data before using. | FALSE |
+| classic | 设置为 true 启用经典迁移系统。<br />将 GP Bukkit 的领地数据和 GP 标签数据迁移到当前的数据格式<br />建议在使用前对数据进行备份 | FALSE | 
+| worldguard | 设置为 true 启用 WorldGuard 的数据迁移<br />只有方形的选区支持迁移<br />建议在使用前对数据进行备份 | FALSE |
 
 ## Sponge
-| Variable | Description | Default Value |
+| 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
-| griefprevention-bukkit | Set to true to enable the griefprevention bukkit migrator. <br />Note: Migrates GP bukkit classic claim data and GPFlags data, if available, to current format. <br />Note: It is recommended to backup data before using. | FALSE |
-| griefprevention-sponge | Set to true to enable the griefprevention sponge migrator. <br />Note: Migrates GP sponge claim data to current format. <br />Note: It is recommended to backup data before using. | FALSE |
-| red-protect | Set to true to enable RedProtect data migrator. <br />Note: All RedProtect data will be converted into basic claim data. | FALSE |
-| worldguard | Set to true to enable WorldGuard data migrator. <br />Note: Only cuboid regions are supported. <br />Note: It is recommended to backup data before using. | FALSE |
+| griefprevention-bukkit | 设置为 true 启用 GriefPrevention Bukkit 的数据迁移系统。<br />将 GP Bukkit 的领地数据和 GP 标签数据迁移到当前的数据格式<br />建议在使用前对数据进行备份 | FALSE |
+| griefprevention-sponge | 设置为 true 启用 GriefPrevention Sponge 的数据迁移系统。<br />将 GP Sponge 的领地数据和 GP 标签数据迁移到当前的数据格式<br />建议在使用前对数据进行备份 | FALSE |
+| red-protect |设置为 true 启用 RedProtect 的数据迁移系统。<br />所有的 RedProtect 数据将会被转换为基础领地 | FALSE |
+| worldguard | 设置为 true 启用 WorldGuard 的数据迁移<br />只有方形的选区支持迁移<br />建议在使用前对数据进行备份 | FALSE |
 
 
-# Player Data
+# 玩家数据
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
 | claim-block-system | Determines which claim block system to use for claims. <br />Note: If set to VOLUME, claim blocks will use the chunk count system to balance 3d claiming. <br />Note: If set to AREA, the standard 2d block count system will be used. | AREA |
