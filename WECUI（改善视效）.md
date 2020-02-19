@@ -2,7 +2,7 @@ GriefDefender 现已支持 WECUI ！
 
 ![WECUI Preview](http://i.imgur.com/96RHwkv.jpg)
 
-如果您想要使用 WECUI, 需要安装下列模组
+如果您想要使用 WECUI，需要安装下列模组
 
 **客户端** 
  
