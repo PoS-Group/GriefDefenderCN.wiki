@@ -96,7 +96,7 @@ playerdata {
     ...
 }
 ```
-10. `context-storage-type` 需要设置为 `global`, `server`, 或 `world`。详细意思请查看注解
+10. `context-storage-type` 需要设置为 `global`, `server`, 或 `world`，详细意思请查看注解。    
 译者注：这里的意思是指权限插件在储存玩家数据时所使用的格式类型，没特殊需求的话默认即可。
 11. 启动服务端
 如果操作正确，GriefDefender 将会把 `plugins/GriefPreventionData` 的所有数据全部迁移至 `plugins/GriefDefender` 里，包括权限数据。  
