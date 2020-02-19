@@ -15,7 +15,7 @@
 * [**Global Config**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Global-Config)
 * [**信任系统**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Trust-System)
 
-### Plugin hooks
+### 插件挂钩
 * [**Dynmap**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Dynmap)
 * [**PlaceholderAPI**](https://github.com/PoS-Group/GriefDefenderCN/wiki/PlaceholderAPI)
 * [**WECUI**](https://github.com/PoS-Group/GriefDefenderCN/wiki/WECUI-(Improved-Visuals))
