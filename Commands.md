@@ -180,298 +180,299 @@ ___
 
 ___
 #### `/gd claim spawn`
-**Aliases**: `claimspawn`  
+**别名**: `claimspawn`  
 
-Teleports you to claim spawn, if available.
+传送到你的领地出生点，如果存在的话。
 
 ___
 #### `/gd claim transfer`
-**Aliases**: `transferclaim`  
-**Arguments**: `<player>`  
+**别名**: `transferclaim`  
+**参数**: `<玩家>`  
 
-Transfer the claim you're standing in to a player.
+转让你当前所站着的领地给一个玩家。
 
 ___
 #### `/gd claim we`
-Claims a selection made in WorldEdit.  
-Note: This command will not work unless the server has WorldEdit.
+将使用WorldEdit插件选定的范围圈为领地。
+注意：如果服务器没有安装WorldEdit该指令将不会生效。
 
 ___
 #### `/gd cuboid`
-**Aliases**: `cuboid`  
+**别名**: `cuboid`  
 
-Toggles 3D cuboid claims mode.
+切换3D领地模式。
 
 ___
 #### `/gd mode basic`
-**Aliases**: `modebasic`
+**别名**: `modebasic`
 
-Switches the shovel tool back to basic claims mode.
+将铲子工具切换为基础领地模式。
 
 ___
 #### `/gd mode subdivide`
-**Aliases**: `modesubdivide`  
+**别名**: `modesubdivide`  
 
-Switches the shovel tool to subdivision mode, used to subdivide your claims
+将铲子工具切换为子领地模式，用于创建你的子领地。
 
 ___
 #### `/gd player info`
-**Arguments**: `<player> <world>|<player>|[<world>]`  
-Gets information about a player and their claimblocks
+**参数**: `<玩家> <世界>|<玩家>|[<世界>]`  
+获取一个玩家以及他的领地方块数信息。
 
 ___
 #### `/gd sell blocks`
-**Aliases**: `sellblocks`  
-**Arguments**: `<numberOfBlocks>`  
+**别名**: `sellblocks`  
+**参数**: `<方块数量>`  
 
-Sell your claim blocks for server money. Doesn't work on servers without any economy plugin.
+出售你的领地方块以获取服务器货币。如果服务器没有安装经济插件将不会工作。
 
 ___
 #### `/gd sell claim`
-**Arguments**: `<price>`  
-Puts your claim up for sale at the set price. To disable sale, set the price to -1 or set ForSale setting in /claiminfo to false.
+**参数**: `<价格>`  
+将你的领地按指定价格出售。要禁用出售，请将价格设置为-1或者在/claiminfo中将ForSale（用于出售）设置为false。
 
 
 ### Flags
 
 ___
 #### `/gd flag debug`
-**Aliases**: `cfd`
+**别名**: `cfd`
 
-Toggles claim flag debug mode
+切换领地flag调试模式
 
 ___
 #### `/gd flag claim`
-**Aliases**: `cf`  
-**Arguments**: `[<flag> <target> <value> context[key=value]]`  
+**别名**: `cf`  
+**参数**: `[<flag> <目标对象> <值> context[key=value]]`  
 
-Gets/Sets claim flags in the claim you are standing in.
+获取/设置你当前所在领地的flags。
 
 ___
 #### `/gd flag group`
-**Aliases**: `cfg`  
-**Arguments**: `<group> <flag> <target> <value> context[key=value]]`  
+**别名**: `cfg`  
+**参数**: `<组> <flag> <目标对象> <值> context[key=value]]`  
 
-Gets/Sets flag permission for a group in claim you are standing in.
+获取/设置你当前所在领地的flags，针对用户组。
 
 ___
 #### `/gd flag player`
-**Aliases**: `cfp`  
-**Arguments**: `<player> <flag> <target> <value> context[key=value]]`  
+**别名**: `cfp`  
+**参数**: `<玩家> <flag> <目标对象> <值> context[key=value]]`  
 
-Adds flag permission to player.
+为玩家添加flag权限。
 
 ___
 #### `/gd flag reset`
-**Aliases**: `cfr`
+**别名**: `cfr`
 
-Resets a claim to flag defaults.
+重设一个领地为初始值。
 
 
-### Options
+### 选项
 ___
 #### `/gd option claim `
-**Aliases**: `co`  
-**Arguments**: `[<option> <value>]`  
+**别名**: `co`  
+**参数**: `[<选项> <值>]`  
 
-Gets/Sets options in the claim you are standing in.
+获取/设置你所在领地的选项。
 
 ___
 #### `/gd option group`
-**Aliases**: `cog`  
-**Arguments**: `<group> [<option> <value>]`  
+**别名**: `cog`  
+**参数**: `<组> [<选项> <值>]`  
 
-Gets/Sets options for a group in claim you are standing in.
+获取/设置你所在领地的选项，针对用户组。
 
 ___
 #### `/gd option player`
-**Aliases**: `cop`  
-**Arguments**: `<player> [<option> <value>]`  
+**别名**: `cop`  
+**参数**: `<玩家> [<选项> <值>]`  
 
-Gets/Sets options for a player in claim you are standing in.
+获取/设置你所在领地的选项，针对单个玩家。
 
 
-### Trust
-Note: `public` is for all users.
+### 信任
+注意: `public` 意味着所有玩家.
 ___
 #### `/gd trust player`
-*Accessor*: `Grants a player entry to your claim(s) and use of your bed`  
-*Container*: `Grants a player access to your claim's containers, crops, animals, bed, buttons, and levers`  
-*Builder*: `Grants a player edit access to your claim(s)`  
-*Manager*: `Grants a player access to all of the above including claim settings`  
-**Aliases**: `trust`  
-**Arguments**: `<player>|public <trusttype>`  
+*Accessor*: `允许一个玩家进入你的领地并使用你的床`  
+*Container*: `允许一个玩家与你领地中的容器、作物、动物、床、按钮和拉杆交互`  
+*Builder*: `允许一个玩家修改你的领地的禁足设置`  
+*Manager*: `允许一个玩家修改以上所有权限以及领地设置`  
+**别名**: `trust`  
+**参数**: `<玩家>|public <信任类型>`  
 
-Grants a player access to your claim(s).
+允许一个玩家使用你的领地。
 
 ___
 #### `/gd trust group`
-*Accessor*: `Grants a group entry to your claim(s) and use of your bed`  
-*Container*: `Grants a group access to your claim's containers, crops, animals, bed, buttons, and levers`  
-*Builder*: `Grants a group edit access to your claim(s)`  
-*Manager*: `Grants a group access to all of the above including claim settings`  
-**Aliases**: `trustgroup`  
-**Arguments**: `<group>|public <trusttype>`  
+*Accessor*: `允许一个组的玩家进入你的领地并使用你的床`  
+*Container*: `允许一个组的玩家与你领地中的容器、作物、动物、床、按钮和拉杆交互`  
+*Builder*: `允许一个组的玩家修改你的领地的禁足设置`  
+*Manager*: `允许一个组的玩家修改以上所有权限以及领地设置`  
+**别名**: `trustgroup`  
+**参数**: `<组>|public <信任类型>`  
 
-Grants a group access to your claim(s)
+允许一个组的玩家使用你的领地
 
 ___
 #### `/gd trustall player`
-*Accessor*: `Grants a player entry to ALL your claim(s) and use of your bed`  
-*Container*: `Grants a player access to ALL your claim's containers, crops, animals, bed, buttons, and levers`  
-*Builder*: `Grants a player edit access to ALL your claim(s)`  
-*Manager*: `Grants a player access to all of the above including claim settings`
-**Aliases**: `trust`  
-**Arguments**: `<player>|public <trusttype>`  
+*Accessor*: `允许一个玩家进入你所有领地并使用你的床`  
+*Container*: `允许一个玩家与你所有领地中的容器、作物、动物、床、按钮和拉杆交互`  
+*Builder*: `允许一个玩家修改你所有领地的禁足设置`  
+*Manager*: `允许一个玩家修改你所有领地的以上权限以及领地设置`   
+**别名**: `trust`  
+**参数**: `<玩家>|public <信任类型>`  
 
-Grants a player access to ***ALL*** your claim(s).
+允许一个玩家使用你的***所有***领地。
 
 ___
 #### `/gd trustall group`
-*Accessor*: `Grants a group entry to ALL your claim(s) and use of your bed`  
-*Container*: `Grants a group access to ALL your claim's containers, crops, animals, bed, buttons, and levers`  
-*Builder*: `Grants a group edit access to ALL your claim(s)`  
-*Manager*: `Grants a group access to all of the above including claim settings`
-**Aliases**: `trustallgroup`  
-**Arguments**: `<group>|public <trusttype>`  
+*Accessor*: `允许一个组的玩家进入你所有领地并使用你的床`  
+*Container*: `允许一个组的玩家与你所有领地中的容器、作物、动物、床、按钮和拉杆交互`  
+*Builder*: `允许一个组的玩家修改你所有领地的禁足设置`  
+*Manager*: `允许一个组的玩家修改你所有领地的以上权限以及领地设置`   
+**别名**: `trustallgroup`  
+**参数**: `<组>|public <信任类型>`  
 
-Grants a group access to ***ALL*** your claim(s).
+允许一个组的玩家使用你的***所有***领地。
 
 ___
 #### `/gd untrust player`
-**Aliases**: `untrust`  
-**Arguments**: `<player>|public`  
+**别名**: `untrust`  
+**参数**: `<玩家>|public`  
 
-Revokes a player's access to your claim.
+撤销一个玩家对你的领地的使用（访问）权限。
 
 ___
 #### `/gd untrust group`
-**Aliases**: `untrustgroup`  
-**Arguments**: `<group>|public`  
+**别名**: `untrustgroup`  
+**参数**: `<组>|public`  
 
-Revokes a group's access to your claim.
+撤销一个用户组对你的领地的使用（访问）权限。
 
 ___
-#### `/gd untrustall player`
-**Aliases**: `untrustall`  
-**Arguments**: `<player>|public`  
+#### `/gd untrustall player`  
+**别名**: `untrustall`  
+**参数**: `<玩家>|public`  
 
-Revokes a player's access to ***ALL*** your claim(s).
+撤销一个玩家对你***所有***的领地的使用（访问）权限。
 
 ___
 #### `/untrustall group`
-**Aliases**: `untrustallgroup`  
-**Arguments**: `<group>|public`  
+**别名**: `untrustallgroup`  
+**参数**: `<组>|public`  
 
-Revokes a group's access to ***ALL*** your claim(s).
+撤销一个用户组对你***所有***的领地的使用（访问）权限。
 ___
 #### `/gd trust list`
+列出当前所在领地的所有权限
 Lists permissions for the claim you're standing in
 
 
-### Admin
+### 管理
 
 ___
 #### `/gd ban`  
-**Aliases**: `claimban`  
-**Arguments**: `hand | <type> <target> [<message>]`  
-Note: Valid types are `entity`, `item`, `block`  
-Bans target or item in hand from all usage.  
+**别名**: `claimban`  
+**参数**: `hand | <类型> <目标对象> [<信息>]`  
+注意: 有效类型为 `entity`（实体）， `item`（物品）， `block`（方块）  
+禁用目标对象或者手中持有的物品。
 
 ___
 #### `/gd player adjustbonusblocks`
-**Aliases**: `adjustbonusblocks`  
-**Arguments**: `<player> <amount> [world]`  
+**别名**: `adjustbonusblocks`  
+**参数**: `<玩家> <数量> [世界]`  
 
-Adds or subtracts bonus claim blocks for a player
+增加或者扣减一个玩家的奖励领地方块
 
 ___
 #### `/gd player setaccruedblocks`
-**Aliases**: `setaccruedblocks`  
-**Arguments**: `<player> <amount> [<world>]`  
+**别名**: `setaccruedblocks`  
+**参数**: `<玩家> <数量> [<世界>]`  
 
-Updates a player's accrued claim block total.
+更新（设置）一个玩家自然增长（获得）的领地方块的总数。
 
 ___
 #### `/gd mode admin`
-**Aliases**: `modeadmin`  
+**别名**: `modeadmin`  
 
-Switches the shovel tool to administrative claims mode
+切换铲子工具为管理员领地模式
 
 ___
 #### `/gd delete claim`
-**Aliases**: `deleteclaim`  
+**别名**: `deleteclaim`  
 
-Deletes the claim you're standing in, even if it's not your claim
+删除你当前所在的领地，即便该领地不属于你。
 
 ___
 #### `/gd delete all`
-**Aliases**: `deleteall`  
-**Arguments**: `[player]`  
+**别名**: `deleteall`  
+**参数**: `[玩家]`  
 
-Delete all of another player's claims
+删除一个玩家的所有领地。
 
 ___
 #### `/gd delete alladmin`
-Deletes all administrative claims
+删除所有管理员领地
 
 ___
 #### `/gd claim ignore`
-**Aliases**: `ignoreclaims`  
+**别名**: `ignoreclaims`  
 
-Toggles ignore claims mode
+切换领地忽略模式
 
 ___
 #### `/gd claim clear`
-**Arguments**: `<target> [<claim> [<world>]]`  
-Allows clearing of entities within one or more claims.
+**参数**: `<目标对象> [<领地> [<世界>]]`  
+允许清理一个或多个领地的实体。
 
 ___
 #### `/gd permission group`
-**Aliases**: `cpg`  
-**Arguments**: `<group> [<permission> <value>]`  
+**别名**: `cpg`  
+**参数**: `<组> [<权限> <值>]`  
 
-Sets a permission on a group with a claim context
+基于领地设置一个用户组的权限。
 
 ___
 #### `/gd permission player`
-**Aliases**: `cpp`  
-**Arguments**: `<player> [<permission> <value>]`  
+**别名**: `cpp`  
+**参数**: `<玩家> [<权限> <值>]`  
 
-Sets a permission on a player with a claim context
-
-___
-#### `/gd mode nature`
-**Aliases**: `rn`  
-
-Switches the shovel tool to restoration mode
+基于领地设置一个玩家的权限。
 
 ___
-#### `/gd debug`
-**Arguments**: `<on>|<off>|<record>|<paste> [<player>]`  
-Toggles debug
+#### `/gd mode nature`   
+**别名**: `rn`  
+
+切换铲子工具为修复模式。
 
 ___
-#### `/gd reload`
-Reloads Grief Prevention's configuration settings
+#### `/gd debug`   
+**参数**: `<on>|<off>|<record>|<paste> [<玩家>]`  
+切换调试模式
+
+___
+#### `/gd reload`  
+重载GriefDefender的配置
 
 ___
 #### `/gd schematic`  
-**Aliases**: `claimschematic`  
-**Arguments**: `<create|delete> <name>`  
-Manages claim schematics. Use '/claimschematic create <name>' to create a live backup of claim. 
+**别名**: `claimschematic`  
+**参数**: `<create|delete> <名字>`  
+管理领地schemetics（图形样式，参考创世神）。使用'/claimschematic create <样式名称>'以建立一个领地的在线备份。
 
 ___
 #### `/gd unban`  
-**Aliases**: `claimunban`  
-**Arguments**: `hand | <type> <target> [<message>]`  
-Note: Valid types are `entity`, `item`, `block`  
-Unbans target id allowing it to be used again. 
+**别名**: `claimunban`  
+**参数**: `hand | <类型> <目标对象> [<消息>]`   
+注意：有效的类型为`entity`， `item`， `block`   
+解除目标物品的禁用，使其可以被使用。
 
 
-### Misc
+### 杂项
 
 ___
-#### `/gd`
-Lists detailed information on each command.
+#### `/gd`  
+列出每个指令的详细信息。
 
