@@ -1,14 +1,14 @@
-_This is a work in progress page that will cover all claim types in GD - basic, subdivision, towns and admin claims._
+_此页面将会介绍GD中的四种领地类型-基础型、子领地型、城镇型和管理员类型，该页面仍在完善中_
 
-## Claim Types
-There are four types of claims, admin, town, basic and subdivisions, with each having a 2D and 3D mode. To switch between types use `/adminclaims`, `/townclaims` and `/basicclaims`. To switch to subdivision mode, use `/claimsubdivide`. All three main claim types support direct child claims (subdivisions) - Town, Admin and Basic. 
+## 领地类型
+共有四种类型的领地，管理员类型、城镇类型、基础类型和子领地类型，每种领地都拥有2D和3D两种模式。要切换领地类型，请使用`/adminclaims`， `/townclaims` 和 `/basicclaims`。要切换到子领地模式，请使用`/claimsubdivide`。三种主要的类型领地都支持直接的子领地（城镇型、管理员型和基础型）。
 
-Admin claims have no size limitations and different flags compared to basic claims which normal players can make. Towns can also be made by players, and supports the creation of basic claims within town claims. Basic claims are the go-to claim type for players, and can support a player's own management of claim flags. For more information, visit our [permission](https://github.com/bloodmc/GriefDefender/wiki/Permissions) page, which will help you assign proper permissions.
+管理员领地没有大小限制并且相比基础类型领地有着不同的flags，玩家在其中所能做的事也有所不同。城镇型领地可以由玩家创建，并且支持在其中创建基础型领地。基础型领地是普通玩家首选的领地类型，它支持由玩家自行管理的领地flags。要了解更多信息，请访问我们的[权限](https://github.com/bloodmc/GriefDefender/wiki/Permissions) 页面，该页面将帮助你正确地配置权限。
 
-### Admin Claims
+### 管理员领地
 
-Admin claims are the administrative tool by excellence. They can be overlapped over any claim type to enforce flags. To create an admin claim, the permission `griefdefender.admin.claim.command.admin-mode` is necessary. However, please note that `griefdefender.admin` is recommended - it'll allow the management of the admin typed claims.
+管理员领地是卓越的管理工具。它们可以与任意其他类型的领地重叠并且强制施行所设置的flags。要创建一个管理员领地。权限`griefdefender.admin.claim.command.admin-mode`是必须的。但是请注意，我们推荐使用`griefdefender.admin`权限，该权限将给予你管理管理员领地的能力。
 
-### Town Claims
+### 城镇型领地
 
-Town claims are the third type of player claim introduced to GriefDefender. When holding the golden shovel, use `/townclaims`to switch to Town claim mode. Once created, town claims can house other basic claims, much like subdivisions to basic or admin claims.
+城镇型领地是GriefDefender中的第三种玩家领地。当你手持金铲子时，使用`/townclaims`来切换到城镇领地模式。创建好一个城镇领地后，它将可以容纳其他类型领地，比如子领地或基础型领地以及管理员领地。
