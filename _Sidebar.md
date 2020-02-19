@@ -2,7 +2,7 @@
 * [**准备开始**](https://github.com/PoS-Group/GriefDefenderCN/wiki/准备开始)
 * [**领地管理**](https://github.com/PoS-Group/GriefDefenderCN/wiki/领地管理)
 * [**领地类型**](https://github.com/PoS-Group/GriefDefenderCN/wiki/领地类型)
-* [**Commands**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Commands)
+* [**指令**](https://github.com/PoS-Group/GriefDefenderCN/wiki/指令)
 * [**Permissions**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Permissions)
 
 ### Advanced Usage
