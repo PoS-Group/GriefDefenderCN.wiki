@@ -15,7 +15,7 @@
 * [**Global Config**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Global-Config)
 * [**信任系统**](https://github.com/PoS-Group/GriefDefenderCN/wiki/信任系统)
 
-### 插件挂钩
+### 插件联动
 * [**Dynmap**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Dynmap)
 * [**PlaceholderAPI**](https://github.com/PoS-Group/GriefDefenderCN/wiki/PlaceholderAPI)
 * [**WECUI**](https://github.com/PoS-Group/GriefDefenderCN/wiki/WECUI%EF%BC%88%E6%94%B9%E5%96%84%E8%A7%86%E6%95%88%EF%BC%89)
