@@ -1,41 +1,41 @@
-Options are a way to configure plugins using player/group contexts through your permission system, this gives you the benefit of being able to set different settings for different players, groups, worlds etc.
+`选项`是一种配合权限管理系统进行配置修改的方式，这将会让你更加方便的对不同的玩家、权限组甚至世界进行单独控制。
 
-## Built-in Commands
+## 内置命令
 
-Options support the same format as flags  
+Options 支持相同格式的 flags  
 
-Claim - `/claimoption <option> <value> [context[key=value]]`  
-Player - `/cop <player> <option> <value> [context[key=value]]`  
-Group - `/cog <group> <option> <value> [context[key=value]]`  
+领地 - `/claimoption <option> <value> [context[key=value]]`  
+玩家 - `/cop <player> <option> <value> [context[key=value]]`  
+组 - `/cog <group> <option> <value> [context[key=value]]`  
 
-### Examples  
+### 例子  
 
-* Send a welcome message to players entering a claim as console.  
+* 当玩家进入领地后从控制台发送欢迎消息。  
 `/claimoption player-command-enter "/tellraw %player% [\"\",{\"text\":\"Welcome %player%!\",\"color\":\"gold\"},{\"text\":\"\\nYou are visiting %owner%s claim.\\nEnjoy your stay!\\n\\n-\"}]" context[run_for=member, run_as=console]`  
-* Set group vip's `create-limit` to 100 default for basic claims.  
+* 给 vip 组的基础领地 `create-limit` 默认值设为 100 。  
 `/cog vip create-limit 100 context[default=basic]`  
-* Set player JoeSmith's `expiration` to 30 days default for basic claims.  
+* 给玩家 JoeSmith 的基础领地 `expiration` 默认值设为 30 天。
 `/cop JoeSmith expiration 30 context[default=basic]`  
 
 
-Using `/claimoption` with no arguments opens up the GUI and displays all claim options for claim you are standing in including default options that affect all claims.  
+不带任何参数输入 `/claimoption` 时将会打开你当前所站在的领地设置 GUI。
 
 ## LuckPerms
 
 `/lp user/group <user|group> meta set <option> <value> [contexts]`
 
-Ex1. Set create basic claim limit of 50 for a group called `vip`  
+示例1: 将所有服务器的 `vip` 组的基础领地创建数量限制设为 50   
 `/lp group vip meta set griefdefender.create-limit 50 gd_claim_default=basic server=global`
 
-Ex1. Set create basic claim limit of 50 for a group called `vip` on server mc01  
+示例2: 将 mc01 服务器的 `vip` 组的基础领地创建数量限制设为 50   
 `/lp group vip meta set griefdefender.create-limit 50 gd_claim_default=basic server=mc01`
 
-## Options Overview
+## 选项概述
 
-Option                                           | Default Value | Description | 
+选项                                           | 默认值 | 描述 | 
 -------------------------------------------------|---------------|--------------|
-```griefdefender.abandon-delay```  | 0 | The number of days to delay before allowing a player to abandon a newly created claim.
-```griefdefender.abandon-return-ratio```       |   1.0         | The portion of basic claim blocks returned to a player when a basic claim is abandoned.
+```griefdefender.abandon-delay```  | 0 | 玩家需要等待指定的天数才能删除新创建的领地。
+```griefdefender.abandon-return-ratio```       |   1.0         | 玩家删除基础领地时，返还领地块数量的倍率。
 ```griefdefender.accrued-blocks```       |   0        | The total number of claim blocks accrued by a player.  Note: This does not account for bonus blocks, and has no use/effect being set on a group.
 ```griefdefender.blocks-accrued-per-hour```    |   120         | Blocks earned per hour. By default, each 'active' player should receive 6 blocks every 5 min.  Note: The player must have moved at least 3 blocks since last delivery. If using 'wilderness-cuboids', this value is 30720 by default with 1536 blocks every 5 min to players. Minimum setting is 12 due to 5 minute check interval, setting it lower will result in no blocks accruing.
 ```griefdefender.bonus-blocks```       |   0        | The total number of bonus claim blocks given to a player, and has no use/effect being set on a group.
