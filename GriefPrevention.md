@@ -6,7 +6,7 @@
 更多详细信息请参阅 https://github.com/lucko/LuckPerms/wiki/Prefixes,-Suffixes-&-Meta#meta
 
 ## Bukkit
-### GriefDefender 支持从 GriefPrevention Bukkit 进行完整迁移。如果想迁移到 GriefDefender ，请操作下列步骤
+ GriefDefender 支持从 GriefPrevention Bukkit 进行完整迁移。如果想迁移到 GriefDefender ，请按照下列步骤进行操作
 
 1. 将 GriefDefender 的 jar 文件放入 plugins 文件夹
 2. 从 plugins 文件夹中删除 GriefPrevention 的 jar 文件 
