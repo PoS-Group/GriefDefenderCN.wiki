@@ -1,9 +1,9 @@
 
-# Command Overview
+# 指令总览
 
-Arguments Key: \<required\> [optional]
+附加参数: \<必须的\> [可选的]
 
-### Claims
+### 领地
 
 * [/gd abandon claim](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-claim)
 * [/gd abandon all](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-abandon-all)
@@ -31,8 +31,7 @@ Arguments Key: \<required\> [optional]
 * [/gd sell blocks [numberOfBlocks]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-sell-blocks)
 * [/gd sell claim \<price\>](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-sell-claim-price)
 
-### Flags
-
+### 权限
 * [/gd flag debug](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-debug)
 * [/gd flag claim [\<flag\> \<target\> \<value\> [context[key=value]]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-claim)
 * [/gd flag group \<group\> [\<flag\> \<target\> \<value\> [context[key=value]]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-flag-group)
@@ -44,9 +43,9 @@ Arguments Key: \<required\> [optional]
 * [/gd option group \<group\> [\<option\> \<value\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-group)
 * [/gd option player \<player\> [\<option\> \<value\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-option-player)
 
-### Trust  
+### 信任 
 
-Note: Use `public` if you want to trust all users.
+注意：如果你想信任所有玩家请使用`public`。
 
 * [/gd trust player \<player\>|public <accessor|container|builder|manager> ](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-trust-player)
 * [/gd trust group \<group\>|public <accessor|container|builder|manager> ](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-trust-group)
@@ -58,7 +57,7 @@ Note: Use `public` if you want to trust all users.
 * [/gd untrustall group \<group\>|public](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-untrustall-group)
 * [/gd trust list](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-trust-list)
 
-### Admin
+### 管理
 
 * [/gd ban [hand | \<type\> \<target\> [\<message\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-ban)
 * [/gd claim clear \<target\> [\<claim\> [\<world\>]]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-claim-clear)
@@ -78,104 +77,106 @@ Note: Use `public` if you want to trust all users.
 * [/gd reload](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-reload)
 * [/gd unban [hand | \<type\> \<target\>]](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-unban)
 
-### Main Command
+### 核心指令
 
 * [/gd](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd)
 
-### Misc
+### 杂项
 
 * [/gd version](https://github.com/bloodmc/GriefDefender/wiki/Commands#gd-version)
 
 
-# Command Detail
+# 指令详述
 
-### Claims
+### 领地
 ___
 #### `/gd abandon claim`
-Abandons a claim
+放弃一个领地
 
 ___
 #### `/gd abandon all`
-Abandons ALL your claims
+放弃你的所有领地
 
 ___
 #### `/gd abandon top`
-Abandons a claim and all its subdivisions
+放弃一个领地以及该领地所有子领地
 
 ___
 #### `/gd buy blocks`
-**Aliases**: `buyblocks`  
-**Arguments**: `<numberOfBlocks>`  
+**别名**: `buyblocks`  
+**参数**: `<方块数量>`  
 
-Purchases additional claim blocks with server money. Doesn't work on servers without any economy plugin.
+使用服务器货币购买额外的领地方块。如果服务器没有安装经济插件将不会起作用。
 
 ___
 #### `/gd buy claim`
 
-View a list of claims for sale. Click [Buy] to purchase.
+查看待出售领地列表。点击[Buy]以购买领地。
 
 ___
 #### `/gd claim contract`
-**Aliases**: `claimcontract`, `contractclaim`  
-**Arguments**: `<amount> [direction]`  
-Contracts/Shrinks the claim from the direction you are facing.   
+**别名**: `claimcontract`, `contractclaim`  
+**参数**: `<数量> [方向]`  
+
+根据你所面对的方向收缩领地的大小。   
 
 ___
 #### `/gd claim create`
-**Aliases**: `claimcreate`  
-**Arguments**: `<radius> [type] [player]`  
-Creates a claim around the player..   
+**别名**: `claimcreate`  
+**参数**: `<半径> [类型] [玩家]`  
+
+围绕玩家所在位置创建一个领地 
 
 ___
 #### `/gd claim expand`
-**Aliases**: `claimexpand`, `expandclaim`  
-**Arguments**: `<amount> [direction]`  
-Expands the claim in the direction you are facing.   
+**别名**: `claimexpand`, `expandclaim`  
+**参数**: `<数量> [方向]`  
+根据你所面对的方向扩展领地。  
 
 ___
 #### `/gd claim farewell`
-**Arguments**: `<message>`  
-Sets the farewell message of your claim
+**参数**: `<消息>`  
+为你的领地设置告别信息
 
-To unset, `/gd claim farewell clear`
+要清除它请使用 `/gd claim farewell clear`
 
 ___
 #### `/gd claim greeting`
-**Arguments**: `<message>`  
-Sets the greeting message of your claim
+**参数**: `<消息>`  
+为你的领地设置问候信息
 
-To unset, `/gd claim greeting clear`
+要清除它请使用 `/gd claim greeting clear`
 
 ___
 #### `/gd claim info`
-**Aliases**: `claiminfo`  
-**Arguments**: `[id]`  
+**别名**: `claiminfo`  
+**参数**: `[id]`  
 
-Gets information about a claim you are standing in or by claim id.
+根据你所处的领地或者根据领地id获取领地的信息。
 
 ___
 #### `/gd claim inherit`
-**Aliases**: `inherit`  
+**别名**: `inherit`  
 
-Toggles parent claim inherit mode
+切换父领地继承模式
 
 ___
 #### `/gd claim list`
-**Aliases**: `claimlist`  
-**Arguments**: `[<player> [world]]`  
+**别名**: `claimlist`  
+**参数**: `[<玩家> [世界]]`  
 
-List information about a player's claims.
+列出一个玩家的领地信息
 
 ___
 #### `/gd claim name`
-**Arguments**: `<name>`  
-Sets the name of your claim
+**参数**: `<名字>`  
+为你的领地设置名字
 
 ___
 #### `/gd claim setspawn`
-**Aliases**: `claimsetspawn`  
+**别名**: `claimsetspawn`  
 
-Sets the spawn of your claim to the location you are standing in.
+将你目前所站的位置设置为领地出生点。
 
 ___
 #### `/gd claim spawn`
