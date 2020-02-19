@@ -78,15 +78,15 @@ GriefDefender 允许分模块启用。对于默认的配置文件，所有的模
 | custom-flags | 见下 | 见 https://github.com/PoS-Group/GriefDefenderCN/wiki/Flags-GUI |
 
 
-```
-# Used to define a group of custom flags for players/admins.
-# Each group defined will be displayed in the flag GUI for users.
-# Groups can have the following settings : 
-#    enabled=<true|false>: Whether the group is enabled.
-#    admin-group=<true|false>: Whether this group is considered for admin use only.
-#    hover=<text>: The hover text to be displayed when hovering over group name in GUI.
-#    title=<text>: The title text to be used for TAB display.
-#    value=<true|false>: This is used to set a default value for the flag definition. It is only used in conjunction with 'override=<type>, default=<type> settings.
+```yaml
+# 用于为玩家和管理员定义一组自定义标签
+# 定义的每个组都会在标签 GUI 上显示
+# 组可以有以下设置：
+#    enabled=<true|false>: 是否启用这个组
+#    admin-group=<true|false>: 这个组是否仅用于管理
+#    hover=<text>: 在 GUI 上鼠标停留在组名上显示的悬浮文字
+#    title=<text>: TAB 显示的头衔文本
+#    value=<true|false>: This is used to set a default value for the flag definition. It is only used in conjunction with 'override=<type>, default=<type> settings. 爷看不懂了
 #    contexts=["key=value"]: A list of optional definition contexts that will be applied to all permissions.
 # Note: This is primary used with 'default' and 'override' contexts. Ex. contexts=["default=global"]
 # Each group will have an associated permission in order to be viewable.
@@ -107,8 +107,8 @@ GriefDefender 允许分模块启用。对于默认的配置文件，所有的模
 ```
 
 
-# Default Permissions
-| Variable | Description | Default Value |
+# 默认权限
+| 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
 | default-claim-flags | The default flag settings used by claims. The group name represents the claim type.<br />Ex: The group admin will ONLY affect admin claims.<br />Supported groups are : global, admin, basic, subdivision, town, and wilderness.<br />Note: Global represents all claim types.<br />Note: Specific types, such as wilderness, have higher priority than global.<br />Note: Defaults do not force flags onto user claims. A newly created claim will have no flags set and use these default settings until a claim owner sets flags. | [ ] |
 | default-user-options | The default user options for all players. <br />Note: Setting default claim type options will override this. | [ ] |
