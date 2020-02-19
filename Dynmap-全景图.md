@@ -1,12 +1,12 @@
-In order to use GriefDefender's Dynmap provider, you must have Dynmap installed.
+您如果想使用 GriefDefender 的 Dynmap 功能，则必须要安装 Dynmap 。
 
 
 **Bukkit** 
  
-* Dynmap - [Download](https://www.spigotmc.org/resources/dynmap.274/) 
+* Dynmap - [下载](https://www.spigotmc.org/resources/dynmap.274/) 
 
 <details>
-  <summary>Sample Dynmap Configuration</summary>
+  <summary>Dynmap 配置文件式样</summary>
 
     dynmap {
         hidden-regions=[]
