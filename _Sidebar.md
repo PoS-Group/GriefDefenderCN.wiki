@@ -18,7 +18,7 @@
 ### 插件挂钩
 * [**Dynmap**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Dynmap)
 * [**PlaceholderAPI**](https://github.com/PoS-Group/GriefDefenderCN/wiki/PlaceholderAPI)
-* [**WECUI**](https://github.com/PoS-Group/GriefDefenderCN/wiki/WECUI-(Improved-Visuals))
+* [**WECUI**](https://github.com/PoS-Group/GriefDefenderCN/wiki/WECUI%EF%BC%88%E6%94%B9%E5%96%84%E8%A7%86%E6%95%88%EF%BC%89)
 
 ### Migration
 * [**GriefPrevention**](https://github.com/PoS-Group/GriefDefenderCN/wiki/GriefPrevention)
