@@ -149,37 +149,37 @@ GriefDefender 允许分模块启用。对于默认的配置文件，所有的模
 
 
 # 玩家数据
-| Variable | Description | Default Value |
+| 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
-| claim-block-system | Determines which claim block system to use for claims. <br />Note: If set to VOLUME, claim blocks will use the chunk count system to balance 3d claiming. <br />Note: If set to AREA, the standard 2d block count system will be used. | AREA |
-| migrate-area-rate | The rate to divide each accrued claim blocks total by. Set to a value greater than -1 to enable. <br />Note: This should only be used when migrating from volume (3D system) to area (2D system). <br />In this system, a chunk costs 256 blocks. <br />This requires 'claim-block-system' to be set to AREA.| -1 |
-| migrate-volume-rate | The rate to divide each accrued claim blocks total by. Set to a value greater than -1 to enable. <br />Note: This should only be used when migrating from area (2D system) to volume (3D system). <br />Each chunk is worth 65,536 blocks in the new system compared to 256 in old. <br />This requires 'claim-block-system' to be set to VOLUME. | -1 |
-| reset-accrued-claim-blocks | If enabled, resets all playerdata accrued claim blocks to match total cost of claims owned. <br />Example: If a player has 5 basic claims with a total cost of 1000, this will set their accrued claim blocks to 1000. <br />Note: This will also reset all bonus claim blocks to 0. It is highly recommended to backup before using. | FALSE |
-| reset-migrations | If enabled, resets all playerdata migration flags to allow for another migration. <br />Note: Use this with caution as it can easily mess up claim block data. It is highly recommended to backup before using. | FALSE |
-| use-global-storage | Whether player data should be stored globally. | TRUE |
+| claim-block-system | 选择使用的领地方块系统 <br />如果设置为 VOLUME，则启用 3d 领地和区块价格计算<br />设置为 AREA 则使用标准的 2d 圈地和对应的价格计算 | AREA |
+| migrate-area-rate | 领地内所有方块除以该值后进行价格计算，设置为比 -1 更大的值来启用这个系统 <br />这个选项应该只有在原来 3d 圈地更改为 2d 圈地时启用<br />这个系统中，一个区块等于 256 个方块<br />这个设置需要 'claim-block-system' 设置为 AREA | -1 |
+| migrate-volume-rate | 领地内所有方块除以该值后进行价格计算，设置为比 -1 更大的值来启用这个系统 <br />这个选项应该只有在原来 2d 圈地更改为 3d 圈地时启用 <br />每个区块等于 65536 个方块，而原来的系统中只有 256 个方块 <br />这个设置需要 'claim-block-system' 设置为 VOLUME. | -1 |
+| reset-accrued-claim-blocks | 如果启用，将玩家数据中拥有的领地方块数量重置，以匹配拥有的领地的价格之和 <br />比如说，玩家拥有五个基础领地，总共价值 1000，那么这个选项将会将玩家拥有的领地方块设置为 1000 <br />这也将重置所有的奖励领地方块为 0. 使用前最好进行备份 | FALSE |
+| reset-migrations | 如果启用，重置所有玩家数据中的迁移标记，以便进行新的迁移 <br />小心使用这个功能，因为它能轻易的把领地方块数据搞坏，使用前最好进行备份 | FALSE |
+| use-global-storage | 是否将玩家数据全局地存储 | TRUE |
 
 # PvP
-| Variable | Description | Default Value |
+| 变量 | 描述 | 默认值 |
 | --------- | ----------- | ----------- |
-| combat-timeout | How long combat is considered to continue after the most recent damage. | 15 |
+| combat-timeout | 在受到伤害后多久才能进行下一次伤害 | 15 |
 
-# Thread
+# 线程
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
-| executor-threads | The number of threads to use for GP's executor. | -1 |
+| executor-threads | GD 使用的线程池大小 | -1 |
 
-# Town
+# 城镇
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
-| auto-nature-restore | Whether survival towns will be automatically restored to nature when auto-deleted. | FALSE |
-| clan-require-town | Requires a town to be owned for MCClans. <br />Note: This is for Sponge only. | TRUE |
-| cleanup-task-interval | The interval in minutes for restoring blocks in an expired town. | 5 |
-| creation-cost | The required amount of funds to create a town. <br />Note: This requires an Economy plugin. | 0.0 |
+| auto-nature-restore | 自动删除后，生存城镇领地是否应该自动回归自然（世界生成） | FALSE |
+| clan-require-town | 是否需要让城镇领地是 MCClans 的区域 <br />仅 Sponge 有这个选项 | TRUE |
+| cleanup-task-interval | 过期城镇清理、恢复的分钟间隔 | 5 |
+| creation-cost | 创建城镇需要花费的金钱 <br />这个功能需要经济插件 | 0.0 |
 
-# Visual
+# 视觉
 | Variable | Description | Default Value |
 | --------- | ----------- | ----------- |
-| hide-borders-when-using-wecui | Whether to hide the glowstone/gold block borders when using WECUI. | FALSE |
+| hide-borders-when-using-wecui | 是否在使用 WECUI 时隐藏萤石、金块边界 | FALSE |
 | hide-wecui-drag-visuals-2d | Whether drag visuals should be shown while creating a claim in 2D mode. | TRUE |
 | claim-create-block | The visual block used during claim creation. | minecraft:diamond_block |
 | admin-accent-block | The visual accent block used for admin claims. | minecraft:pumpkin |
