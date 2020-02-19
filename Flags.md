@@ -1,29 +1,29 @@
-# Flags
-Flags allow for very specific control of actions by Players or Groups both inside and outside of claims.  
-Default Flags can be overridden or per claim specific Flags can be used.
+# 属性设置
+属性设置 (Flags) 可以让您非常详细具体地控制玩家或小组对领地内外的各种行为。  
+你可以更改覆盖默认的属性设置，或者根据需求使用特定的属性。
 
-Using `/cf` Provides you a UI to edit the default flags for the claim you are in.
+使用 `/cf` 命令可以让您用 UI 界面更方便的编辑你所在领地的属性设置。
 
-Flags do not apply to the owner of a claim, this includes Admins in Wilderness or Admin claims.  
-Use overrides if you want to force flags on all users in a claim type. Setting an override in the wilderness affects all claim types.
+属性设置不会对领地的主人生效，同时也不会对拥有权限的管理员生效。
+如果你想强制修改所有玩家的属性设置应使用 overrides 。在领地外使用 overrides 将会影响所有类型的领地。
 
-Note: Flag commands are just wrappers around LuckPerm's API. Everything set via GD flags, can be set directly using LP. See [Usage with LuckPerms](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-with-luckperms)
+注意：Flag commands are just wrappers around LuckPerm's API. Everything set via GD flags, can be set directly using LP. See [Usage with LuckPerms](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-with-luckperms)
 
-## Index
-* [Commands](https://github.com/bloodmc/GriefDefender/wiki/Flags#commands)
-  * [Arguments](https://github.com/bloodmc/GriefDefender/wiki/Flags#arguments)
-  * [Commandlist](https://github.com/bloodmc/GriefDefender/wiki/Flags#commandlist)
-* [Usage Examples](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-examples)
-* [Usage with LuckPerms](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-with-luckperms)
-* [Available Flags](https://github.com/bloodmc/GriefDefender/wiki/Flags#available-flags)
+## 索引
+* [命令](https://github.com/bloodmc/GriefDefender/wiki/Flags#commands)
+  * [参数](https://github.com/bloodmc/GriefDefender/wiki/Flags#arguments)
+  * [命令列表](https://github.com/bloodmc/GriefDefender/wiki/Flags#commandlist)
+* [使用示例](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-examples)
+* [配合 LuckPerms 使用](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-with-luckperms)
+* [可用属性](https://github.com/bloodmc/GriefDefender/wiki/Flags#available-flags)
 
-## Commands
+## 命令
 
-### Arguments
+### 参数
 
-`<mandatory> [optional]`
+`<必填> [选填]`
 
-| Arguments | Description |
+| 参数 | 描述 |
 | --------- | ----------- |
 | `<flag>` | The action or event to manage [`flag`](#available-flags) |
 | `<target>` | What is to be affected by the action ie. `minecraft:dirt`. Use `any` or `modid:any` as wildcard.|
