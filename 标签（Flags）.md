@@ -77,7 +77,7 @@ ___
 
 ## 使用示例
 
-Flags can be applied to Players, Groups with or without a specific claim context. They can also be applied to all Basic|Wilderness|Admin Claims directly. More examples can be found in-game, just run `/cf` and hover over the different flags!
+标签可用于指定的玩家或组里，也可以直接用在所有的 基础|野外|管理 类型的领地里。更多的示例可以在游戏中输入 `/cf` 后，鼠标悬停相关文字段进行查看！
 
 ### 示例 1
 
