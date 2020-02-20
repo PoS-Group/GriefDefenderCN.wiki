@@ -28,56 +28,56 @@
 | `<flag>` | 要管理的动作或时间 [`flag`](#available-flags) |
 | `<target>` | 被影响的目标，例如 `minecraft:dirt` 。 使用 `any` 或者 `modid:any` 作为通配符。提示：如果你指定了一个被影响目标，你将不能使用 `any` 通配符，你必须指定一个ModID。|
 | `<value>` | 是否允许、禁止或移除这个标签（flag） `true\|false\|undefined` ，你也可以输入`0` 来表示 `undefined` |
-| `context[key=value]`| 选填的参数:<br>`override=type` 将会应用在该类型的所有领地<br>注意：在领地外使用 override 将会应用于所有该类型的领地。<br>`default` 会将你所站的领地类型设为默认，因此所有新建的领地将会获得该标签<br>`source` 事件或者动作的触发者 例如  `minecraft:player`<br>`used_item` 使用该物品的玩家<br>示例: `/cf entity-damage pig false context[used_item=diamond_sword, override=basic]` 这将会阻止在基础领地里使用钻石剑砍猪的行为|
+| `context[key=value]`| 选填的参数:<br>`override=type` 将会应用在该类型的所有领地<br>注意：在领地外使用 override 将会应用于所有该类型的领地。<br>`default` 会将你所站的领地类型设为默认，因此所有新建的领地将会获得该标签<br>`source` 事件或者动作的触发者 例如  `minecraft:player`<br>`used_item` 玩家使用的物品<br>示例: `/cf entity-damage pig false context[used_item=diamond_sword, override=basic]` 这将会阻止在基础领地里使用钻石剑砍猪的行为|
 
 
 ## Contexts
 
-Context                                          |     Value     | Description | 
+Context                                          |     参数     | 描述 | 
 -------------------------------------------------|---------------|--------------|
-```default```    |   ```admin```<br>```basic```<br>```subdivision```<br>```town```<br>```wilderness```  | Applies flag as a default to all claims of type specified. <br />Note: Use `global` as value to apply to all types.
-```override```   |   ```admin```<br>```basic```<br>```subdivision```<br>```town```<br>```wilderness```  | Applies flag as an override to all claims of type specified. <br />Note: Use `global` as value to apply to all types.
-```source```   |   `<source_id>`  | Applies flag to a specific specific source. <br />Example: `minecraft:creeper`
-```state```   |   `<state>`  | Applies flag to a specific specific block state. <br />Example: `powered:true` <br /> See https://minecraft.gamepedia.com/Block_states for a list of all vanilla block states.
-```used_item``` |   `<item_id>`  | Applies flag to a specific specific used item. <br />Example: `minecraft:diamond_sword`
-```server```   |   `<server_name>`  | Applies flag to a specific server.<br />Note: This uses the server name specified in permissions plugin. If no server context is specified or server name is not set, it defaults to `global`.
-```world```   |   `<world_name>`  | Applies flag to a specific world.
+```default```    |   ```admin```<br>```basic```<br>```subdivision```<br>```town```<br>```wilderness```  | 将 flag 作用于指定类型的所有领地的默认设定。 <br />注意：使用 `global` 参数会作用于所有类型。
+```override```   |   ```admin```<br>```basic```<br>```subdivision```<br>```town```<br>```wilderness```  | 将 flag 作用于指定类型的所有领地。 <br />注意：使用 `global` 参数会作用于所有类型。
+```source```   |   `<source_id>`  | 将 flag 作用于指定的触发来源。 <br />例如：`minecraft:creeper`
+```state```   |   `<state>`  | 将 flag 作用于指定的方块状态。 <br />例如：`powered:true` <br /> 可在下面链接中查看所有原版方块状态列表 https://minecraft.gamepedia.com/Block_states
+```used_item``` |   `<item_id>`  | 将 flag 作用于指定的物品。 <br />例如：`minecraft:diamond_sword`
+```server```   |   `<server_name>`  | 将 flag 作用于指定的服务器。<br />注意：服务器名用的是 Luckperms 里设定的名字，如果指令里没有指定服务器名则默认使用 `global` 全局。
+```world```   |   `<world_name>`  | 将 flag 作用于指定的世界。
 
 
-### Commandlist
+### 指令列表
 ___
 #### `/gd claim debug`
-**Aliases**: `cfd|claimflagdebug`
+**别称**: `cfd|claimflagdebug`
 
-Toggles claim flag debug mode. Used to test flags in claims as a user with no permissions.
+切换为领地标志 debug 模式。以无权限身份测试领地里的标签。
 
 ___
 #### `/gd flag claim [<flag> <target> <value> [context[key=value]]]`
-**Aliases**: `cf|claimflag`
+**别称**: `cf|claimflag`
 
-Edits flags, can apply to claim types or specific claims.
+编辑标签，可用于指定的领地或指定类型的领地。
 
-Note: reason is only supported in Wilderness claim when using override context to ban usage in ALL claim types.
+注意：reason is only supported in Wilderness claim when using override context to ban usage in ALL claim types. 译者表示这不是人话。
 
 ___
 #### `/gd flag group <group> [<flag> <target> <value> [context[key=value]]]`
-**Aliases**: `cfg|claimflaggroup`
+**别称**: `cfg|claimflaggroup`
 
-Edits flags that apply to a group.
+编辑小组的标签。
 
 ___
 #### `/gd flag player <player> [<flag> <target> <value> [context[key=value]]]`
-**Aliases**: `cfp|claimflagplayer`
+**别称**: `cfp|claimflagplayer`
 
-Edits flags that apply to a player.
+编辑玩家的标签。
 
 ___
 #### `/gd flag reset`
-**Aliases**: `cfr|claimflagreset`
+**别称**: `cfr|claimflagreset`
 
-Resets a claim to flag defaults, the defaults can be edited in the configs.
+将领地的标签重置为默认值，默认值可在配置文件中设定。
 
-## Usage Examples
+## 使用示例
 
 Flags can be applied to Players, Groups with or without a specific claim context. They can also be applied to all Basic|Wilderness|Admin Claims directly. More examples can be found in-game, just run `/cf` and hover over the different flags!
 
