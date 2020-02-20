@@ -6,7 +6,7 @@
 * [**权限**](https://github.com/PoS-Group/GriefDefenderCN/wiki/权限)
 
 ### 进阶使用
-* [**高级选项**](https://github.com/PoS-Group/GriefDefenderCN/wiki/%E9%AB%98%E7%BA%A7%E9%80%89%E9%A1%B9)
+* [**高级选项**](https://github.com/PoS-Group/GriefDefenderCN/wiki/高级选项)
 * [**领地信息**](https://github.com/PoS-Group/GriefDefenderCN/wiki/领地信息)
 * [**调试**](https://github.com/PoS-Group/GriefDefenderCN/wiki/调试)
 * [**标签（Flags）**](https://github.com/PoS-Group/GriefDefenderCN/wiki/标签（Flags）)
