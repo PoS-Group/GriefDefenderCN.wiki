@@ -1,31 +1,31 @@
-The flag GUI is designed to allow both users and admins to easily administer their claim flags.
+不管是用户还是管理员，都可以使用标签图形界面来管理领地的标签。
 
-The command to access the flags GUI is `/cf` or `/gd flag claim`
+要打开标签图形界面，请使用`cf`或者`/gd flag claim`
 
-## Admin
+## 管理员
 
-When an admin runs the command, they will see the following
+当管理员允许该指令时，将会看到如下内容
 
-![Admin GUI](https://i.imgur.com/qhjURb6.png)
+![管理员GUI](https://i.imgur.com/qhjURb6.png)
 
-By default, admins have access to 2 modes `PRESET` and `ADVANCED`.
-The `PRESET` mode is designed for users that a claim owner can modify to further control his/her claim.
-There are 2 delivered groups that GD ships with, `USER` and `ADMIN`.  
-By default, ALL `USER` flags start off as `undefined` which simply means it has not been set in the claim.
-Both groups are dynamically generated on server startup from config as shown below
+默认情况下，管理员可以修改`PRESET`（预设）和`ADVANCED`（高级）这两处的值。   
+`PRESET`模式的设置，是为了用户能够在未来进行修改以便进一步地控制他们的领地。   
+在GP中设置了两个用户组，一个是`USER`，另一个是`ADMIN`。  
+默认情况下，所有的`USER`标签值都处于`undefined`状态，意味着没有被设置。  
+这两个用户组会在服务器启动时根据以下配置自动创建。  
 
 <details>
-  <summary>Custom Flag Config</summary>
+  <summary>Custom Flag Config（自定义标签设置）</summary>
 
     ```
-        # Used to define a group of custom flags for players/admins.
-        # Each group defined will be displayed in the flag GUI for users.
-        # Groups can have the following settings : 
-        #    enabled=<true|false>: Whether the group is enabled.
-        #    admin-group=<true|false>: Whether this group is considered for admin use only.
-        #    hover=<text>: The hover text to be displayed when hovering over group name in GUI.
-        #    title=<text>: The title text to be used for TAB display.
-        #    value=<true|false>: This is used to set a default value for the flag definition. It is only used in conjunction with 'override=<type>, default=<type> settings.
+        # 用于针对玩家/管理员创建一组自定义标签。
+        # 所创建的标签组会显示在用户的标签图形界面中。
+        # 标签组可以包含以下设定 : 
+        #    enabled=<true|false>: 使用启用该标签组.
+        #    admin-group=<true|false>: 该标签组是否只能由管理员使用.
+        #    hover=<text>: 在图形界面中，鼠标悬浮在该标签组名称上所显示的信息.
+        #    title=<text>: 选项卡所显示的标题文本 The title text to be used for TAB display.
+        #    value=<true|false>: 设置该标签组的默认值。 仅当'override=<type>, default=<type>' 设置时生效。
         #    contexts=["key=value"]: A list of optional definition contexts that will be applied to all permissions.
         # Note: This is primary used with 'default' and 'override' contexts. Ex. contexts=["default=global"]
         # Each group will have an associated permission in order to be viewable.
