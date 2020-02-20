@@ -8,7 +8,7 @@
 
 ![管理员GUI](https://i.imgur.com/qhjURb6.png)
 
-默认情况下，管理员可以修改`PRESET`（预设）和`ADVANCED`（高级）这两处的值。   
+默认情况下，管理员可以修改`PRESET`（预设）和`ADVANCED`（高级）这两个模式的值。   
 `PRESET`模式的设置，是为了用户能够在未来进行修改以便进一步地控制他们的领地。   
 在GP中设置了两个用户组，一个是`USER`，另一个是`ADMIN`。  
 默认情况下，所有的`USER`标签值都处于`undefined`状态，意味着没有被设置。  
