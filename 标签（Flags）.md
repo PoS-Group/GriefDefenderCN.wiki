@@ -25,10 +25,10 @@
 
 | 参数 | 描述 |
 | --------- | ----------- |
-| `<flag>` | The action or event to manage [`flag`](#available-flags) |
-| `<target>` | What is to be affected by the action ie. `minecraft:dirt`. Use `any` or `modid:any` as wildcard.|
-| `<value>` | Whether to allow, deny or remove the flag `false\|undefined\|true` , instead of `undefined` you can use `0` |
-| `context[key=value]`| Optional current contexts:<br>`override=type` will apply it to all claims of that type<br>Note: Using override in wilderness will apply to ALL claim types.<br>`default` will set as default for type you're standing in so all newly created claims will get that flag<br>`source` what triggers the flag ie. `minecraft:player`<br>`used_item` The used item of player<br>Ex. `/cf entity-damage pig false context[used_item=diamond_sword, override=basic]` This would deny damage to a pig only when a diamond sword is used in a basic claim|
+| `<flag>` | 要管理的动作或时间 [`flag`](#available-flags) |
+| `<target>` | 被影响的目标，例如 `minecraft:dirt` 。 使用 `any` 或者 `modid:any` 作为通配符。提示：如果你指定了一个被影响目标，你将不能使用 `any` 通配符，你必须指定一个ModID。|
+| `<value>` | 是否允许、禁止或移除这个标签（flag） `true\|false\|undefined` ，你也可以输入`0` 来表示 `undefined` |
+| `context[key=value]`| 选填的参数:<br>`override=type` 将会应用在该类型的所有领地<br>注意：Using override in wilderness will apply to ALL claim types.<br>`default` will set as default for type you're standing in so all newly created claims will get that flag<br>`source` what triggers the flag ie. `minecraft:player`<br>`used_item` The used item of player<br>Ex. `/cf entity-damage pig false context[used_item=diamond_sword, override=basic]` This would deny damage to a pig only when a diamond sword is used in a basic claim|
 
 
 ## Contexts
