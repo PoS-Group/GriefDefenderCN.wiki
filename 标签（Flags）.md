@@ -1,5 +1,5 @@
 # 标签设置
-标签设置 (Flags) 可以让您非常详细具体地控制玩家或小组对领地内外的各种行为。  
+标签设置 (Flags) 可以让您非常详细具体地控制玩家或用户组对领地内外的各种行为。  
 你可以更改覆盖默认的标签设置，或者根据需求使用特定的标签。
 
 使用 `/cf` 命令可以让您用 UI 界面更方便的编辑你所在领地的标签设置。
@@ -57,13 +57,11 @@ ___
 
 编辑标签，可用于指定的领地或指定类型的领地。
 
-注意：reason is only supported in Wilderness claim when using override context to ban usage in ALL claim types. 译者表示这不是人话。
-
 ___
 #### `/gd flag group <group> [<flag> <target> <value> [context[key=value]]]`
 **别称**: `cfg|claimflaggroup`
 
-编辑小组的标签。
+编辑用户组的标签。
 
 ___
 #### `/gd flag player <player> [<flag> <target> <value> [context[key=value]]]`
@@ -81,103 +79,103 @@ ___
 
 Flags can be applied to Players, Groups with or without a specific claim context. They can also be applied to all Basic|Wilderness|Admin Claims directly. More examples can be found in-game, just run `/cf` and hover over the different flags!
 
-### Example 1
+### 示例 1
 
-To prevent any source from breaking lime wool blocks, in the claim you are standing in.  
+阻止任何东西破坏你领地内的黄绿色羊毛，须站在领地内运行该命令。
 `/cf block-break minecraft:wool.5 false`
 
-Specifying no modid will always default to minecraft. The format for blocks is `modid:blockid.meta`, if meta sn't specified 0 is used.
+方块ID的格式为 `modid:blockid.meta` ，若不指定 modid 则默认为 minecraft，若不指定 meta 值则输入 0 。
 
 
-### Example 2
+### 示例 2
 
-To allow Pixelmon Pokeballs to interact with any blocks in all basic claims, has to be run while standing in a basic claim.
+允许 Pixelmon 模组的精灵球同基础领地里的任何方块交互，须站在基础领地里运行该命令。
 
 `/cf projectile-impact-block any true context[source=pixelmon:occupiedpokeball, override=basic]`
 
-### Example 3
+### 示例 3
 
-To prevent only players from using portals that are in the group "Jailed" in all admin claims. Has to execute while standing in an admin claim.
+阻止 "Jailed" 组的玩家在所有管理员领地内使用地狱传送门，须站在管理员领地里运行该命令。
 
 `/cfg Jailed portal-use any false context[source=minecraft:player, override=admin]`
 
-### Example 4
+### 示例 4
 
-To prevent a player called "notch" from rightlicking any bed, in the chunk you are standing in.
+阻止一位叫 "DIM" 的玩家在你所站的区域里右键任何床。
 
-`/cfp notch interact-block-secondary minecraft:bed false`
+`/cfp DIM interact-block-secondary minecraft:bed false`
 
-### Example 5
-To prevent pixelmon's command '/shop select' from being run, in the chunk you are standing in.
+### 示例 5
+阻止玩家在你所站的区域里运行 Pixelmon 模组的命令 '/shop select' 。
 
 `/cf command-execute pixelmon:shop[select] false`
 
-### Example 6
-To prevent a specific item to be right-clicked on an entity.
+### 示例 6
+阻止玩家用指定的物品右键实体。
 
 `/cf interact-entity-secondary item_id entity_id false`
 
-Note: Use `interact-entity-primary` for left-click
+注意：使用 `interact-entity-primary` 则是左键
 
-### Example 7
-To prevent a specific item to be right-clicked on a block.
+### 示例 7
+阻止玩家用指定的物品右键方块。
 
 `/cf interact-block-secondary item_id block_id false`
 
-Note: Use `interact-block-primary` for left-click
+注意：使用 `interact-block-primary` 则是左键
 
-## Usage with LuckPerms
+## 与 LuckPerms 配合使用
 
-### Example 1
-Disable animal damage in all basic claim's for group `starters`
+### 示例 1
+阻止 `starters` 组的玩家在所有的基础领地里伤害动物
 
 GD:  `/cfg starters entity-damage animal false context[type=basic]`
 
 LP: `/lp group starters set permission griefdefender.flag.entity-damage.minecraft.animal.* false gd_claim_type=basic`
 
 
-## Available Flags
-All Info provided inside () will be one of the examples.
+## 可用的标签 Flag
+（）括号里的是例子
 
-**_The most current list will always be available [here](https://github.com/bloodmc/GriefDefenderAPI/blob/master/src/main/java/com/griefdefender/api/permission/flag/Flags.java)._**
-- **block-break** - Use to manage block breaking (Allowing to break a Dirt Block)
-- **block-grow** - Use to manage block growth
-- **block-place** - Use to manage block placing (Allowing to place a Dirt Block)
-- **block-spread** - Use to manage things spreading from one block to another(Fire spread, vine growth etc)
-- **command-execute** - Use to manage execution of commands (Doing /msg inside claim)
-- **enter-claim** - Use to manage entering claims (Not Allowing a Random Player to walk into the Claim)
-- **collide-block** - Use to manage collisions with blocks (Colliding with pressure plates)
-- **collide-entity** - Use to manage collisions with entities (Colliding with a Pixelmon)
-- **entity-damage**[<sup>1</sup>](#note1) - Use to manage damage taken by entities (A Zombie hurting Random Player)
-- **entity-riding**[<sup>1</sup>](#note1) - Use to manage riding of entities (Riding Horses,Pixelmon,Boats,etc)
-- **entity-spawn**[<sup>1</sup>](#note1) - Use to manage entity spawning (This includes any spawn into the world including chunk spawns.)
-- **entity-teleport-from**[<sup>1</sup>](#note1) - Use to manage entity teleporting from claim (An Enderman teleporting from inside the claim)
-- **entity-teleport-to**[<sup>1</sup>](#note1) - Use to manage entity teleporting inside claim (An Enderman teleporting to inside the claim)
-- **exit-claim** - Use to manage exiting claims (Not allowing Random Player to walk out of claim)
-- **explosion-block** - Use to manage explosions affecting blocks
-- **explosion-entity** - Use to manage explosions affecting entities
-- **interact-block-primary** - Use to manage left-click interaction with blocks (Hitting a Dragon Egg)
-- **interact-block-secondary** - Use to manage right-click interaction with blocks (Opening a Pixelmon PC)
-- **interact-entity-primary**[<sup>1</sup>](#note1) - Use to manage left-click interaction with entities (Hitting a Chicken to deal damage)
-- **interact-entity-secondary**[<sup>1</sup>](#note1) - Use to manage right-click interaction with entities (Feeding seeds to Chicken)
-- **interact-inventory** - Use to manage interaction with inventories (Being able to open Chest)
-- **interact-inventory-click** - Use to manage interaction when clicking slots in inventory. (Used to block crafting)
-- **interact-item-primary** - Use to manage left-click interaction with items ()
-- **interact-item-secondary** - Use to manage right-click interaction with items ()
-- **item-drop** - Use to manage Players dropping items (Random Player not being able to drop a dirt block)
-- **item-pickup** - Use to manage picking up dropped items (Random Player not being to pick up a dropped dirt block)
-- **item-spawn** - Use to manage spawning of items from blocks or items in the world (Like Pixelmon Gift Box)
-- **item-use** - Use to manage use of items (Random player using potions|Ender pearls|Exp all)
-- **liquid-flow** - Use to manage liquid flow (Control the flow of water or lava flow)
-- **portal-use** - Use to manage use portals (Control the use of Nether portals)
-- **projectile-impact-block** - Use to manage a projectile hitting a block (When an arrow hits a dirt block)
-- **projectile-impact-entity**[<sup>1</sup>](#note1) - Use to manage a projectile hitting a entity (When an arrow hits a Pixelmon|Mobs)
+**_最新的标签列表在 [这里](https://github.com/bloodmc/GriefDefenderAPI/blob/master/src/main/java/com/griefdefender/api/permission/flag/Flags.java)._**
+- **block-break** - 用于管理方块破坏（允许破坏泥土方块）
+- **block-grow** - 用于管理方块生长
+- **block-place** - 用于管理方块放置（允许放置泥土方块）
+- **block-spread** - 用于管理传播物在方块与方块之间的传播（火焰传播、藤蔓生长等等）
+- **command-execute** - 用于管理命令执行（使用命令 /msg 海螺tql）
+- **enter-claim** - 用于管理进入领地（不允许其他玩家进入领地）
+- **collide-block** - 用于管理同方块触碰 (与压力板触碰)
+- **collide-entity** - 用于管理同实体触碰 (与宝可梦触碰)
+- **entity-damage**[<sup>1</sup>](#note1) - 用于管理来自实体的伤害（僵尸攻击玩家）
+- **entity-riding**[<sup>1</sup>](#note1) - 用于管理骑乘实体（骑马、骑宝可梦、坐船、坐矿车等等）
+- **entity-spawn**[<sup>1</sup>](#note1) - 用于管理实体生成（任何方式生成的实体，甚至是自然生成的）
+- **entity-teleport-from**[<sup>1</sup>](#note1) - 用于管理领地内生物传送出去（末影人从领地传送出去）
+- **entity-teleport-to**[<sup>1</sup>](#note1) - 用于管理外面生物传送进来（末影人从外面传送进来）
+- **exit-claim** - 用于管理离开领地（不允许玩家离开领地）
+- **explosion-block** - 用于管理来自方块的爆炸（TNT爆炸）
+- **explosion-entity** - 用于管理来自实体的爆炸（苦力怕爆炸）
+- **interact-block-primary** - 用于管理同方块左键交互（左键敲龙蛋）
+- **interact-block-secondary** - 用于管理同方块右键交互（右键打开各种机器）
+- **interact-entity-primary**[<sup>1</sup>](#note1) - 用于管理同实体左键交互（打鸡）
+- **interact-entity-secondary**[<sup>1</sup>](#note1) - 用于管理同实体右键交互（喂鸡）
+- **interact-inventory** - 用于管理打开容器（打开箱子）
+- **interact-inventory-click** - 用于管理点击容器内的格子（使用工作台合成东西）
+- **interact-item-primary** - 用于管理同物品左键交互 (左键开枪)
+- **interact-item-secondary** - 用于管理同物品右键交互（丢出精灵球）
+- **item-drop** - 用于管理玩家丢弃物品（禁止其他玩家丢弃东西）
+- **item-pickup** - 用于管理玩家拾取物品（禁止其他玩家拾取东西）
+- **item-spawn** - 用于管理地图上从方块或物品中生成的物品（例如宝可梦的礼物箱）
+- **item-use** - 用于管理物品使用（玩家使用药水瓶、末影珍珠、经验瓶等等）
+- **liquid-flow** - 用于管理液体流动（控制水或岩浆流动）
+- **portal-use** - 用于管理传送门使用（控制使用地狱传送门）
+- **projectile-impact-block** - 用于管理弹射物射击方块（禁止用弓箭射击泥土块）
+- **projectile-impact-entity**[<sup>1</sup>](#note1) - 用于管理弹射物射击实体（禁止用弓箭射击怪物或宝可梦）
 
-## Context Group Keys
+## Context 组键值
 
-Context Group Keys can be used to specify all of a type of something, for instance all monsters.
+Context 组键值可用来指定某种类型的所有事物，比如所有的怪物。
 
-### Available Keys
+### 可用键值
 
 - #ambient
 - #animal
@@ -186,12 +184,12 @@ Context Group Keys can be used to specify all of a type of something, for instan
 - #monster
 - #vehicle
 
-### Example 1
+### 示例 1
 
-To prevent all monsters from entering admin claims by default.  
+默认情况下防止所有怪物进入管理员领地。 
 `/cf enter-claim #monster false context[default=admin]`  
-or  
+或  
 `/cf enter-claim false context[default=admin target=#monster]`
 
-### Notes
-<a name="note1"><sup>1</sup></a> Entity type (`modid:monster|aquatic|ambient|animal`) may also be used to target all entities of that type from a specific mod.
+### 注意
+<a name="note1"><sup>1</sup></a> 实体类型 (`modid:monster|aquatic|ambient|animal`) 也可以用于指定某个模组里的所有该类型的实体。
