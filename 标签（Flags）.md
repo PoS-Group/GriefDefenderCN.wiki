@@ -7,7 +7,7 @@
 标签设置不会对领地的主人生效，同时也不会对拥有权限的管理员生效。    
 如果你想强制修改所有玩家的标签设置应使用 overrides 。在领地外使用 overrides 将会影响所有类型的领地。
 
-注意：标签命令只不过是包装在 LuckPerm API 里的。所有通过 GD 设置的标签也都可以通过 LP 来进行设置。详见 [与 LuckPerms 配合使用](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-with-luckperms)
+注意：标签命令只不过是包装在 LuckPerm API 里的。所有通过 GD 设置的标签也都可以通过 LP 来进行设置。详见 [与 LuckPerms 配合使用](https://github.com/PoS-Group/GriefDefenderCN/wiki/%E6%A0%87%E7%AD%BE%EF%BC%88Flags%EF%BC%89#%E4%B8%8E-luckperms-%E9%85%8D%E5%90%88%E4%BD%BF%E7%94%A8)
 
 ## 索引
 * [命令](https://github.com/bloodmc/GriefDefender/wiki/Flags#commands)
