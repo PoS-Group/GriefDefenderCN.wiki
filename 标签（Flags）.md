@@ -28,7 +28,7 @@
 | `<flag>` | 要管理的动作或时间 [`flag`](#available-flags) |
 | `<target>` | 被影响的目标，例如 `minecraft:dirt` 。 使用 `any` 或者 `modid:any` 作为通配符。提示：如果你指定了一个被影响目标，你将不能使用 `any` 通配符，你必须指定一个ModID。|
 | `<value>` | 是否允许、禁止或移除这个标签（flag） `true\|false\|undefined` ，你也可以输入`0` 来表示 `undefined` |
-| `context[key=value]`| 选填的参数:<br>`override=type` 将会应用在该类型的所有领地<br>注意：Using override in wilderness will apply to ALL claim types.<br>`default` will set as default for type you're standing in so all newly created claims will get that flag<br>`source` what triggers the flag ie. `minecraft:player`<br>`used_item` The used item of player<br>Ex. `/cf entity-damage pig false context[used_item=diamond_sword, override=basic]` This would deny damage to a pig only when a diamond sword is used in a basic claim|
+| `context[key=value]`| 选填的参数:<br>`override=type` 将会应用在该类型的所有领地<br>注意：在领地外使用 override 将会应用于所有该类型的领地。<br>`default` 会将你所站的领地类型设为默认，因此所有新建的领地将会获得该标签<br>`source` 事件或者动作的触发者 例如  `minecraft:player`<br>`used_item` 使用该物品的玩家<br>示例: `/cf entity-damage pig false context[used_item=diamond_sword, override=basic]` 这将会阻止在基础领地里使用钻石剑砍猪的行为|
 
 
 ## Contexts
