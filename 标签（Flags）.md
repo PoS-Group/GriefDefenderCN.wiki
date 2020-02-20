@@ -139,7 +139,7 @@ LP: `/lp group starters set permission griefdefender.flag.entity-damage.minecraf
 
 **_最新的标签列表在 [这里](https://github.com/bloodmc/GriefDefenderAPI/blob/master/src/main/java/com/griefdefender/api/permission/flag/Flags.java)._**
 - **block-break** - 用于管理方块破坏（允许破坏泥土方块）
-- **block-grow** - 用于管理方块生长
+- **block-grow** - 用于管理方块生长（允许小麦生长）
 - **block-place** - 用于管理方块放置（允许放置泥土方块）
 - **block-spread** - 用于管理传播物在方块与方块之间的传播（火焰传播、藤蔓生长等等）
 - **command-execute** - 用于管理命令执行（使用命令 /msg 海螺tql）
