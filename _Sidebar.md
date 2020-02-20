@@ -12,7 +12,7 @@
 * [**标签（Flags）**](https://github.com/PoS-Group/GriefDefenderCN/wiki/标签（Flags）)
 * [**Flags GUI**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Flags-GUI)
 * [**标签预设**](https://github.com/PoS-Group/GriefDefenderCN/wiki/标签预设)
-* [**Global Config**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Global-Config)
+* [**全局设置**](https://github.com/PoS-Group/GriefDefenderCN/wiki/全局设置)
 * [**信任系统**](https://github.com/PoS-Group/GriefDefenderCN/wiki/信任系统)
 
 ### 插件联动
