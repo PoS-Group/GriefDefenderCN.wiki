@@ -11,7 +11,7 @@
 * [**调试**](https://github.com/PoS-Group/GriefDefenderCN/wiki/调试)
 * [**标签（Flags）**](https://github.com/PoS-Group/GriefDefenderCN/wiki/标签（Flags）)
 * [**Flags GUI**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Flags-GUI)
-* [**Flag Presets**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Flag-Presets)
+* [**标签预设**](https://github.com/PoS-Group/GriefDefenderCN/wiki/标签预设)
 * [**Global Config**](https://github.com/PoS-Group/GriefDefenderCN/wiki/Global-Config)
 * [**信任系统**](https://github.com/PoS-Group/GriefDefenderCN/wiki/信任系统)
 
