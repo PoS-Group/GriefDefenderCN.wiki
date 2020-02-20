@@ -10,12 +10,12 @@
 注意：标签命令只不过是包装在 LuckPerm API 里的。所有通过 GD 设置的标签也都可以通过 LP 来进行设置。详见 [与 LuckPerms 配合使用](https://github.com/PoS-Group/GriefDefenderCN/wiki/%E6%A0%87%E7%AD%BE%EF%BC%88Flags%EF%BC%89#%E4%B8%8E-luckperms-%E9%85%8D%E5%90%88%E4%BD%BF%E7%94%A8)
 
 ## 索引
-* [命令](https://github.com/bloodmc/GriefDefender/wiki/Flags#commands)
-  * [参数](https://github.com/bloodmc/GriefDefender/wiki/Flags#arguments)
+* [命令](https://github.com/PoS-Group/GriefDefenderCN/wiki/%E6%A0%87%E7%AD%BE%EF%BC%88Flags%EF%BC%89#%E5%91%BD%E4%BB%A4)
+  * [参数](https://github.com/PoS-Group/GriefDefenderCN/wiki/%E6%A0%87%E7%AD%BE%EF%BC%88Flags%EF%BC%89#%E5%8F%82%E6%95%B0)
   * [命令列表](https://github.com/bloodmc/GriefDefender/wiki/Flags#commandlist)
-* [使用示例](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-examples)
-* [配合 LuckPerms 使用](https://github.com/bloodmc/GriefDefender/wiki/Flags#usage-with-luckperms)
-* [可用标签](https://github.com/bloodmc/GriefDefender/wiki/Flags#available-flags)
+* [使用示例](https://github.com/PoS-Group/GriefDefenderCN/wiki/%E6%A0%87%E7%AD%BE%EF%BC%88Flags%EF%BC%89#%E4%BD%BF%E7%94%A8%E7%A4%BA%E4%BE%8B)
+* [与 LuckPerms 配合使用](https://github.com/PoS-Group/GriefDefenderCN/wiki/%E6%A0%87%E7%AD%BE%EF%BC%88Flags%EF%BC%89#%E4%B8%8E-luckperms-%E9%85%8D%E5%90%88%E4%BD%BF%E7%94%A8)
+* [可用标签](https://github.com/PoS-Group/GriefDefenderCN/wiki/%E6%A0%87%E7%AD%BE%EF%BC%88Flags%EF%BC%89#%E5%8F%AF%E7%94%A8%E7%9A%84%E6%A0%87%E7%AD%BE-flag)
 
 ## 命令
 
@@ -44,7 +44,7 @@ Context                                          |     参数     | 描述 |
 ```world```   |   `<world_name>`  | 将 flag 作用于指定的世界。
 
 
-### 指令列表
+### 命令列表
 ___
 #### `/gd claim debug`
 **别称**: `cfd|claimflagdebug`
