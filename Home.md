@@ -3,7 +3,7 @@
 
 * [Discord 服务](https://discord.gg/jy4FQDz) - 用于提供支持，解答疑问，以及进行与 GriefDefender 相关的讨论。
 
-一个保护你的服务器免遭悲剧的通用解决方案  
+一个保护你的服务器免遭玩家恶意破坏的通用解决方案  
 开箱即用并且与 [LuckPerms](https://ci.lucko.me/job/LuckPerms/) 完全兼容。
 
 > **注意: 由于 GriefDefender 高度依赖于权限管理，因此使用 [LuckPerms] 作为前置依赖是必须的。    
